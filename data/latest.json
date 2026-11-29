@@ -38,7 +38,7 @@
    "dzien": {
     "data": "2026-11-27",
     "open": 3619.800049,
-    "high": 3711.899902,
+    "high": 3712.800049,
     "low": 3578.800049
    }
   },
@@ -52,17 +52,17 @@
    "dzien": {
     "data": "2026-11-27",
     "open": 41.705002,
-    "high": 44.830002,
+    "high": 44.860001,
     "low": 41.075001
    }
   },
   "wti": {
    "symbol": "CL=F",
    "opis": "Ropa WTI futures (NYMEX)",
-   "cena": 83.0,
+   "cena": 82.980003,
    "czas_notowania_utc": "2026-11-27T18:00:00Z",
    "poprzednie_zamkniecie": 83.68,
-   "zmiana_pct": -0.813,
+   "zmiana_pct": -0.837,
    "dzien": {
     "data": "2026-11-27",
     "open": 84.089996,
@@ -167,7 +167,7 @@
    "dzien": {
     "data": "2026-11-27",
     "open": 3599.095,
-    "high": 3691.1949,
+    "high": 3692.095,
     "low": 3558.095
    },
    "poprzednie_zamkniecie": 3515.095,
@@ -186,7 +186,7 @@
    "dzien": {
     "data": "2026-11-27",
     "open": 41.5575,
-    "high": 44.6825,
+    "high": 44.7125,
     "low": 40.9275
    },
    "poprzednie_zamkniecie": 39.9045,
@@ -194,5 +194,5 @@
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-11-29T14:35:01Z"
+ "zaktualizowano_utc": "2026-11-29T21:56:29Z"
 }
