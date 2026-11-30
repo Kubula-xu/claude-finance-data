@@ -1,5 +1,5 @@
 {
- "zaktualizowano_utc": "2026-11-30T02:18:47Z",
+ "zaktualizowano_utc": "2026-11-30T19:30:00Z",
  "opis": "spread_1_2_proc = (pierwszy/drugi - 1)*100; dodatni = backwardation (ciasny rynek bieżący)",
  "towary": {
   "kawa": {
@@ -7,34 +7,34 @@
     {
      "symbol": "KCZ26.NYB",
      "miesiac": "2026-12",
-     "cena": 280.85,
-     "data": "2026-11-27",
-     "cena_5d_temu": 286.6
+     "cena": 276.95,
+     "data": "2026-11-30",
+     "cena_5d_temu": 280.95
     },
     {
      "symbol": "KCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 275.25,
-     "data": "2026-11-27",
-     "cena_5d_temu": 281.4
+     "cena": 267.8,
+     "data": "2026-11-30",
+     "cena_5d_temu": 275.45
     },
     {
      "symbol": "KCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 268.3,
-     "data": "2026-11-27",
-     "cena_5d_temu": 275.35
+     "cena": 262.0,
+     "data": "2026-11-30",
+     "cena_5d_temu": 268.75
     },
     {
      "symbol": "KCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 262.9,
-     "data": "2026-11-27",
-     "cena_5d_temu": 271.15
+     "cena": 257.45,
+     "data": "2026-11-30",
+     "cena_5d_temu": 264.45
     }
    ],
-   "spread_1_2_proc": 2.03,
-   "spread_1_2_proc_5d_temu": 1.85
+   "spread_1_2_proc": 3.42,
+   "spread_1_2_proc_5d_temu": 2.0
   },
   "kakao": {
    "kontrakty": [
@@ -43,32 +43,32 @@
      "miesiac": "2026-12",
      "cena": 5385.0,
      "data": "2026-11-27",
-     "cena_5d_temu": 5030.0
+     "cena_5d_temu": 4847.0
     },
     {
      "symbol": "CCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 5480.0,
-     "data": "2026-11-27",
-     "cena_5d_temu": 5177.0
+     "cena": 5172.0,
+     "data": "2026-11-30",
+     "cena_5d_temu": 5002.0
     },
     {
      "symbol": "CCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 5543.0,
-     "data": "2026-11-27",
-     "cena_5d_temu": 5236.0
+     "cena": 5224.0,
+     "data": "2026-11-30",
+     "cena_5d_temu": 5056.0
     },
     {
      "symbol": "CCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 5589.0,
-     "data": "2026-11-27",
-     "cena_5d_temu": 5288.0
+     "cena": 5273.0,
+     "data": "2026-11-30",
+     "cena_5d_temu": 5102.0
     }
    ],
-   "spread_1_2_proc": -1.73,
-   "spread_1_2_proc_5d_temu": -2.84
+   "spread_1_2_proc": 4.12,
+   "spread_1_2_proc_5d_temu": -3.1
   }
  }
 }
