@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-11-30 03:19 PL
+# Softy: kawa i kakao, analiza z 2026-11-30 04:10 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
