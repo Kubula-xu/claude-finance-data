@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-11-29T21:56:34Z",
- "wygenerowano_pl": "2026-11-29 22:56 PL",
+ "wygenerowano_utc": "2026-11-30T02:19:04Z",
+ "wygenerowano_pl": "2026-11-30 03:19 PL",
  "kapital_usd": 10587679.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -149,70 +149,70 @@
     {
      "czynnik": "Pogoda",
      "wynik": -1.0,
-     "opis": "opad 30 dni 102% normy, prognoza 16 dni 151% normy (średnia ważona regionów); deszcze kwitnienia dopisują: dobre perspektywy zbiorów 2027",
+     "opis": "opad 30 dni 105% normy, prognoza 16 dni 138% normy (średnia ważona regionów); deszcze kwitnienia dopisują: dobre perspektywy zbiorów 2027",
      "dane": {
-      "proc_normy_30d": 102,
-      "proc_normy_16d": 151,
-      "aktualizacja": "2026-11-28T02:27:02Z",
+      "proc_normy_30d": 105,
+      "proc_normy_16d": 138,
+      "aktualizacja": "2026-11-30T02:18:47Z",
       "regiony": {
        "sul_de_minas": [
-        111,
-        174
+        114,
+        197
        ],
        "cerrado": [
-        114,
-        181
+        102,
+        97
        ],
        "mogiana": [
-        104,
-        227
+        94,
+        211
        ],
        "espirito_santo": [
-        139,
-        76
+        134,
+        59
        ],
        "wietnam": [
-        46,
-        86
+        79,
+        94
        ]
       }
      }
     },
     {
      "czynnik": "Krzywa",
-     "wynik": 0.0,
-     "opis": "KCZ26.NYB vs KCH27.NYB: +1.92%, 5 dni temu +2.11%, backwardation (ciasno w bieżącej dostawie)",
+     "wynik": 1.0,
+     "opis": "KCZ26.NYB vs KCH27.NYB: +2.03%, 5 dni temu +1.85%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 1.92,
-      "spread_proc_5d": 2.11,
+      "spread_proc": 2.03,
+      "spread_proc_5d": 1.85,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
         "cena": 280.85,
         "data": "2026-11-27",
-        "cena_5d_temu": 280.7
+        "cena_5d_temu": 286.6
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 275.55,
+        "cena": 275.25,
         "data": "2026-11-27",
-        "cena_5d_temu": 274.9
+        "cena_5d_temu": 281.4
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 268.85,
+        "cena": 268.3,
         "data": "2026-11-27",
-        "cena_5d_temu": 270.55
+        "cena_5d_temu": 275.35
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 263.7,
+        "cena": 262.9,
         "data": "2026-11-27",
-        "cena_5d_temu": 267.3
+        "cena_5d_temu": 271.15
        }
       ]
      }
@@ -237,27 +237,27 @@
     {
      "czynnik": "BRL",
      "wynik": 0.5,
-     "opis": "USD/BRL 5.650, 5 sesji -4.8%: real mocnieje, rolnicy mniej sprzedają",
+     "opis": "USD/BRL 5.558, 5 sesji -6.6%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.6503,
-      "zmiana_5d_proc": -4.77
+      "usdbrl": 5.5582,
+      "zmiana_5d_proc": -6.55
      }
     },
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +3.9%, wzrost w 58% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.5%, wzrost w 50% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.45,
-      "mediana_proc": 3.89,
-      "proc_lat_wzrost": 58
+      "srednia_proc": 0.92,
+      "mediana_proc": 0.48,
+      "proc_lat_wzrost": 50
      }
     }
    ],
-   "suma": 0.5,
+   "suma": 1.5,
    "bias": "NEUTRAL",
-   "pewnosc": 1,
+   "pewnosc": 2,
    "brak_danych": [],
    "plan": [
     {
@@ -499,74 +499,74 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 218% normy, prognoza 16 dni 82% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
+     "opis": "opad 30 dni 212% normy, prognoza 16 dni 120% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
      "dane": {
-      "proc_normy_30d": 218,
-      "proc_normy_16d": 82,
-      "aktualizacja": "2026-11-28T02:27:02Z",
+      "proc_normy_30d": 212,
+      "proc_normy_16d": 120,
+      "aktualizacja": "2026-11-30T02:18:47Z",
       "regiony": {
        "soubre": [
-        99,
-        74
+        100,
+        41
        ],
        "daloa": [
-        86,
-        23
+        89,
+        null
        ],
        "san_pedro": [
-        74,
-        114
+        76,
+        69
        ],
        "ashanti": [
-        104,
-        7
+        105,
+        14
        ],
        "western_north": [
-        111,
-        26
+        117,
+        31
        ],
        "los_rios": [
-        911,
-        266
+        859,
+        475
        ]
       }
      }
     },
     {
      "czynnik": "Krzywa",
-     "wynik": -1.0,
-     "opis": "CCZ26.NYB vs CCH27.NYB: -2.07%, 5 dni temu -2.74%, contango (zapasy wystarczają)",
+     "wynik": 0.5,
+     "opis": "CCZ26.NYB vs CCH27.NYB: -1.73%, 5 dni temu -2.84%, contango (zapasy wystarczają)",
      "dane": {
-      "spread_proc": -2.07,
-      "spread_proc_5d": -2.74,
+      "spread_proc": -1.73,
+      "spread_proc_5d": -2.84,
       "kontrakty": [
        {
         "symbol": "CCZ26.NYB",
         "miesiac": "2026-12",
         "cena": 5385.0,
         "data": "2026-11-27",
-        "cena_5d_temu": 5042.0
+        "cena_5d_temu": 5030.0
        },
        {
         "symbol": "CCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 5499.0,
+        "cena": 5480.0,
         "data": "2026-11-27",
-        "cena_5d_temu": 5184.0
+        "cena_5d_temu": 5177.0
        },
        {
         "symbol": "CCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 5562.0,
+        "cena": 5543.0,
         "data": "2026-11-27",
-        "cena_5d_temu": 5249.0
+        "cena_5d_temu": 5236.0
        },
        {
         "symbol": "CCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 5606.0,
+        "cena": 5589.0,
         "data": "2026-11-27",
-        "cena_5d_temu": 5297.0
+        "cena_5d_temu": 5288.0
        }
       ]
      }
@@ -591,18 +591,18 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.3%, wzrost w 54% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.3%, wzrost w 58% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.53,
-      "mediana_proc": 1.33,
-      "proc_lat_wzrost": 54
+      "srednia_proc": 2.77,
+      "mediana_proc": 2.29,
+      "proc_lat_wzrost": 58
      }
     }
    ],
-   "suma": 2.5,
+   "suma": 4.0,
    "bias": "LONG",
-   "pewnosc": 3,
+   "pewnosc": 5,
    "brak_danych": [],
    "plan": [
     {
@@ -748,10 +748,18 @@
    "wydarzenie": "CFTC COT (stan na wtorek)",
    "waga": "średnia",
    "uwagi": "cykliczne"
+  },
+  {
+   "data": "2026-12-14",
+   "godzina_pl": "rano",
+   "rynek": "kakao",
+   "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
+   "waga": "średnia-wysoka",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-11-28T02:27:02Z",
+  "uruchomiono_utc": "2026-11-30T02:18:47Z",
   "bledy": {
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
@@ -765,11 +773,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-11-28T02:27:02Z",
-   "pogoda": "2026-11-28T02:27:02Z",
-   "krzywa": "2026-11-28T02:27:02Z",
-   "fx": "2026-11-28T02:27:02Z",
-   "dlugie": "2026-11-28T02:27:02Z",
+   "cot": "2026-11-30T02:18:47Z",
+   "pogoda": "2026-11-30T02:18:47Z",
+   "krzywa": "2026-11-30T02:18:47Z",
+   "fx": "2026-11-30T02:18:47Z",
+   "dlugie": "2026-11-30T02:18:47Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
