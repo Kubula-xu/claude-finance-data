@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-11-30T07:45:00Z",
+  "aktualizacja": "2026-11-30T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -12,32 +12,32 @@
       "atr": 443,
       "agenci": {
         "technika": [
-          "LONG",
-          1
+          "SHORT",
+          2
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "NEUTRAL",
+          "SHORT",
           1
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Odbicie 26 783 → 27 166. Plan o 14:50 PL."
+        "kierunek": "SHORT",
+        "pewnosc": 2,
+        "powod": "Spadek do 26 870 przed otwarciem. OCO: limit 26 990 albo stop 26 780."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
-        "typ": "brak",
-        "wejscie": 25850,
-        "sl": 26103,
-        "tp1": 25470,
-        "tp2": 25217,
-        "ryzyko_pct": 0,
-        "status": "brak setupu rano 30.11",
+        "kierunek": "SHORT",
+        "typ": "OCO limit/stop",
+        "wejscie": 26990,
+        "sl": 27244,
+        "tp1": 26609,
+        "tp2": 26355,
+        "ryzyko_pct": 0.25,
+        "status": "oczekuje (#231/#232)",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -74,18 +74,18 @@
       "final": {
         "kierunek": "SHORT",
         "pewnosc": 2,
-        "powod": "Noc 3 707 → 3 649 spot. OCO: limit 3 680 albo stop 3 645."
+        "powod": "Zejście do 3 627 spot. OCO: limit 3 642 albo stop 3 612."
       },
       "setup": {
         "kierunek": "SHORT",
         "typ": "OCO limit/stop",
-        "wejscie": 3680,
-        "sl": 3718.4,
-        "tp1": 3622.4,
-        "tp2": 3584.0,
+        "wejscie": 3642,
+        "sl": 3680.4,
+        "tp1": 3584.4,
+        "tp2": 3546,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje (#223/#224)",
+        "status": "oczekuje (#229/#230)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -116,13 +116,13 @@
         ],
         "sentyment": [
           "SHORT",
-          2
+          1
         ]
       },
       "final": {
         "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Noc 45,06 → 43,91. OCO: limit 44,75 albo stop 43,85."
+        "pewnosc": 1,
+        "powod": "Rano #226 zamknięte time stopem. Bez nowego wejścia, grupa metali przez złoto."
       },
       "setup": {
         "kierunek": "SHORT",
@@ -132,7 +132,7 @@
         "tp1": 42.86,
         "tp2": 41.6,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#225/#226)",
+        "status": "brak nowego setupu 30.11 USA",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 43,85 (SL 45,11, TP 41,96 / 40,70). Spot = SI=F (marzec) − 0,17."
@@ -169,17 +169,17 @@
       "final": {
         "kierunek": "LONG",
         "pewnosc": 2,
-        "powod": "Odbicie 82,7 → 84,55. OCO long: limit 83,45 albo stop 84,65."
+        "powod": "Odbicie od 83,0 do 84,3. Limit 83,85."
       },
       "setup": {
         "kierunek": "LONG",
-        "typ": "OCO limit/stop",
-        "wejscie": 83.45,
-        "sl": 82.61,
-        "tp1": 84.71,
-        "tp2": 85.55,
+        "typ": "limit",
+        "wejscie": 83.85,
+        "sl": 83.01,
+        "tp1": 85.11,
+        "tp2": 85.95,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#227/#228)",
+        "status": "oczekuje (#233)",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
