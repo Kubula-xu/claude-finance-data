@@ -1,14 +1,14 @@
 {
  "sygnaly": {
   "nq": {
-   "kierunek": "NEUTRAL",
+   "kierunek": "SHORT",
    "pewnosc": 1,
    "setup": [
-    "NEUTRAL",
-    26990,
-    27244,
-    26609,
-    26355
+    "SHORT",
+    27330,
+    27555,
+    26993,
+    26768
    ]
   },
   "gold": {
@@ -16,10 +16,10 @@
    "pewnosc": 1,
    "setup": [
     "SHORT",
-    3655,
-    3689.5,
-    3603.3,
-    3568.8
+    3612,
+    3646.5,
+    3560.3,
+    3525.8
    ]
   },
   "silver": {
@@ -38,10 +38,10 @@
    "pewnosc": 2,
    "setup": [
     "LONG",
-    83.65,
-    82.93,
-    84.73,
-    85.45
+    84.45,
+    83.73,
+    85.53,
+    86.25
    ]
   },
   "ng": {
@@ -1245,19 +1245,29 @@
    "tp": "85,11 / 85,95"
   },
   "234": {
-   "status": "oczekuje (OCO z #235)",
+   "status": "anulowane (reguła luki)",
    "sl": "3 689,5",
    "tp": "3 603,3 / 3 568,8"
   },
   "235": {
-   "status": "oczekuje (OCO z #234)",
+   "status": "oczekuje (sesja USA)",
    "sl": "3 646,5",
    "tp": "3 560,3 / 3 525,8"
   },
   "236": {
-   "status": "oczekuje",
+   "status": "zamknięte (SL)",
    "sl": "82,93",
    "tp": "84,73 / 85,45"
+  },
+  "237": {
+   "status": "oczekuje",
+   "sl": "83,73",
+   "tp": "85,53 / 86,25"
+  },
+  "238": {
+   "status": "oczekuje",
+   "sl": "27 555",
+   "tp": "26 993 / 26 768"
   }
  },
  "automat": {},
@@ -1265,5 +1275,5 @@
   "rano": "2026-12-01",
   "wieczor": "2026-11-30"
  },
- "zaktualizowano_utc": "2026-12-01T07:42:05Z"
+ "zaktualizowano_utc": "2026-12-01T13:51:54Z"
 }
