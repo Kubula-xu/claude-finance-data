@@ -1250,7 +1250,7 @@
    "tp": "3 603,3 / 3 568,8"
   },
   "235": {
-   "status": "oczekuje (sesja USA)",
+   "status": "zamknięte (koniec dnia)",
    "sl": "3 646,5",
    "tp": "3 560,3 / 3 525,8"
   },
@@ -1260,12 +1260,12 @@
    "tp": "84,73 / 85,45"
   },
   "237": {
-   "status": "oczekuje",
+   "status": "anulowane",
    "sl": "83,73",
    "tp": "85,53 / 86,25"
   },
   "238": {
-   "status": "oczekuje",
+   "status": "zamknięte (SL)",
    "sl": "27 555",
    "tp": "26 993 / 26 768"
   }
@@ -1275,5 +1275,5 @@
   "rano": "2026-12-01",
   "wieczor": "2026-11-30"
  },
- "zaktualizowano_utc": "2026-12-01T13:51:54Z"
+ "zaktualizowano_utc": "2026-12-01T21:26:17Z"
 }
