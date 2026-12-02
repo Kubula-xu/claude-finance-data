@@ -1285,7 +1285,7 @@
    "tp": "88,17 / 88,85"
   },
   "242": {
-   "status": "oczekuje",
+   "status": "anulowane (reguła luki)",
    "sl": "27 220",
    "tp": "27 670 / 27 850"
   }
@@ -1295,5 +1295,5 @@
   "rano": "2026-12-02",
   "wieczor": "2026-12-01"
  },
- "zaktualizowano_utc": "2026-12-02T18:00:22Z"
+ "zaktualizowano_utc": "2026-12-02T21:26:03Z"
 }
