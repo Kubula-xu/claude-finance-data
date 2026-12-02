@@ -1,5 +1,5 @@
 {
- "uruchomiono_utc": "2026-12-01T08:30:32Z",
+ "uruchomiono_utc": "2026-12-02T03:03:14Z",
  "bledy": {
   "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
   "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
@@ -13,11 +13,11 @@
   "dlugie": "coffee (świeże), cocoa (świeże)"
  },
  "ostatni_sukces_utc": {
-  "cot": "2026-12-01T08:30:32Z",
-  "pogoda": "2026-12-01T08:30:32Z",
-  "krzywa": "2026-12-01T08:30:32Z",
-  "fx": "2026-12-01T08:30:32Z",
-  "dlugie": "2026-12-01T08:30:32Z",
+  "cot": "2026-12-02T03:03:14Z",
+  "pogoda": "2026-12-02T03:03:14Z",
+  "krzywa": "2026-12-02T03:03:14Z",
+  "fx": "2026-12-02T03:03:14Z",
+  "dlugie": "2026-12-02T03:03:14Z",
   "ice": "2026-10-21T18:42:06Z"
  }
 }

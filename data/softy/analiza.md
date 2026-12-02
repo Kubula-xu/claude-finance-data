@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-01 23:47 PL
+# Softy: kawa i kakao, analiza z 2026-12-02 04:03 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -11,11 +11,11 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | -1.5 | zamknięcie/cena pod dołkiem 10 sesji 265.00 |
 | COT | +1.0 | fundusze net +5,690, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 103% normy, prognoza 16 dni 136% normy (średnia ważona regionów) |
-| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.68%, 5 dni temu +2.19%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 101% normy, prognoza 16 dni 114% normy (średnia ważona regionów) |
+| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.31%, 5 dni temu +2.19%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.5 | USD/BRL 5.560, 5 sesji -6.2%: real mocnieje, rolnicy mniej sprzedają |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.2%, wzrost w 58% lat |
+| BRL | +0.5 | USD/BRL 5.595, 5 sesji -5.2%: real mocnieje, rolnicy mniej sprzedają |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +3.8%, wzrost w 62% lat |
 
 Opory: 265,80 (P, +0.27 ATR), 266,70 (swing D1 ×1, ostatnio 2026-11-12, +0.40 ATR), 268,95 (R1, +0.70 ATR), 270,00 (okrągły poziom, +0.85 ATR)
 
@@ -37,10 +37,10 @@ Wsparcia: 262,65 (dołek 5 sesji, -0.16 ATR), 260,65 (S1, -0.43 ATR), 257,50 (S2
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 19, cena w zakresie 10 sesji 4833.00-5385.00 |
 | COT | +1.0 | fundusze net -15,974, 6. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 219% normy, prognoza 16 dni 126% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.29%, 5 dni temu -2.65%, contango (zapasy wystarczają) |
+| Pogoda | +1.0 | opad 30 dni 219% normy, prognoza 16 dni 124% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.77%, 5 dni temu -2.65%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +3.0%, wzrost w 58% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +3.3%, wzrost w 58% lat |
 
 Opory: 5 308 (swing D1 ×1, ostatnio 2026-12-01, +0.35 ATR), 5 318 (R1, +0.40 ATR), 5 385 (szczyt 5 sesji, +0.75 ATR), 5 395 (R2, +0.80 ATR)
 
@@ -52,10 +52,6 @@ Wsparcia: 5 232 (P, -0.05 ATR), 5 216 (swing D1 ×1, ostatnio 2026-07-16, -0.14 
 | LONG | stop: wybicie zakresu za 5385.00: zmiana reżimu, wejście z kontynuacji | 5 404 | 4 927 | 6 359 / 6 836 | 1.70 | +0.85 ATR | 5 | ok |
 | SHORT | limit: granica zakresu 5385.00 (10 sesji), TP1 przed przeciwną granicą | 5 366 | 5 557 | 4 852 / 4 757 | 1.88 | +0.65 ATR | 11 | silny poziom 5171.0 przed TP1: rozważyć częściowe wyjście przed nim |
 | SHORT | stop: wybicie zakresu za 4833.00: zmiana reżimu, wejście z kontynuacji | 4 814 | 5 291 | 3 859 / 3 382 | 1.70 | -2.24 ATR | 5 | stop 2.24× ATR D1 od ceny: daleko, do przeliczenia po sesji |
-
-## Alerty
-
-- kawa: reżim zakres → wybicie_dol: przeliczyć plan i wiszące zlecenia
 
 ## Kalendarz (14 dni)
 
