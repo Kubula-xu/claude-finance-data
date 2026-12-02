@@ -1,21 +1,21 @@
 {
  "sygnaly": {
   "nq": {
+   "kierunek": "LONG",
+   "pewnosc": 2,
+   "setup": [
+    "LONG",
+    27400,
+    27220,
+    27670,
+    27850
+   ]
+  },
+  "gold": {
    "kierunek": "NEUTRAL",
    "pewnosc": 1,
    "setup": [
     "NEUTRAL",
-    27330,
-    27555,
-    26993,
-    26768
-   ]
-  },
-  "gold": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
-   "setup": [
-    "SHORT",
     3620,
     3650,
     3575,
@@ -34,10 +34,10 @@
    ]
   },
   "wti": {
-   "kierunek": "LONG",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "LONG",
+    "NEUTRAL",
     87.15,
     86.47,
     88.17,
@@ -1270,19 +1270,24 @@
    "tp": "26 993 / 26 768"
   },
   "239": {
-   "status": "oczekuje (OCO z #240)",
+   "status": "zamknięte (time stop)",
    "sl": "3 650",
    "tp": "3 575 / 3 545"
   },
   "240": {
-   "status": "oczekuje (OCO z #239)",
+   "status": "anulowane (OCO)",
    "sl": "3 596",
    "tp": "3 521 / 3 491"
   },
   "241": {
-   "status": "oczekuje",
+   "status": "zamknięte (BE)",
    "sl": "86,47",
    "tp": "88,17 / 88,85"
+  },
+  "242": {
+   "status": "oczekuje",
+   "sl": "27 220",
+   "tp": "27 670 / 27 850"
   }
  },
  "automat": {},
@@ -1290,5 +1295,5 @@
   "rano": "2026-12-02",
   "wieczor": "2026-12-01"
  },
- "zaktualizowano_utc": "2026-12-02T07:42:07Z"
+ "zaktualizowano_utc": "2026-12-02T18:00:22Z"
 }
