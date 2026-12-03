@@ -1,7 +1,7 @@
 {
- "wygenerowano_utc": "2026-12-02T18:00:15Z",
- "wygenerowano_pl": "2026-12-02 19:00 PL",
- "kapital_usd": 10521768.0,
+ "wygenerowano_utc": "2026-12-03T07:51:44Z",
+ "wygenerowano_pl": "2026-12-03 08:51 PL",
+ "kapital_usd": 10509578.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
   "FRONTRUN_ATR": 0.1,
@@ -160,31 +160,31 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 101% normy, prognoza 16 dni 154% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 99% normy, prognoza 16 dni 125% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 101,
-      "proc_normy_16d": 154,
-      "aktualizacja": "2026-12-02T15:04:59Z",
+      "proc_normy_30d": 99,
+      "proc_normy_16d": 125,
+      "aktualizacja": "2026-12-03T07:50:00Z",
       "regiony": {
        "sul_de_minas": [
-        113,
-        241
+        109,
+        187
        ],
        "cerrado": [
-        95,
-        115
+        99,
+        108
        ],
        "mogiana": [
-        96,
-        199
+        92,
+        140
        ],
        "espirito_santo": [
-        117,
-        53
+        110,
+        65
        ],
        "wietnam": [
-        83,
-        104
+        81,
+        83
        ]
       }
      }
@@ -192,38 +192,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": -0.5,
-     "opis": "KCZ26.NYB vs KCH27.NYB: +1.05%, 5 dni temu +2.36%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCZ26.NYB vs KCH27.NYB: +1.41%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 1.05,
-      "spread_proc_5d": 2.36,
+      "spread_proc": 1.41,
+      "spread_proc_5d": 2.46,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 269.95,
+        "cena": 270.35,
         "data": "2026-12-02",
-        "cena_5d_temu": 274.85
+        "cena_5d_temu": 274.35
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 267.15,
+        "cena": 266.6,
         "data": "2026-12-02",
-        "cena_5d_temu": 268.5
+        "cena_5d_temu": 267.75
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 261.4,
+        "cena": 261.0,
         "data": "2026-12-02",
-        "cena_5d_temu": 262.1
+        "cena_5d_temu": 261.15
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 256.75,
+        "cena": 256.45,
         "data": "2026-12-02",
-        "cena_5d_temu": 257.15
+        "cena_5d_temu": 256.05
        }
       ]
      }
@@ -248,20 +248,20 @@
     {
      "czynnik": "BRL",
      "wynik": 0.5,
-     "opis": "USD/BRL 5.587, 5 sesji -5.4%: real mocnieje, rolnicy mniej sprzedają",
+     "opis": "USD/BRL 5.592, 5 sesji -4.0%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.5865,
-      "zmiana_5d_proc": -5.38
+      "usdbrl": 5.5916,
+      "zmiana_5d_proc": -3.96
      }
     },
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +3.8%, wzrost w 62% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.6%, wzrost w 62% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.52,
-      "mediana_proc": 3.84,
+      "srednia_proc": 2.22,
+      "mediana_proc": 1.63,
       "proc_lat_wzrost": 62
      }
     }
@@ -287,7 +287,7 @@
        "rr_tp1_netto": 2.46,
        "odleglosc_atr": 0.06,
        "kontrakty": 16.8,
-       "ryzyko_usd": 52609,
+       "ryzyko_usd": 52548,
        "uzasadnienie": "granica zakresu 265.00 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
         "silny poziom 267.58 przed TP1: rozważyć częściowe wyjście przed nim"
@@ -305,7 +305,7 @@
        "rr_tp1_netto": 1.74,
        "odleglosc_atr": 3.39,
        "kontrakty": 9.1,
-       "ryzyko_usd": 52609,
+       "ryzyko_usd": 52548,
        "uzasadnienie": "wybicie zakresu za 288.30: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
         "stop 3.39× ATR D1 od ceny: daleko, do przeliczenia po sesji"
@@ -330,7 +330,7 @@
        "rr_tp1_netto": 2.46,
        "odleglosc_atr": 3.19,
        "kontrakty": 16.8,
-       "ryzyko_usd": 52609,
+       "ryzyko_usd": 52548,
        "uzasadnienie": "granica zakresu 288.30 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
         "limit 3.19× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop"
@@ -348,7 +348,7 @@
        "rr_tp1_netto": 1.74,
        "odleglosc_atr": -0.14,
        "kontrakty": 9.1,
-       "ryzyko_usd": 52609,
+       "ryzyko_usd": 52548,
        "uzasadnienie": "wybicie zakresu za 265.00: zmiana reżimu, wejście z kontynuacji",
        "uwagi": []
       }
@@ -512,74 +512,74 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 219% normy, prognoza 16 dni 125% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
+     "opis": "opad 30 dni 207% normy, prognoza 16 dni 142% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
      "dane": {
-      "proc_normy_30d": 219,
-      "proc_normy_16d": 125,
-      "aktualizacja": "2026-12-02T15:04:59Z",
+      "proc_normy_30d": 207,
+      "proc_normy_16d": 142,
+      "aktualizacja": "2026-12-03T07:50:00Z",
       "regiony": {
        "soubre": [
         100,
-        54
+        99
        ],
        "daloa": [
-        91,
+        88,
         null
        ],
        "san_pedro": [
-        78,
-        54
+        80,
+        88
        ],
        "ashanti": [
         121,
-        16
+        52
        ],
        "western_north": [
-        123,
-        47
+        142,
+        74
        ],
        "los_rios": [
-        884,
-        477
+        792,
+        398
        ]
       }
      }
     },
     {
      "czynnik": "Krzywa",
-     "wynik": -1.5,
-     "opis": "CCZ26.NYB vs CCH27.NYB: -7.01%, 5 dni temu -2.75%, contango (zapasy wystarczają)",
+     "wynik": -1.0,
+     "opis": "CCZ26.NYB vs CCH27.NYB: -2.19%, 5 dni temu -2.13%, contango (zapasy wystarczają)",
      "dane": {
-      "spread_proc": -7.01,
-      "spread_proc_5d": -2.75,
+      "spread_proc": -2.19,
+      "spread_proc_5d": -2.13,
       "kontrakty": [
        {
         "symbol": "CCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 5097.0,
-        "data": "2026-12-01",
-        "cena_5d_temu": 5125.0
+        "cena": 5324.0,
+        "data": "2026-12-02",
+        "cena_5d_temu": 5186.0
        },
        {
         "symbol": "CCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 5481.0,
+        "cena": 5443.0,
         "data": "2026-12-02",
-        "cena_5d_temu": 5270.0
+        "cena_5d_temu": 5299.0
        },
        {
         "symbol": "CCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 5535.0,
+        "cena": 5495.0,
         "data": "2026-12-02",
-        "cena_5d_temu": 5335.0
+        "cena_5d_temu": 5364.0
        },
        {
         "symbol": "CCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 5564.0,
+        "cena": 5532.0,
         "data": "2026-12-02",
-        "cena_5d_temu": 5376.0
+        "cena_5d_temu": 5410.0
        }
       ]
      }
@@ -604,16 +604,16 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +3.3%, wzrost w 58% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.0%, wzrost w 58% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.93,
-      "mediana_proc": 3.33,
+      "srednia_proc": 2.39,
+      "mediana_proc": 1.97,
       "proc_lat_wzrost": 58
      }
     }
    ],
-   "suma": 2.0,
+   "suma": 2.5,
    "bias": "LONG",
    "pewnosc": 3,
    "brak_danych": [],
@@ -634,7 +634,7 @@
        "rr_tp1_netto": 1.69,
        "odleglosc_atr": -1.25,
        "kontrakty": 5.0,
-       "ryzyko_usd": 26304,
+       "ryzyko_usd": 26274,
        "uzasadnienie": "cofnięcie do 5206.50 (swing D1 ×2, ostatnio 2026-11-16)",
        "uwagi": [
         "limit 1.25× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
@@ -654,7 +654,7 @@
        "rr_tp1_netto": 1.69,
        "odleglosc_atr": 0.45,
        "kontrakty": 5.0,
-       "ryzyko_usd": 26304,
+       "ryzyko_usd": 26274,
        "uzasadnienie": "kontynuacja: przebicie szczytu ostatniej sesji 5524.00",
        "uwagi": [
         "silny poziom 5595.0 przed TP1: rozważyć częściowe wyjście przed nim",
@@ -680,7 +680,7 @@
        "rr_tp1_netto": 1.69,
        "odleglosc_atr": 0.34,
        "kontrakty": 5.0,
-       "ryzyko_usd": 26304,
+       "ryzyko_usd": 26274,
        "uzasadnienie": "cofnięcie do 5539.67 (swing D1 ×3, ostatnio 2026-12-02)",
        "uwagi": [
         "silny poziom 5413.67 przed TP1: rozważyć częściowe wyjście przed nim",
@@ -699,7 +699,7 @@
        "rr_tp1_netto": 1.69,
        "odleglosc_atr": -1.13,
        "kontrakty": 5.0,
-       "ryzyko_usd": 26304,
+       "ryzyko_usd": 26274,
        "uzasadnienie": "kontynuacja: przebicie dołka ostatniej sesji 5266.00",
        "uwagi": [
         "stop 1.13× ATR D1 od ceny: daleko, do przeliczenia po sesji",
@@ -754,51 +754,44 @@
    "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
    "waga": "średnia-wysoka",
    "uwagi": "cykliczne"
+  },
+  {
+   "data": "2026-12-17",
+   "godzina_pl": "18:00",
+   "rynek": "kawa",
+   "wydarzenie": "USDA FAS: Coffee World Markets and Trade (bilans 2026/27)",
+   "waga": "wysoka",
+   "uwagi": "data orientacyjna"
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-02T15:04:59Z",
+  "uruchomiono_utc": "2026-12-03T07:50:00Z",
   "bledy": {
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "418 wierszy, ostatni raport 2026-11-24, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "416 wierszy, ostatni raport 2026-11-24, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 5 kontr., kakao: 5 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-02T15:04:59Z",
-   "pogoda": "2026-12-02T15:04:59Z",
-   "krzywa": "2026-12-02T15:04:59Z",
-   "fx": "2026-12-02T15:04:59Z",
-   "dlugie": "2026-12-02T15:04:59Z",
+   "cot": "2026-12-03T07:50:00Z",
+   "pogoda": "2026-12-03T07:50:00Z",
+   "krzywa": "2026-12-03T07:50:00Z",
+   "fx": "2026-12-03T07:50:00Z",
+   "dlugie": "2026-12-03T07:50:00Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
  "alerty": [
   {
    "rynek": "kawa",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim wybicie_dol → zakres: przeliczyć plan i wiszące zlecenia"
-  },
-  {
-   "rynek": "kawa",
    "typ": "nieudane_wybicie",
    "opis": "nieudane wybicie dołem (263.40 < 265.00, zamknięcie 265.30)"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "zmiana_biasu",
-   "opis": "bias NEUTRAL → LONG (3/5)"
   }
  ]
 }
