@@ -16,10 +16,10 @@
    "pewnosc": 2,
    "setup": [
     "LONG",
-    3655,
-    3623.5,
-    3702.3,
-    3733.8
+    3755,
+    3717.5,
+    3811.3,
+    3848.8
    ]
   },
   "silver": {
@@ -34,14 +34,14 @@
    ]
   },
   "wti": {
-   "kierunek": "NEUTRAL",
-   "pewnosc": 1,
+   "kierunek": "SHORT",
+   "pewnosc": 2,
    "setup": [
-    "NEUTRAL",
-    87.15,
-    86.47,
-    88.17,
-    88.85
+    "SHORT",
+    85.35,
+    85.95,
+    84.45,
+    83.85
    ]
   },
   "ng": {
@@ -1290,19 +1290,29 @@
    "tp": "27 670 / 27 850"
   },
   "243": {
-   "status": "oczekuje (OCO z #244)",
+   "status": "zamknięte (TP1+TP2)",
    "sl": "3 623,5",
    "tp": "3 702,3 / 3 733,8"
   },
   "244": {
-   "status": "oczekuje (OCO z #243)",
+   "status": "anulowane (OCO)",
    "sl": "3 666,5",
    "tp": "3 745,3 / 3 776,8"
   },
   "245": {
-   "status": "oczekuje",
+   "status": "otwarta, SL na BE 45,40",
    "sl": "44,26",
    "tp": "47,11 / 47,99"
+  },
+  "246": {
+   "status": "oczekuje",
+   "sl": "3 717,5",
+   "tp": "3 811,3 / 3 848,8"
+  },
+  "247": {
+   "status": "oczekuje",
+   "sl": "85,95",
+   "tp": "84,45 / 83,85"
   }
  },
  "automat": {},
@@ -1310,5 +1320,5 @@
   "rano": "2026-12-03",
   "wieczor": "2026-12-02"
  },
- "zaktualizowano_utc": "2026-12-03T07:41:48Z"
+ "zaktualizowano_utc": "2026-12-03T13:52:00Z"
 }
