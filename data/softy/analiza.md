@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-03 20:28 PL
+# Softy: kawa i kakao, analiza z 2026-12-03 20:29 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): NEUTRAL 1/5 (suma +1.0)
+## Kawa (Arabica KC): NEUTRAL 2/5 (suma +1.5)
 
 - Cena 270,60 c/lb (2026-12-03T18:15:00Z UTC). ATR D1 6,48, ATR H1 (sesja) 2,54. 5 sesji -1.8%, 20 sesji -3.3%.
 - Reżim: **zakres** (ADX 17, cena w zakresie 10 sesji 265.00-284.65; nieudane wybicie dołem (264.55 < 265.00, zamknięcie 270.60)). Zakres 10 sesji 265,00–284,65 (20 sesji 265,00–288,30), EMA20 277,17, EMA50 287,02, SMA200 299,87.
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 17, cena w zakresie 10 sesji 265.00-284.65; nieudane wybicie dołem (264.55 < 265.00, zamknięcie 270.60) |
 | COT | +1.0 | fundusze net +5,690, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 99% normy, prognoza 16 dni 125% normy (średnia ważona regionów) |
-| Krzywa | -0.5 | KCZ26.NYB vs KCH27.NYB: +1.41%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 99% normy, prognoza 16 dni 147% normy (średnia ważona regionów) |
+| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.63%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.5 | USD/BRL 5.592, 5 sesji -4.0%: real mocnieje, rolnicy mniej sprzedają |
+| BRL | +0.5 | USD/BRL 5.653, 5 sesji -2.9%: real mocnieje, rolnicy mniej sprzedają |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.6%, wzrost w 62% lat |
 
 Opory: 274,75 (swing D1 ×1, ostatnio 2026-12-03, +0.64 ATR), 275,38 (R1, +0.74 ATR), 280,00 (okrągły poziom, +1.45 ATR), 280,17 (R2, +1.48 ATR)
@@ -28,7 +28,7 @@ Wsparcia: 269,97 (P, -0.10 ATR), 269,77 (swing D1 ×2, ostatnio 2026-09-23, -0.1
 | SHORT | limit: granica zakresu 284.65 (10 sesji), TP1 przed przeciwną granicą | 284,00 | 290,48 | 265,65 / 262,41 | 2.17 | +2.07 ATR | 18 | limit 2.07× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 269.77 przed TP1: rozważyć częściowe wyjście przed nim |
 | SHORT | stop: wybicie zakresu za 265.00: zmiana reżimu, wejście z kontynuacji | 264,35 | 277,31 | 238,44 / 225,48 | 1.72 | -0.96 ATR | 10 | ok |
 
-## Kakao (NY CC): NEUTRAL 1/5 (suma +1.0)
+## Kakao (NY CC): LONG 5/5 (suma +4.0)
 
 - Cena 5 349 USD/t (2026-12-03T18:15:00Z UTC). ATR D1 168, ATR H1 (sesja) 61. 5 sesji +0.9%, 20 sesji -2.0%.
 - Reżim: **zakres** (ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście). Zakres 10 sesji 4 833–5 385 (20 sesji 4 640–5 472), EMA20 5 223, EMA50 5 346, SMA200 4 696.
@@ -37,8 +37,8 @@ Wsparcia: 269,97 (P, -0.10 ATR), 269,77 (swing D1 ×2, ostatnio 2026-09-23, -0.1
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście |
 | COT | +1.0 | fundusze net -15,974, 6. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 207% normy, prognoza 16 dni 142% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.19%, 5 dni temu -2.13%, contango (zapasy wystarczają) |
+| Pogoda | +1.0 | opad 30 dni 207% normy, prognoza 16 dni 151% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | +0.5 | CCZ26.NYB vs CCH27.NYB: -0.47%, 5 dni temu -2.13%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.0%, wzrost w 58% lat |
 
