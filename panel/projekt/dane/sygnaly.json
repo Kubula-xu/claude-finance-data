@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-02T13:55:00Z",
+  "aktualizacja": "2026-12-03T07:45:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -12,32 +12,32 @@
       "atr": 443,
       "agenci": {
         "technika": [
-          "LONG",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "LONG",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "LONG",
-        "pewnosc": 2,
-        "powod": "Wzrost do 27 508. Limit 27 400."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Konsolidacja 27 190–27 600. Plan o 14:50 PL."
       },
       "setup": {
-        "kierunek": "LONG",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 27400,
         "sl": 27220,
         "tp1": 27670,
         "tp2": 27850,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#242)",
+        "status": "brak setupu rano 3.12",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -59,8 +59,8 @@
       "atr": 89.6,
       "agenci": {
         "technika": [
-          "NEUTRAL",
-          1
+          "LONG",
+          2
         ],
         "makro": [
           "NEUTRAL",
@@ -72,20 +72,20 @@
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Wybicie w górę do 3 670 spot po danych, sprzeczne z trendem. Bez wejścia."
+        "kierunek": "LONG",
+        "pewnosc": 2,
+        "powod": "Odwrócenie 3 569 → 3 694 spot. OCO: limit 3 655 albo stop 3 698."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
+        "kierunek": "LONG",
         "typ": "OCO limit/stop",
-        "wejscie": 3620,
-        "sl": 3650,
-        "tp1": 3575,
-        "tp2": 3545,
+        "wejscie": 3655,
+        "sl": 3623.5,
+        "tp1": 3702.3,
+        "tp2": 3733.8,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "brak setupu USA 2.12",
+        "status": "oczekuje (#243/#244)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -107,32 +107,32 @@
       "atr": 2.06,
       "agenci": {
         "technika": [
-          "NEUTRAL",
-          1
+          "LONG",
+          2
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "NEUTRAL",
-          1
+          "LONG",
+          2
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Bez czystego poziomu."
+        "kierunek": "LONG",
+        "pewnosc": 2,
+        "powod": "Noc 44,3 → 46,4. Limit 45,40."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
-        "typ": "OCO limit/stop",
-        "wejscie": 44.75,
-        "sl": 46.01,
-        "tp1": 42.86,
-        "tp2": 41.6,
+        "kierunek": "LONG",
+        "typ": "limit",
+        "wejscie": 45.4,
+        "sl": 44.26,
+        "tp1": 47.11,
+        "tp2": 47.99,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 2.12",
+        "status": "oczekuje (#245)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 43,85 (SL 45,11, TP 41,96 / 40,70). Spot = SI=F (marzec) − 0,17."
@@ -154,7 +154,7 @@
       "atr": 4.6,
       "agenci": {
         "technika": [
-          "NEUTRAL",
+          "SHORT",
           1
         ],
         "makro": [
@@ -162,14 +162,14 @@
           1
         ],
         "sentyment": [
-          "LONG",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Cofnięcie do 87,0 przed EIA 16:30 PL. Bez wejścia."
+        "powod": "Zejście 87,6 → 86,4, bez czystego poziomu."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -179,7 +179,7 @@
         "tp1": 88.17,
         "tp2": 88.85,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu USA 2.12",
+        "status": "brak setupu 3.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
