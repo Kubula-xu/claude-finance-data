@@ -1300,17 +1300,17 @@
    "tp": "3 745,3 / 3 776,8"
   },
   "245": {
-   "status": "otwarta, SL na BE 45,40",
+   "status": "zamknięte (koniec dnia)",
    "sl": "44,26",
    "tp": "47,11 / 47,99"
   },
   "246": {
-   "status": "oczekuje",
+   "status": "zamknięte (time stop)",
    "sl": "3 717,5",
    "tp": "3 811,3 / 3 848,8"
   },
   "247": {
-   "status": "oczekuje",
+   "status": "zamknięte (SL)",
    "sl": "85,95",
    "tp": "84,45 / 83,85"
   }
@@ -1320,5 +1320,5 @@
   "rano": "2026-12-03",
   "wieczor": "2026-12-02"
  },
- "zaktualizowano_utc": "2026-12-03T19:28:19Z"
+ "zaktualizowano_utc": "2026-12-03T21:26:09Z"
 }
