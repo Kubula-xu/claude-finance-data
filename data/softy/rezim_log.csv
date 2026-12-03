@@ -36,3 +36,4 @@ czas_utc,rynek,z,na,cena,opis
 2026-12-01T22:47:02Z,kawa,zakres,wybicie_dol,263.799988,zamknięcie/cena pod dołkiem 10 sesji 265.00
 2026-12-02T18:00:15Z,kawa,wybicie_dol,zakres,265.299988,"ADX 17, cena w zakresie 10 sesji 265.00-288.30; nieudane wybicie dołem (263.40 < 265.00, zamknięcie 265.30)"
 2026-12-02T18:00:15Z,kakao,zakres,wybicie_gora,5458.0,zamknięcie/cena nad szczytem 10 sesji 5385.00
+2026-12-03T19:28:19Z,kakao,wybicie_gora,zakres,5349.0,"ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście"
