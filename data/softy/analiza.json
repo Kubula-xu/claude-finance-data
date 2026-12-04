@@ -1,7 +1,7 @@
 {
- "wygenerowano_utc": "2026-12-03T19:29:00Z",
- "wygenerowano_pl": "2026-12-03 20:29 PL",
- "kapital_usd": 10509578.0,
+ "wygenerowano_utc": "2026-12-04T09:58:39Z",
+ "wygenerowano_pl": "2026-12-04 10:58 PL",
+ "kapital_usd": 10538470.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
   "FRONTRUN_ATR": 0.1,
@@ -14,129 +14,129 @@
    "kontrakt": "KC (37 500 lb)",
    "sesja_ice_pl": "10:15-19:30",
    "kontekst": {
-    "cena": 270.600006,
-    "czas_notowania_utc": "2026-12-03T18:15:00Z",
+    "cena": 275.0,
+    "czas_notowania_utc": "2026-12-03T16:30:00Z",
     "sesja_w_trakcie": false,
-    "atr_d1": 6.48,
-    "atr_h1_sesja": 2.54,
+    "atr_d1": 6.23,
+    "atr_h1_sesja": 2.6,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-03",
-     "o": 283.850006,
-     "h": 274.75,
-     "l": 264.549988,
-     "c": 270.600006
+     "o": 277.100006,
+     "h": 277.100006,
+     "l": 275.0,
+     "c": 275.350006
     },
-    "zmiana_5s_proc": -1.83,
-    "zmiana_20s_proc": -3.27
+    "zmiana_5s_proc": -0.11,
+    "zmiana_20s_proc": -1.57
    },
    "rezim": {
     "typ": "zakres",
     "kierunek": "NEUTRAL",
-    "opis": "ADX 17, cena w zakresie 10 sesji 265.00-284.65; nieudane wybicie dołem (264.55 < 265.00, zamknięcie 270.60)",
-    "adx": 16.6,
-    "di_plus": 25.6,
-    "di_minus": 39.6,
-    "ema20": 277.17,
-    "ema50": 287.02,
-    "sma100": 307.05,
-    "sma200": 299.87,
+    "opis": "ADX 15, cena w zakresie 10 sesji 265.00-284.65",
+    "adx": 15.3,
+    "di_plus": 33.5,
+    "di_minus": 35.7,
+    "ema20": 277.62,
+    "ema50": 287.2,
+    "sma100": 307.1,
+    "sma200": 299.89,
     "zakres_gora": 284.65,
     "zakres_dol": 265.0,
     "zakres20_gora": 288.3,
     "zakres20_dol": 265.0,
-    "pozycja_w_zakresie_proc": 28,
-    "zmiennosc_20d_roczna_proc": 29.8
+    "pozycja_w_zakresie_proc": 51,
+    "zmiennosc_20d_roczna_proc": 30.5
    },
    "poziomy": {
     "opory": [
      {
+      "poziom": 275.82,
       "sila": 1,
-      "ostatnio": "2026-12-03",
-      "poziom": 274.75,
-      "zrodlo": "swing D1 ×1, ostatnio 2026-12-03",
-      "odleglosc_atr": 0.64
+      "zrodlo": "P",
+      "odleglosc_atr": 0.13
      },
      {
-      "poziom": 275.38,
+      "sila": 2,
+      "ostatnio": "2026-12-03",
+      "poziom": 276.05,
+      "zrodlo": "swing D1 ×2, ostatnio 2026-12-03",
+      "odleglosc_atr": 0.17
+     },
+     {
+      "poziom": 276.63,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": 0.74
+      "odleglosc_atr": 0.26
+     },
+     {
+      "poziom": 277.92,
+      "sila": 1,
+      "zrodlo": "R2",
+      "odleglosc_atr": 0.47
      },
      {
       "poziom": 280,
       "sila": 1,
       "zrodlo": "okrągły poziom",
-      "odleglosc_atr": 1.45
-     },
-     {
-      "poziom": 280.17,
-      "sila": 1,
-      "zrodlo": "R2",
-      "odleglosc_atr": 1.48
+      "odleglosc_atr": 0.8
      },
      {
       "sila": 1,
       "ostatnio": "2026-10-29",
       "poziom": 280.8,
       "zrodlo": "swing D1 ×1, ostatnio 2026-10-29",
-      "odleglosc_atr": 1.57
-     },
-     {
-      "sila": 2,
-      "ostatnio": "2026-11-30",
-      "poziom": 283.68,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-11-30",
-      "odleglosc_atr": 2.02
+      "odleglosc_atr": 0.93
      }
     ],
     "wsparcia": [
      {
-      "poziom": 269.97,
+      "poziom": 274.53,
       "sila": 1,
-      "zrodlo": "P",
-      "odleglosc_atr": -0.1
+      "zrodlo": "S1",
+      "odleglosc_atr": -0.08
+     },
+     {
+      "poziom": 273.72,
+      "sila": 1,
+      "zrodlo": "S2",
+      "odleglosc_atr": -0.21
      },
      {
       "sila": 2,
       "ostatnio": "2026-09-23",
       "poziom": 269.77,
       "zrodlo": "swing D1 ×2, ostatnio 2026-09-23",
-      "odleglosc_atr": -0.13
-     },
-     {
-      "sila": 3,
-      "ostatnio": "2026-12-03",
-      "poziom": 265.42,
-      "zrodlo": "swing D1 ×3, ostatnio 2026-12-03",
-      "odleglosc_atr": -0.8
-     },
-     {
-      "poziom": 265.18,
-      "sila": 1,
-      "zrodlo": "S1",
       "odleglosc_atr": -0.84
      },
      {
-      "poziom": 264.55,
-      "sila": 2,
-      "zrodlo": "dołek 5 sesji",
-      "odleglosc_atr": -0.93
+      "sila": 1,
+      "ostatnio": "2026-12-01",
+      "poziom": 267.25,
+      "zrodlo": "swing D1 ×1, ostatnio 2026-12-01",
+      "odleglosc_atr": -1.24
      },
      {
-      "poziom": 260,
-      "sila": 1,
-      "zrodlo": "okrągły poziom",
-      "odleglosc_atr": -1.64
+      "poziom": 267.25,
+      "sila": 2,
+      "zrodlo": "dołek 5 sesji",
+      "odleglosc_atr": -1.24
+     },
+     {
+      "sila": 2,
+      "ostatnio": "2026-11-25",
+      "poziom": 265.85,
+      "zrodlo": "swing D1 ×2, ostatnio 2026-11-25",
+      "odleglosc_atr": -1.47
      }
     ],
     "pivoty": {
-     "P": 269.97,
-     "R1": 275.38,
-     "S1": 265.18,
-     "R2": 280.17,
-     "S2": 259.77
+     "P": 275.82,
+     "R1": 276.63,
+     "S1": 274.53,
+     "R2": 277.92,
+     "S2": 273.72
     },
     "baza_pivotow": "2026-12-03"
    },
@@ -144,7 +144,7 @@
     {
      "czynnik": "Technika (reżim)",
      "wynik": 0.0,
-     "opis": "ADX 17, cena w zakresie 10 sesji 265.00-284.65; nieudane wybicie dołem (264.55 < 265.00, zamknięcie 270.60)"
+     "opis": "ADX 15, cena w zakresie 10 sesji 265.00-284.65"
     },
     {
      "czynnik": "COT",
@@ -259,11 +259,11 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.6%, wzrost w 62% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.5%, wzrost w 62% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.22,
-      "mediana_proc": 1.63,
+      "srednia_proc": 2.85,
+      "mediana_proc": 1.46,
       "proc_lat_wzrost": 62
      }
     }
@@ -280,38 +280,38 @@
       {
        "kierunek": "LONG",
        "typ": "limit",
-       "wejscie": 265.65,
-       "sl": 259.17,
-       "tp1": 284.0,
-       "tp2": 287.24,
-       "r_pkt": 6.48,
+       "wejscie": 265.62,
+       "sl": 259.39,
+       "tp1": 284.03,
+       "tp2": 287.14,
+       "r_pkt": 6.23,
        "r_atr": 1.0,
-       "rr_tp1_netto": 2.17,
-       "odleglosc_atr": -0.76,
-       "kontrakty": 17.9,
-       "ryzyko_usd": 52548,
+       "rr_tp1_netto": 2.25,
+       "odleglosc_atr": -1.5,
+       "kontrakty": 18.5,
+       "ryzyko_usd": 52692,
        "uzasadnienie": "granica zakresu 265.00 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
-        "limit 0.76× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
-        "silny poziom 283.68 przed TP1: rozważyć częściowe wyjście przed nim"
+        "limit 1.50× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
+        "silny poziom 276.05 przed TP1: rozważyć częściowe wyjście przed nim"
        ]
       },
       {
        "kierunek": "LONG",
        "typ": "stop",
-       "wejscie": 285.3,
-       "sl": 272.34,
-       "tp1": 311.21,
-       "tp2": 324.17,
-       "r_pkt": 12.96,
+       "wejscie": 285.27,
+       "sl": 272.81,
+       "tp1": 310.2,
+       "tp2": 322.67,
+       "r_pkt": 12.46,
        "r_atr": 2.0,
-       "rr_tp1_netto": 1.72,
-       "odleglosc_atr": 2.27,
-       "kontrakty": 9.8,
-       "ryzyko_usd": 52548,
+       "rr_tp1_netto": 1.71,
+       "odleglosc_atr": 1.65,
+       "kontrakty": 10.2,
+       "ryzyko_usd": 52692,
        "uzasadnienie": "wybicie zakresu za 284.65: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
-        "stop 2.27× ATR D1 od ceny: daleko, do przeliczenia po sesji"
+        "stop 1.65× ATR D1 od ceny: daleko, do przeliczenia po sesji"
        ]
       }
      ],
@@ -324,37 +324,39 @@
       {
        "kierunek": "SHORT",
        "typ": "limit",
-       "wejscie": 284.0,
-       "sl": 290.48,
-       "tp1": 265.65,
-       "tp2": 262.41,
-       "r_pkt": 6.48,
+       "wejscie": 284.03,
+       "sl": 290.26,
+       "tp1": 265.62,
+       "tp2": 262.51,
+       "r_pkt": 6.23,
        "r_atr": 1.0,
-       "rr_tp1_netto": 2.17,
-       "odleglosc_atr": 2.07,
-       "kontrakty": 17.9,
-       "ryzyko_usd": 52548,
+       "rr_tp1_netto": 2.25,
+       "odleglosc_atr": 1.45,
+       "kontrakty": 18.5,
+       "ryzyko_usd": 52692,
        "uzasadnienie": "granica zakresu 284.65 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
-        "limit 2.07× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
+        "limit 1.45× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
         "silny poziom 269.77 przed TP1: rozważyć częściowe wyjście przed nim"
        ]
       },
       {
        "kierunek": "SHORT",
        "typ": "stop",
-       "wejscie": 264.35,
-       "sl": 277.31,
-       "tp1": 238.44,
-       "tp2": 225.48,
-       "r_pkt": 12.96,
+       "wejscie": 264.38,
+       "sl": 276.84,
+       "tp1": 239.45,
+       "tp2": 226.98,
+       "r_pkt": 12.46,
        "r_atr": 2.0,
-       "rr_tp1_netto": 1.72,
-       "odleglosc_atr": -0.96,
-       "kontrakty": 9.8,
-       "ryzyko_usd": 52548,
+       "rr_tp1_netto": 1.71,
+       "odleglosc_atr": -1.7,
+       "kontrakty": 10.2,
+       "ryzyko_usd": 52692,
        "uzasadnienie": "wybicie zakresu za 265.00: zmiana reżimu, wejście z kontynuacji",
-       "uwagi": []
+       "uwagi": [
+        "stop 1.70× ATR D1 od ceny: daleko, do przeliczenia po sesji"
+       ]
       }
      ],
      "zasada": "obie nogi jako OCO; anulować, gdy D1 zamknie się za SL nogi limit; przeliczyć codziennie przed otwarciem ICE"
@@ -367,130 +369,129 @@
    "kontrakt": "CC (10 t)",
    "sesja_ice_pl": "10:45-19:30",
    "kontekst": {
-    "cena": 5349.0,
-    "czas_notowania_utc": "2026-12-03T18:15:00Z",
+    "cena": 5191.0,
+    "czas_notowania_utc": "2026-11-23T16:30:00Z",
     "sesja_w_trakcie": false,
-    "atr_d1": 168.21,
-    "atr_h1_sesja": 61.44,
+    "atr_d1": 159.29,
+    "atr_h1_sesja": 87.47,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-03",
-     "o": 5164.0,
-     "h": 5497.0,
-     "l": 5294.0,
-     "c": 5349.0
+     "o": 5246.0,
+     "h": 5246.0,
+     "l": 5246.0,
+     "c": 5246.0
     },
-    "zmiana_5s_proc": 0.89,
-    "zmiana_20s_proc": -1.96
+    "zmiana_5s_proc": -1.06,
+    "zmiana_20s_proc": -3.85
    },
    "rezim": {
     "typ": "zakres",
     "kierunek": "NEUTRAL",
-    "opis": "ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście",
-    "adx": 18.4,
-    "di_plus": 29.4,
-    "di_minus": 24.4,
-    "ema20": 5222.87,
-    "ema50": 5346.3,
-    "sma100": 5582.24,
-    "sma200": 4695.82,
+    "opis": "ADX 18, cena w zakresie 10 sesji 4833.00-5385.00",
+    "adx": 18.3,
+    "di_plus": 24.1,
+    "di_minus": 28.6,
+    "ema20": 5213.06,
+    "ema50": 5342.26,
+    "sma100": 5581.21,
+    "sma200": 4695.31,
     "zakres_gora": 5385.0,
     "zakres_dol": 4833.0,
     "zakres20_gora": 5472.0,
     "zakres20_dol": 4640.0,
-    "pozycja_w_zakresie_proc": 93,
-    "zmiennosc_20d_roczna_proc": 48.5
+    "pozycja_w_zakresie_proc": 65,
+    "zmiennosc_20d_roczna_proc": 48.7
    },
    "poziomy": {
     "opory": [
      {
-      "poziom": 5380.0,
+      "sila": 4,
+      "ostatnio": "2026-12-03",
+      "poziom": 5226.25,
+      "zrodlo": "swing D1 ×4, ostatnio 2026-12-03",
+      "odleglosc_atr": 0.22
+     },
+     {
+      "poziom": 5246.0,
       "sila": 1,
       "zrodlo": "P",
-      "odleglosc_atr": 0.18
+      "odleglosc_atr": 0.35
      },
      {
-      "sila": 3,
-      "ostatnio": "2026-11-27",
-      "poziom": 5413.67,
-      "zrodlo": "swing D1 ×3, ostatnio 2026-11-27",
-      "odleglosc_atr": 0.38
-     },
-     {
-      "poziom": 5466.0,
+      "poziom": 5246.0,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": 0.7
+      "odleglosc_atr": 0.35
      },
      {
-      "poziom": 5497.0,
-      "sila": 2,
-      "zrodlo": "szczyt 5 sesji",
-      "odleglosc_atr": 0.88
-     },
-     {
-      "poziom": 5500,
+      "poziom": 5246.0,
       "sila": 1,
-      "zrodlo": "okrągły poziom",
-      "odleglosc_atr": 0.9
+      "zrodlo": "S1",
+      "odleglosc_atr": 0.35
      },
      {
-      "sila": 2,
-      "ostatnio": "2026-12-03",
-      "poziom": 5515.5,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-12-03",
-      "odleglosc_atr": 0.99
+      "poziom": 5246.0,
+      "sila": 1,
+      "zrodlo": "R2",
+      "odleglosc_atr": 0.35
+     },
+     {
+      "poziom": 5246.0,
+      "sila": 1,
+      "zrodlo": "S2",
+      "odleglosc_atr": 0.35
      }
     ],
     "wsparcia": [
      {
       "sila": 1,
-      "ostatnio": "2026-12-03",
-      "poziom": 5294.0,
-      "zrodlo": "swing D1 ×1, ostatnio 2026-12-03",
-      "odleglosc_atr": -0.33
-     },
-     {
-      "poziom": 5263.0,
-      "sila": 1,
-      "zrodlo": "S1",
-      "odleglosc_atr": -0.51
-     },
-     {
-      "sila": 2,
-      "ostatnio": "2026-11-16",
-      "poziom": 5206.5,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-11-16",
-      "odleglosc_atr": -0.85
-     },
-     {
-      "poziom": 5177.0,
-      "sila": 1,
-      "zrodlo": "S2",
-      "odleglosc_atr": -1.02
-     },
-     {
-      "sila": 1,
       "ostatnio": "2026-09-22",
       "poziom": 5111.0,
       "zrodlo": "swing D1 ×1, ostatnio 2026-09-22",
-      "odleglosc_atr": -1.41
+      "odleglosc_atr": -0.5
      },
      {
       "sila": 3,
       "ostatnio": "2026-11-30",
       "poziom": 5075.0,
       "zrodlo": "swing D1 ×3, ostatnio 2026-11-30",
-      "odleglosc_atr": -1.63
+      "odleglosc_atr": -0.73
+     },
+     {
+      "poziom": 5074.0,
+      "sila": 2,
+      "zrodlo": "dołek 5 sesji",
+      "odleglosc_atr": -0.73
+     },
+     {
+      "poziom": 5000,
+      "sila": 1,
+      "zrodlo": "okrągły poziom",
+      "odleglosc_atr": -1.2
+     },
+     {
+      "sila": 2,
+      "ostatnio": "2026-07-28",
+      "poziom": 4970.5,
+      "zrodlo": "swing D1 ×2, ostatnio 2026-07-28",
+      "odleglosc_atr": -1.38
+     },
+     {
+      "sila": 2,
+      "ostatnio": "2026-11-18",
+      "poziom": 4816.5,
+      "zrodlo": "swing D1 ×2, ostatnio 2026-11-18",
+      "odleglosc_atr": -2.35
      }
     ],
     "pivoty": {
-     "P": 5380.0,
-     "R1": 5466.0,
-     "S1": 5263.0,
-     "R2": 5583.0,
-     "S2": 5177.0
+     "P": 5246.0,
+     "R1": 5246.0,
+     "S1": 5246.0,
+     "R2": 5246.0,
+     "S2": 5246.0
     },
     "baza_pivotow": "2026-12-03"
    },
@@ -498,7 +499,7 @@
     {
      "czynnik": "Technika (reżim)",
      "wynik": 0.0,
-     "opis": "ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście"
+     "opis": "ADX 18, cena w zakresie 10 sesji 4833.00-5385.00"
     },
     {
      "czynnik": "COT",
@@ -608,18 +609,18 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.0%, wzrost w 58% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.4%, wzrost w 54% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.39,
-      "mediana_proc": 1.97,
-      "proc_lat_wzrost": 58
+      "srednia_proc": 2.23,
+      "mediana_proc": 1.45,
+      "proc_lat_wzrost": 54
      }
     }
    ],
-   "suma": 4.0,
+   "suma": 2.5,
    "bias": "LONG",
-   "pewnosc": 5,
+   "pewnosc": 3,
    "brak_danych": [],
    "plan": [
     {
@@ -629,37 +630,38 @@
       {
        "kierunek": "LONG",
        "typ": "limit",
-       "wejscie": 4849.82,
-       "sl": 4681.61,
-       "tp1": 5368.18,
-       "tp2": 5452.29,
-       "r_pkt": 168.21,
+       "wejscie": 4848.93,
+       "sl": 4689.64,
+       "tp1": 5369.07,
+       "tp2": 5448.71,
+       "r_pkt": 159.29,
        "r_atr": 1.0,
-       "rr_tp1_netto": 2.09,
-       "odleglosc_atr": -2.97,
-       "kontrakty": 11.8,
-       "ryzyko_usd": 26274,
+       "rr_tp1_netto": 2.19,
+       "odleglosc_atr": -2.15,
+       "kontrakty": 12.4,
+       "ryzyko_usd": 26346,
        "uzasadnienie": "granica zakresu 4833.00 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
-        "limit 2.97× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop"
+        "limit 2.15× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
+        "silny poziom 5226.25 przed TP1: rozważyć częściowe wyjście przed nim"
        ]
       },
       {
        "kierunek": "LONG",
        "typ": "stop",
-       "wejscie": 5401.82,
-       "sl": 4981.29,
-       "tp1": 6242.89,
-       "tp2": 6663.43,
-       "r_pkt": 420.54,
+       "wejscie": 5400.93,
+       "sl": 5002.71,
+       "tp1": 6197.36,
+       "tp2": 6595.57,
+       "r_pkt": 398.21,
        "r_atr": 2.5,
-       "rr_tp1_netto": 1.66,
-       "odleglosc_atr": 0.31,
-       "kontrakty": 5.5,
-       "ryzyko_usd": 26274,
+       "rr_tp1_netto": 1.64,
+       "odleglosc_atr": 1.32,
+       "kontrakty": 5.8,
+       "ryzyko_usd": 26346,
        "uzasadnienie": "wybicie zakresu za 5385.00: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
-        "silny poziom 5497.0 przed TP1: rozważyć częściowe wyjście przed nim"
+        "stop 1.32× ATR D1 od ceny: daleko, do przeliczenia po sesji"
        ]
       }
      ],
@@ -672,37 +674,38 @@
       {
        "kierunek": "SHORT",
        "typ": "limit",
-       "wejscie": 5368.18,
-       "sl": 5536.39,
-       "tp1": 4849.82,
-       "tp2": 4765.71,
-       "r_pkt": 168.21,
+       "wejscie": 5369.07,
+       "sl": 5528.36,
+       "tp1": 4848.93,
+       "tp2": 4769.29,
+       "r_pkt": 159.29,
        "r_atr": 1.0,
-       "rr_tp1_netto": 2.09,
-       "odleglosc_atr": 0.11,
-       "kontrakty": 11.8,
-       "ryzyko_usd": 26274,
+       "rr_tp1_netto": 2.19,
+       "odleglosc_atr": 1.12,
+       "kontrakty": 12.4,
+       "ryzyko_usd": 26346,
        "uzasadnienie": "granica zakresu 5385.00 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
-        "silny poziom 5206.5 przed TP1: rozważyć częściowe wyjście przed nim"
+        "limit 1.12× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
+        "silny poziom 5075.0 przed TP1: rozważyć częściowe wyjście przed nim"
        ]
       },
       {
        "kierunek": "SHORT",
        "typ": "stop",
-       "wejscie": 4816.18,
-       "sl": 5236.71,
-       "tp1": 3975.11,
-       "tp2": 3554.57,
-       "r_pkt": 420.54,
+       "wejscie": 4817.07,
+       "sl": 5215.29,
+       "tp1": 4020.64,
+       "tp2": 3622.43,
+       "r_pkt": 398.21,
        "r_atr": 2.5,
-       "rr_tp1_netto": 1.66,
-       "odleglosc_atr": -3.17,
-       "kontrakty": 5.5,
-       "ryzyko_usd": 26274,
+       "rr_tp1_netto": 1.64,
+       "odleglosc_atr": -2.35,
+       "kontrakty": 5.8,
+       "ryzyko_usd": 26346,
        "uzasadnienie": "wybicie zakresu za 4833.00: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
-        "stop 3.17× ATR D1 od ceny: daleko, do przeliczenia po sesji"
+        "stop 2.35× ATR D1 od ceny: daleko, do przeliczenia po sesji"
        ]
       }
      ],
@@ -760,6 +763,14 @@
    "wydarzenie": "USDA FAS: Coffee World Markets and Trade (bilans 2026/27)",
    "waga": "wysoka",
    "uwagi": "data orientacyjna"
+  },
+  {
+   "data": "2026-12-18",
+   "godzina_pl": "21:30",
+   "rynek": "oba",
+   "wydarzenie": "CFTC COT (stan na wtorek)",
+   "waga": "średnia",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {
@@ -785,26 +796,5 @@
    "ice": "2026-10-21T18:42:06Z"
   }
  },
- "alerty": [
-  {
-   "rynek": "kawa",
-   "typ": "nieudane_wybicie",
-   "opis": "nieudane wybicie dołem (264.55 < 265.00, zamknięcie 270.60)"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim wybicie_gora → zakres: przeliczyć plan i wiszące zlecenia"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "nieudane_wybicie",
-   "opis": "nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "zmiana_biasu",
-   "opis": "bias LONG → NEUTRAL (1/5)"
-  }
- ]
+ "alerty": []
 }
