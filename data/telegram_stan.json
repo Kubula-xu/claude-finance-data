@@ -1330,12 +1330,12 @@
    "tp": "42,07 / 41,05"
   },
   "251": {
-   "status": "oczekuje",
+   "status": "anulowane",
    "sl": "3 635",
    "tp": "3 747,5 / 3 792,5"
   },
   "252": {
-   "status": "oczekuje",
+   "status": "zamknięte (TP1 + BE)",
    "sl": "83,23",
    "tp": "81,91 / 81,38"
   }
@@ -1345,5 +1345,5 @@
   "rano": "2026-12-04",
   "wieczor": "2026-12-03"
  },
- "zaktualizowano_utc": "2026-12-04T18:53:34Z"
+ "zaktualizowano_utc": "2026-12-04T21:26:04Z"
 }
