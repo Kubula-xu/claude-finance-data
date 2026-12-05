@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-05 01:54 PL
+# Softy: kawa i kakao, analiza z 2026-12-05 02:33 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -52,10 +52,6 @@ Wsparcia: 5 428 (swing D1 ×2, ostatnio 2026-10-08, -0.19 ATR), 5 428 (P, -0.19 
 | LONG | stop: kontynuacja: przebicie szczytu ostatniej sesji 5495.00 | 5 512 | 5 097 | 6 341 / 6 755 | 1.65 | +0.32 ATR | 6 | silny poziom 5583.67 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.65 < 2.0: według ryzyko.md 10a nie składać |
 | SHORT (pod prąd) | limit: cofnięcie do 5583.67 (swing D1 ×3, ostatnio 2026-11-02) | 5 567 | 5 982 | 4 738 / 4 324 | 1.65 | +0.65 ATR | 6 | silny poziom 5428.0 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.65 < 2.0: według ryzyko.md 10a nie składać |
 | SHORT (pod prąd) | stop: kontynuacja: przebicie dołka ostatniej sesji 5329.00 | 5 312 | 5 727 | 4 483 / 4 069 | 1.65 | -0.88 ATR | 6 | R:R po kosztach 1.65 < 2.0: według ryzyko.md 10a nie składać |
-
-## Alerty
-
-- kawa: bias NEUTRAL → LONG (3/5)
 
 ## Kalendarz (14 dni)
 

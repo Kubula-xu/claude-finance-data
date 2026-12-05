@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-05T00:54:07Z",
- "wygenerowano_pl": "2026-12-05 01:54 PL",
+ "wygenerowano_utc": "2026-12-05T01:33:47Z",
+ "wygenerowano_pl": "2026-12-05 02:33 PL",
  "kapital_usd": 10558102.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -784,11 +784,5 @@
    "ice": "2026-10-21T18:42:06Z"
   }
  },
- "alerty": [
-  {
-   "rynek": "kawa",
-   "typ": "zmiana_biasu",
-   "opis": "bias NEUTRAL → LONG (3/5)"
-  }
- ]
+ "alerty": []
 }
