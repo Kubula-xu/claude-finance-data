@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-04 19:53 PL
+# Softy: kawa i kakao, analiza z 2026-12-05 01:54 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): NEUTRAL 1/5 (suma +0.5)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
 
 - Cena 267,45 c/lb (2026-12-04T18:15:00Z UTC). ATR D1 6,23, ATR H1 (sesja) 2,37. 5 sesji -4.8%, 20 sesji -3.5%.
 - Reżim: **zakres** (ADX 15, cena w zakresie 10 sesji 265.00-284.00). Zakres 10 sesji 265,00–284,00 (20 sesji 265,00–288,30), EMA20 276,65, EMA50 286,43, SMA200 299,79.
@@ -10,12 +10,12 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Czynnik | Wynik | Opis |
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 15, cena w zakresie 10 sesji 265.00-284.00 |
-| COT | +1.0 | fundusze net +5,690, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 99% normy, prognoza 16 dni 137% normy (średnia ważona regionów) |
-| Krzywa | -0.5 | KCZ26.NYB vs KCH27.NYB: +1.12%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie) |
+| COT | +1.0 | fundusze net +4,358, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
+| Pogoda | +0.0 | opad 30 dni 101% normy, prognoza 16 dni 118% normy (średnia ważona regionów) |
+| Krzywa | +1.0 | KCZ26.NYB vs KCH27.NYB: +2.82%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.698, 5 sesji +0.8% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.5%, wzrost w 62% lat |
+| BRL | +0.0 | USD/BRL 5.659, 5 sesji +0.1% |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.1%, wzrost w 58% lat |
 
 Opory: 268,97 (P, +0.24 ATR), 269,77 (swing D1 ×2, ostatnio 2026-09-23, +0.37 ATR), 270,83 (R1, +0.54 ATR), 272,35 (swing D1 ×1, ostatnio 2026-12-04, +0.79 ATR)
 
@@ -23,12 +23,12 @@ Wsparcia: 267,10 (dołek 5 sesji, -0.06 ATR), 266,27 (swing D1 ×3, ostatnio 202
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
-| LONG | limit: granica zakresu 265.00 (10 sesji), TP1 przed przeciwną granicą | 265,62 | 259,39 | 283,38 / 286,49 | 2.16 | -0.29 ATR | 18 | silny poziom 269.77 przed TP1: rozważyć częściowe wyjście przed nim |
+| LONG | limit: granica zakresu 265.00 (10 sesji), TP1 przed przeciwną granicą | 265,62 | 259,39 | 283,38 / 286,49 | 2.16 | -0.29 ATR | 19 | silny poziom 269.77 przed TP1: rozważyć częściowe wyjście przed nim |
 | LONG | stop: wybicie zakresu za 284.00: zmiana reżimu, wejście z kontynuacji | 284,62 | 272,16 | 309,55 / 322,02 | 1.71 | +2.76 ATR | 10 | stop 2.76× ATR D1 od ceny: daleko, do przeliczenia po sesji |
-| SHORT | limit: granica zakresu 284.00 (10 sesji), TP1 przed przeciwną granicą | 283,38 | 289,61 | 265,62 / 262,51 | 2.16 | +2.56 ATR | 18 | limit 2.56× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 267.1 przed TP1: rozważyć częściowe wyjście przed nim |
+| SHORT | limit: granica zakresu 284.00 (10 sesji), TP1 przed przeciwną granicą | 283,38 | 289,61 | 265,62 / 262,51 | 2.16 | +2.56 ATR | 19 | limit 2.56× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 267.1 przed TP1: rozważyć częściowe wyjście przed nim |
 | SHORT | stop: wybicie zakresu za 265.00: zmiana reżimu, wejście z kontynuacji | 264,38 | 276,84 | 239,45 / 226,98 | 1.71 | -0.49 ATR | 10 | ok |
 
-## Kakao (NY CC): LONG 3/5 (suma +2.0)
+## Kakao (NY CC): LONG 3/5 (suma +2.5)
 
 - Cena 5 459 USD/t (2026-12-04T18:15:00Z UTC). ATR D1 166, ATR H1 (sesja) 60. 5 sesji +1.4%, 20 sesji +5.4%.
 - Reżim: **wybicie gora** (zamknięcie/cena nad szczytem 10 sesji 5385.00). Zakres 10 sesji 4 890–5 385 (20 sesji 4 640–5 434), EMA20 5 236, EMA50 5 347, SMA200 4 708.
@@ -36,9 +36,9 @@ Wsparcia: 267,10 (dołek 5 sesji, -0.06 ATR), 266,27 (swing D1 ×3, ostatnio 202
 | Czynnik | Wynik | Opis |
 |---|---|---|
 | Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 5385.00 |
-| COT | +1.0 | fundusze net -15,974, 6. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 192% normy, prognoza 16 dni 140% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.5 | CCZ26.NYB vs CCH27.NYB: -3.74%, 5 dni temu -2.13%, contango (zapasy wystarczają) |
+| COT | +1.0 | fundusze net -16,431, 5. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
+| Pogoda | +1.0 | opad 30 dni 188% normy, prognoza 16 dni 139% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.82%, 5 dni temu -2.13%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.4%, wzrost w 54% lat |
 
@@ -55,14 +55,12 @@ Wsparcia: 5 428 (swing D1 ×2, ostatnio 2026-10-08, -0.19 ATR), 5 428 (P, -0.19 
 
 ## Alerty
 
-- kakao: reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia
-- kakao: bias NEUTRAL → LONG (3/5)
+- kawa: bias NEUTRAL → LONG (3/5)
 
 ## Kalendarz (14 dni)
 
 | Data | Godz. PL | Rynek | Wydarzenie | Waga |
 |---|---|---|---|---|
-| 2026-12-04 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2026-12-07 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-10 |  | kawa | CONAB: 4. szacunek zbiorów kawy w Brazylii 2026 | wysoka |
 | 2026-12-11 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
