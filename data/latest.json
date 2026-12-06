@@ -11,7 +11,7 @@
     "data": "2026-12-04",
     "open": 27676.5,
     "high": 27737.0,
-    "low": 26819.0
+    "low": 26818.75
    }
   },
   "ndx": {
@@ -116,13 +116,13 @@
    "symbol": "DX-Y.NYB",
    "opis": "Indeks dolara DXY",
    "cena": 104.945,
-   "czas_notowania_utc": "2026-12-04T21:45:00Z",
-   "poprzednie_zamkniecie": 105.040001,
-   "zmiana_pct": -0.09,
+   "czas_notowania_utc": "2026-12-06T22:00:00Z",
+   "poprzednie_zamkniecie": 104.900002,
+   "zmiana_pct": 0.043,
    "dzien": {
-    "data": "2026-12-04",
-    "open": 105.120003,
-    "high": 105.309998,
+    "data": "2026-12-06",
+    "open": 104.945,
+    "high": 105.307999,
     "low": 104.650002
    }
   },
@@ -162,16 +162,16 @@
    "ask": 3795.177,
    "czas_notowania_utc": "2026-12-04T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -22.715,
+   "baza_vs_futures": -18.767,
    "futures": "GC=F",
    "dzien": {
     "data": "2026-12-04",
-    "open": 3736.3851,
-    "high": 3799.085,
-    "low": 3630.8851
+    "open": 3740.3326,
+    "high": 3803.0325,
+    "low": 3634.8326
    },
-   "poprzednie_zamkniecie": 3748.1849,
-   "zmiana_pct": 1.247
+   "poprzednie_zamkniecie": 3752.1324,
+   "zmiana_pct": 1.14
   },
   "xagusd": {
    "symbol": "XAG/USD spot",
@@ -181,18 +181,18 @@
    "ask": 46.334,
    "czas_notowania_utc": "2026-12-04T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -0.115,
+   "baza_vs_futures": -0.073,
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-04",
-    "open": 46.05,
-    "high": 46.49,
-    "low": 43.085
+    "open": 46.0915,
+    "high": 46.5315,
+    "low": 43.1265
    },
-   "poprzednie_zamkniecie": 45.811,
-   "zmiana_pct": 1.1
+   "poprzednie_zamkniecie": 45.8525,
+   "zmiana_pct": 1.009
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-06T15:15:59Z"
+ "zaktualizowano_utc": "2026-12-06T22:27:04Z"
 }
