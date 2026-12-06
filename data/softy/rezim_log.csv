@@ -38,3 +38,4 @@ czas_utc,rynek,z,na,cena,opis
 2026-12-02T18:00:15Z,kakao,zakres,wybicie_gora,5458.0,zamknięcie/cena nad szczytem 10 sesji 5385.00
 2026-12-03T19:28:19Z,kakao,wybicie_gora,zakres,5349.0,"ADX 18, cena w zakresie 10 sesji 4833.00-5385.00; nieudane wybicie górą (5497.00 > 5385.00, zamknięcie 5349.00): uwaga na pułapkę albo drugie podejście"
 2026-12-04T18:53:34Z,kakao,zakres,wybicie_gora,5459.0,zamknięcie/cena nad szczytem 10 sesji 5385.00
+2026-12-06T05:52:32Z,kakao,wybicie_gora,zakres,5305.0,"ADX 18, cena w zakresie 10 sesji 4890.00-5385.00; nieudane wybicie górą (5495.00 > 5385.00, zamknięcie 5305.00): uwaga na pułapkę albo drugie podejście"
