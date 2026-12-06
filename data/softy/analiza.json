@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-06T05:52:32Z",
- "wygenerowano_pl": "2026-12-06 06:52 PL",
+ "wygenerowano_utc": "2026-12-06T15:16:04Z",
+ "wygenerowano_pl": "2026-12-06 16:16 PL",
  "kapital_usd": 10558102.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -789,18 +789,8 @@
  "alerty": [
   {
    "rynek": "kakao",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim wybicie_gora → zakres: przeliczyć plan i wiszące zlecenia"
-  },
-  {
-   "rynek": "kakao",
    "typ": "nieudane_wybicie",
    "opis": "nieudane wybicie górą (5495.00 > 5385.00, zamknięcie 5305.00): uwaga na pułapkę albo drugie podejście"
-  },
-  {
-   "rynek": "kakao",
-   "typ": "zmiana_biasu",
-   "opis": "bias LONG → NEUTRAL (1/5)"
   }
  ]
 }
