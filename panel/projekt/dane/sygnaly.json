@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-07T07:45:00Z",
+  "aktualizacja": "2026-12-07T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -13,7 +13,7 @@
       "agenci": {
         "technika": [
           "SHORT",
-          1
+          2
         ],
         "makro": [
           "NEUTRAL",
@@ -25,19 +25,19 @@
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Spadek 27 120 → 26 620 w nocy. Plan o 14:50 PL."
+        "kierunek": "SHORT",
+        "pewnosc": 2,
+        "powod": "Trend spadkowy do 26 593. Limit 26 760."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
+        "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 27400,
-        "sl": 27220,
-        "tp1": 27670,
-        "tp2": 27850,
+        "wejscie": 26760,
+        "sl": 26994,
+        "tp1": 26409,
+        "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu rano 7.12",
+        "status": "oczekuje (#256)",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -59,25 +59,25 @@
       "atr": 89.6,
       "agenci": {
         "technika": [
-          "LONG",
+          "NEUTRAL",
           1
         ],
         "makro": [
-          "LONG",
+          "NEUTRAL",
           1
         ],
         "sentyment": [
-          "LONG",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "LONG",
+        "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Po NFP trend w górę, noc cofnięcie do 3 746. OCO: limit 3 752 albo stop 3 775."
+        "powod": "Po SL #254 bez nowego wejścia."
       },
       "setup": {
-        "kierunek": "LONG",
+        "kierunek": "NEUTRAL",
         "typ": "OCO limit/stop",
         "wejscie": 3752,
         "sl": 3720.5,
@@ -85,7 +85,7 @@
         "tp2": 3830.8,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje (#253/#254)",
+        "status": "brak setupu USA 7.12",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -154,32 +154,32 @@
       "atr": 4.6,
       "agenci": {
         "technika": [
-          "LONG",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "LONG",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "LONG",
-        "pewnosc": 2,
-        "powod": "Noc 82,9 → 84,6. Limit 84,05."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Po SL #255 bez nowego wejścia."
       },
       "setup": {
-        "kierunek": "LONG",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 84.05,
         "sl": 83.46,
         "tp1": 84.94,
         "tp2": 85.53,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#255)",
+        "status": "brak setupu USA 7.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
