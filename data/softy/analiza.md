@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-06 23:27 PL
+# Softy: kawa i kakao, analiza z 2026-12-07 03:09 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
+## Kawa (Arabica KC): NEUTRAL 2/5 (suma +1.5)
 
 - Cena 275,00 c/lb (2026-12-04T15:00:00Z UTC). ATR D1 6,23, ATR H1 (sesja) 2,49. 5 sesji -2.1%, 20 sesji -0.8%.
 - Reżim: **zakres** (ADX 15, cena w zakresie 10 sesji 265.00-284.00). Zakres 10 sesji 265,00–284,00 (20 sesji 265,00–288,30), EMA20 277,37, EMA50 286,73, SMA200 299,83.
@@ -11,11 +11,11 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 15, cena w zakresie 10 sesji 265.00-284.00 |
 | COT | +1.0 | fundusze net +4,358, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 101% normy, prognoza 16 dni 118% normy (średnia ważona regionów) |
-| Krzywa | +1.0 | KCZ26.NYB vs KCH27.NYB: +2.82%, 5 dni temu +2.46%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 108% normy, prognoza 16 dni 97% normy (średnia ważona regionów) |
+| Krzywa | +1.0 | KCZ26.NYB vs KCH27.NYB: +2.82%, 5 dni temu +2.27%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.659, 5 sesji +0.1% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.1%, wzrost w 54% lat |
+| BRL | -0.5 | USD/BRL 5.700, 5 sesji +2.6%: real słabnie, sprzedaż z Brazylii tańsza |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +3.4%, wzrost w 58% lat |
 
 Opory: 275,87 (R1, +0.14 ATR), 276,73 (R2, +0.28 ATR), 280,00 (okrągły poziom, +0.80 ATR), 280,80 (swing D1 ×1, ostatnio 2026-10-29, +0.93 ATR)
 
@@ -37,10 +37,10 @@ Wsparcia: 272,35 (swing D1 ×1, ostatnio 2026-12-04, -0.43 ATR), 271,48 (P, -0.5
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 18, cena w zakresie 10 sesji 4890.00-5385.00; nieudane wybicie górą (5495.00 > 5385.00, zamknięcie 5305.00): uwaga na pułapkę albo drugie podejście |
 | COT | +1.0 | fundusze net -16,431, 5. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 188% normy, prognoza 16 dni 139% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.82%, 5 dni temu -2.13%, contango (zapasy wystarczają) |
+| Pogoda | +1.0 | opad 30 dni 195% normy, prognoza 16 dni 118% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.82%, 5 dni temu -2.44%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.4%, wzrost w 54% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.5%, wzrost w 54% lat |
 
 Opory: 5 357 (swing D1 ×2, ostatnio 2026-12-04, +0.31 ATR), 5 376 (P, +0.43 ATR), 5 424 (R1, +0.72 ATR), 5 428 (swing D1 ×2, ostatnio 2026-10-08, +0.74 ATR)
 
@@ -55,6 +55,7 @@ Wsparcia: 5 258 (S1, -0.29 ATR), 5 210 (S2, -0.57 ATR), 5 206 (swing D1 ×2, ost
 
 ## Alerty
 
+- kawa: bias LONG → NEUTRAL (2/5)
 - kakao: nieudane wybicie górą (5495.00 > 5385.00, zamknięcie 5305.00): uwaga na pułapkę albo drugie podejście
 
 ## Kalendarz (14 dni)
@@ -67,3 +68,4 @@ Wsparcia: 5 258 (S1, -0.29 ATR), 5 210 (S2, -0.57 ATR), 5 206 (swing D1 ×2, ost
 | 2026-12-14 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-17 | 18:00 | kawa | USDA FAS: Coffee World Markets and Trade (bilans 2026/27) | wysoka |
 | 2026-12-18 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
+| 2026-12-21 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
