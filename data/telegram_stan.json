@@ -1,10 +1,10 @@
 {
  "sygnaly": {
   "nq": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "SHORT",
+    "NEUTRAL",
     26760,
     26994,
     26409,
@@ -16,10 +16,10 @@
    "pewnosc": 1,
    "setup": [
     "NEUTRAL",
-    3752,
-    3720.5,
-    3799.3,
-    3830.8
+    3796,
+    3766,
+    3841,
+    3871
    ]
   },
   "silver": {
@@ -1358,12 +1358,22 @@
    "status": "anulowane",
    "sl": "26 994",
    "tp": "26 409 / 26 175"
+  },
+  "257": {
+   "status": "oczekuje (OCO z #258)",
+   "sl": "3 766",
+   "tp": "3 841 / 3 871"
+  },
+  "258": {
+   "status": "oczekuje (OCO z #257)",
+   "sl": "3 785",
+   "tp": "3 710 / 3 680"
   }
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-07",
+  "rano": "2026-12-08",
   "wieczor": "2026-12-07"
  },
- "zaktualizowano_utc": "2026-12-08T03:42:35Z"
+ "zaktualizowano_utc": "2026-12-08T07:41:35Z"
 }
