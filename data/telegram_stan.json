@@ -1365,7 +1365,7 @@
    "tp": "3 841 / 3 871"
   },
   "258": {
-   "status": "otwarta",
+   "status": "anulowane (niewypełnione)",
    "sl": "3 785",
    "tp": "3 710 / 3 680"
   }
@@ -1375,5 +1375,5 @@
   "rano": "2026-12-08",
   "wieczor": "2026-12-07"
  },
- "zaktualizowano_utc": "2026-12-08T14:56:35Z"
+ "zaktualizowano_utc": "2026-12-08T21:26:10Z"
 }
