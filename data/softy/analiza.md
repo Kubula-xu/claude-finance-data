@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-08 04:42 PL
+# Softy: kawa i kakao, analiza z 2026-12-08 07:05 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): NEUTRAL 1/5 (suma +0.0)
+## Kawa (Arabica KC): NEUTRAL 1/5 (suma +0.5)
 
 - Cena 267,80 c/lb (2026-12-07T18:15:00Z UTC). ATR D1 5,75, ATR H1 (sesja) 2,53. 5 sesji -1.8%, 20 sesji -4.4%.
 - Reżim: **zakres** (ADX 15, cena w zakresie 10 sesji 265.00-283.85; nieudane wybicie dołem (263.15 < 265.00, zamknięcie 267.80)). Zakres 10 sesji 265,00–283,85 (20 sesji 265,00–288,30), EMA20 276,20, EMA50 285,87, SMA200 299,71.
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 15, cena w zakresie 10 sesji 265.00-283.85; nieudane wybicie dołem (263.15 < 265.00, zamknięcie 267.80) |
 | COT | +1.0 | fundusze net +4,358, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 108% normy, prognoza 16 dni 114% normy (średnia ważona regionów) |
-| Krzywa | -0.5 | KCZ26.NYB vs KCH27.NYB: +0.45%, 5 dni temu +2.09%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 111% normy, prognoza 16 dni 113% normy (średnia ważona regionów) |
+| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.37%, 5 dni temu +1.92%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | -0.5 | USD/BRL 5.696, 5 sesji +2.5%: real słabnie, sprzedaż z Brazylii tańsza |
+| BRL | -0.5 | USD/BRL 5.683, 5 sesji +2.1%: real słabnie, sprzedaż z Brazylii tańsza |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.3%, wzrost w 58% lat |
 
 Opory: 269,95 (swing D1 ×3, ostatnio 2026-12-07, +0.37 ATR), 271,02 (R1, +0.56 ATR), 274,23 (R2, +1.12 ATR), 277,10 (swing D1 ×1, ostatnio 2026-12-03, +1.62 ATR)
@@ -28,7 +28,7 @@ Wsparcia: 267,08 (P, -0.13 ATR), 266,98 (swing D1 ×2, ostatnio 2026-12-01, -0.1
 | SHORT | limit: granica zakresu 283.85 (10 sesji), TP1 przed przeciwną granicą | 283,28 | 289,02 | 265,57 / 262,70 | 2.30 | +2.69 ATR | 20 | limit 2.69× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 266.98 przed TP1: rozważyć częściowe wyjście przed nim |
 | SHORT | stop: wybicie zakresu za 265.00: zmiana reżimu, wejście z kontynuacji | 264,43 | 275,92 | 241,44 / 229,95 | 1.68 | -0.59 ATR | 11 | silny poziom 263.15 przed TP1: rozważyć częściowe wyjście przed nim |
 
-## Kakao (NY CC): LONG 3/5 (suma +2.0)
+## Kakao (NY CC): LONG 3/5 (suma +2.5)
 
 - Cena 5 567 USD/t (2026-12-07T18:15:00Z UTC). ATR D1 159, ATR H1 (sesja) 59. 5 sesji +9.7%, 20 sesji +8.0%.
 - Reżim: **wybicie gora** (zamknięcie/cena nad szczytem 10 sesji 5385.00). Zakres 10 sesji 4 987–5 385 (20 sesji 4 640–5 385), EMA20 5 256, EMA50 5 350, SMA200 4 719.
@@ -37,8 +37,8 @@ Wsparcia: 267,08 (P, -0.13 ATR), 266,98 (swing D1 ×2, ostatnio 2026-12-01, -0.1
 |---|---|---|
 | Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 5385.00 |
 | COT | +1.0 | fundusze net -16,431, 5. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 195% normy, prognoza 16 dni 113% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.5 | CCZ26.NYB vs CCH27.NYB: -4.47%, 5 dni temu -2.43%, contango (zapasy wystarczają) |
+| Pogoda | +1.0 | opad 30 dni 191% normy, prognoza 16 dni 119% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | -1.0 | CCZ26.NYB vs CCH27.NYB: -2.60%, 5 dni temu -2.07%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +0.4%, wzrost w 50% lat |
 
