@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-07T13:55:00Z",
+  "aktualizacja": "2026-12-08T07:45:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -12,32 +12,32 @@
       "atr": 443,
       "agenci": {
         "technika": [
-          "SHORT",
-          2
+          "LONG",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Trend spadkowy do 26 593. Limit 26 760."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Odbicie 26 410 → 26 724. Plan o 14:50 PL."
       },
       "setup": {
-        "kierunek": "SHORT",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 26760,
         "sl": 26994,
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#256)",
+        "status": "brak setupu rano 8.12",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -74,18 +74,18 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Po SL #254 bez nowego wejścia."
+        "powod": "Konsolidacja 3 758–3 792 spot. OCO: long stop 3 796 / short stop 3 755."
       },
       "setup": {
         "kierunek": "NEUTRAL",
-        "typ": "OCO limit/stop",
-        "wejscie": 3752,
-        "sl": 3720.5,
-        "tp1": 3799.3,
-        "tp2": 3830.8,
+        "typ": "OCO stop/stop",
+        "wejscie": 3796,
+        "sl": 3766,
+        "tp1": 3841,
+        "tp2": 3871,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "brak setupu USA 7.12",
+        "status": "oczekuje (#257/#258)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -122,7 +122,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Cofnięcie 47,2 → 45,6, bez poziomu."
+        "powod": "Konsolidacja 45,0–46,0."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -132,7 +132,7 @@
         "tp1": 42.07,
         "tp2": 41.05,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 7.12",
+        "status": "brak setupu 8.12",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 43,85 (SL 45,11, TP 41,96 / 40,70). Spot = SI=F (marzec) − 0,17."
@@ -154,7 +154,7 @@
       "atr": 4.6,
       "agenci": {
         "technika": [
-          "NEUTRAL",
+          "SHORT",
           1
         ],
         "makro": [
@@ -169,7 +169,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Po SL #255 bez nowego wejścia."
+        "powod": "Po spadku do 80,8 konsolidacja."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -179,7 +179,7 @@
         "tp1": 84.94,
         "tp2": 85.53,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu USA 7.12",
+        "status": "brak setupu 8.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
