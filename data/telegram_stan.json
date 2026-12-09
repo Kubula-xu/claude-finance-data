@@ -1370,12 +1370,12 @@
    "tp": "3 710 / 3 680"
   },
   "259": {
-   "status": "oczekuje (OCO z #260)",
+   "status": "zamknięte (koniec dnia)",
    "sl": "3 767",
    "tp": "3 842 / 3 872"
   },
   "260": {
-   "status": "oczekuje (OCO z #259)",
+   "status": "anulowane (OCO)",
    "sl": "3 770",
    "tp": "3 695 / 3 665"
   }
@@ -1385,5 +1385,5 @@
   "rano": "2026-12-09",
   "wieczor": "2026-12-08"
  },
- "zaktualizowano_utc": "2026-12-09T13:51:02Z"
+ "zaktualizowano_utc": "2026-12-09T21:26:07Z"
 }
