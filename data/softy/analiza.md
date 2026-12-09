@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-09 02:11 PL
+# Softy: kawa i kakao, analiza z 2026-12-09 04:41 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 15, cena w zakresie 10 sesji 265.00-283.85; nieudane wybicie dołem (264.10 < 265.00, zamknięcie 269.95) |
 | COT | +1.0 | fundusze net +4,358, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 111% normy, prognoza 16 dni 94% normy (średnia ważona regionów) |
-| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.19%, 5 dni temu +1.92%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 84% normy (średnia ważona regionów) |
+| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +1.37%, 5 dni temu +1.92%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | -0.5 | USD/BRL 5.728, 5 sesji +2.9%: real słabnie, sprzedaż z Brazylii tańsza |
+| BRL | -0.5 | USD/BRL 5.711, 5 sesji +2.1%: real słabnie, sprzedaż z Brazylii tańsza |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.7%, wzrost w 65% lat |
 
 Opory: 270,38 (swing D1 ×3, ostatnio 2026-12-08, +0.08 ATR), 273,00 (R1, +0.56 ATR), 276,05 (R2, +1.13 ATR), 277,10 (swing D1 ×1, ostatnio 2026-12-03, +1.32 ATR)
@@ -37,8 +37,8 @@ Wsparcia: 268,55 (P, -0.26 ATR), 266,98 (swing D1 ×2, ostatnio 2026-12-01, -0.5
 |---|---|---|
 | Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 5390.00 |
 | COT | +1.0 | fundusze net -16,431, 5. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 191% normy, prognoza 16 dni 111% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
-| Krzywa | +0.5 | CCZ26.NYB vs CCH27.NYB: -0.46%, 5 dni temu -2.07%, contango (zapasy wystarczają) |
+| Pogoda | +1.0 | opad 30 dni 190% normy, prognoza 16 dni 146% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie) |
+| Krzywa | +0.5 | CCZ26.NYB vs CCH27.NYB: -0.52%, 5 dni temu -2.07%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.3%, wzrost w 50% lat |
 
