@@ -12,14 +12,14 @@
    ]
   },
   "gold": {
-   "kierunek": "SHORT",
+   "kierunek": "NEUTRAL",
    "pewnosc": 1,
    "setup": [
-    "SHORT",
-    3755,
-    3785,
-    3710,
-    3680
+    "NEUTRAL",
+    3797,
+    3767,
+    3842,
+    3872
    ]
   },
   "silver": {
@@ -1368,12 +1368,22 @@
    "status": "anulowane (niewypełnione)",
    "sl": "3 785",
    "tp": "3 710 / 3 680"
+  },
+  "259": {
+   "status": "oczekuje (OCO z #260)",
+   "sl": "3 767",
+   "tp": "3 842 / 3 872"
+  },
+  "260": {
+   "status": "oczekuje (OCO z #259)",
+   "sl": "3 770",
+   "tp": "3 695 / 3 665"
   }
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-08",
+  "rano": "2026-12-09",
   "wieczor": "2026-12-08"
  },
- "zaktualizowano_utc": "2026-12-09T01:11:51Z"
+ "zaktualizowano_utc": "2026-12-09T07:41:47Z"
 }
