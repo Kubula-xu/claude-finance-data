@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-10T03:56:49Z",
- "wygenerowano_pl": "2026-12-10 04:56 PL",
+ "wygenerowano_utc": "2026-12-10T07:34:30Z",
+ "wygenerowano_pl": "2026-12-10 08:34 PL",
  "kapital_usd": 10498942.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,31 +162,31 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 106% normy, prognoza 16 dni 75% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 110% normy, prognoza 16 dni 91% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 106,
-      "proc_normy_16d": 75,
-      "aktualizacja": "2026-12-09T21:22:30Z",
+      "proc_normy_30d": 110,
+      "proc_normy_16d": 91,
+      "aktualizacja": "2026-12-10T07:33:55Z",
       "regiony": {
        "sul_de_minas": [
-        119,
-        94
+        121,
+        126
        ],
        "cerrado": [
-        107,
-        71
+        101,
+        77
        ],
        "mogiana": [
-        102,
-        91
+        112,
+        128
        ],
        "espirito_santo": [
-        106,
-        98
+        118,
+        60
        ],
        "wietnam": [
-        91,
-        23
+        94,
+        49
        ]
       }
      }
@@ -194,36 +194,36 @@
     {
      "czynnik": "Krzywa",
      "wynik": 0.0,
-     "opis": "KCZ26.NYB vs KCH27.NYB: +1.18%, 5 dni temu +1.68%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCZ26.NYB vs KCH27.NYB: +1.36%, 5 dni temu +1.68%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 1.18,
+      "spread_proc": 1.36,
       "spread_proc_5d": 1.68,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 279.2,
+        "cena": 278.75,
         "data": "2026-12-09",
         "cena_5d_temu": 272.7
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 275.95,
+        "cena": 275.0,
         "data": "2026-12-09",
         "cena_5d_temu": 268.2
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 269.15,
+        "cena": 268.7,
         "data": "2026-12-09",
         "cena_5d_temu": 262.5
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 264.0,
+        "cena": 263.8,
         "data": "2026-12-09",
         "cena_5d_temu": 257.95
        }
@@ -250,10 +250,10 @@
     {
      "czynnik": "BRL",
      "wynik": -0.5,
-     "opis": "USD/BRL 5.678, 5 sesji +1.6%: real słabnie, sprzedaż z Brazylii tańsza",
+     "opis": "USD/BRL 5.698, 5 sesji +2.0%: real słabnie, sprzedaż z Brazylii tańsza",
      "dane": {
-      "usdbrl": 5.6781,
-      "zmiana_5d_proc": 1.56
+      "usdbrl": 5.6978,
+      "zmiana_5d_proc": 1.96
      }
     },
     {
@@ -517,35 +517,35 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 190% normy, prognoza 16 dni 156% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
+     "opis": "opad 30 dni 186% normy, prognoza 16 dni 146% normy (średnia ważona regionów); bardzo mokro: ryzyko czarnej zgnilizy strąków i problemy z suszeniem; Ekwador bardzo mokro (powodzie)",
      "dane": {
-      "proc_normy_30d": 190,
-      "proc_normy_16d": 156,
-      "aktualizacja": "2026-12-09T21:22:30Z",
+      "proc_normy_30d": 186,
+      "proc_normy_16d": 146,
+      "aktualizacja": "2026-12-10T07:33:55Z",
       "regiony": {
        "soubre": [
-        105,
-        2
+        104,
+        8
        ],
        "daloa": [
-        72,
+        61,
         null
        ],
        "san_pedro": [
-        97,
-        74
+        100,
+        70
        ],
        "ashanti": [
-        121,
+        112,
         null
        ],
        "western_north": [
-        125,
+        126,
         null
        ],
        "los_rios": [
-        690,
-        519
+        688,
+        473
        ]
       }
      }
@@ -553,22 +553,22 @@
     {
      "czynnik": "Krzywa",
      "wynik": 0.5,
-     "opis": "CCZ26.NYB vs CCH27.NYB: -0.30%, 5 dni temu -2.29%, contango (zapasy wystarczają)",
+     "opis": "CCZ26.NYB vs CCH27.NYB: -0.96%, 5 dni temu -2.29%, contango (zapasy wystarczają)",
      "dane": {
-      "spread_proc": -0.3,
+      "spread_proc": -0.96,
       "spread_proc_5d": -2.29,
       "kontrakty": [
        {
         "symbol": "CCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 5387.0,
-        "data": "2026-12-08",
+        "cena": 5349.0,
+        "data": "2026-12-09",
         "cena_5d_temu": 5074.0
        },
        {
         "symbol": "CCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 5403.0,
+        "cena": 5401.0,
         "data": "2026-12-09",
         "cena_5d_temu": 5193.0
        },
@@ -582,7 +582,7 @@
        {
         "symbol": "CCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 5500.0,
+        "cena": 5497.0,
         "data": "2026-12-09",
         "cena_5d_temu": 5297.0
        }
@@ -770,25 +770,25 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-09T21:22:30Z",
+  "uruchomiono_utc": "2026-12-10T07:33:55Z",
   "bledy": {
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "418 wierszy, ostatni raport 2026-12-01, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "416 wierszy, ostatni raport 2026-12-01, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 5 kontr., kakao: 5 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-09T21:22:30Z",
-   "pogoda": "2026-12-09T21:22:30Z",
-   "krzywa": "2026-12-09T21:22:30Z",
-   "fx": "2026-12-09T21:22:30Z",
-   "dlugie": "2026-12-09T21:22:30Z",
+   "cot": "2026-12-10T07:33:55Z",
+   "pogoda": "2026-12-10T07:33:55Z",
+   "krzywa": "2026-12-10T07:33:55Z",
+   "fx": "2026-12-10T07:33:55Z",
+   "dlugie": "2026-12-10T07:33:55Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
