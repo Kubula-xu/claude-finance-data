@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-09T07:45:00Z",
+  "aktualizacja": "2026-12-10T07:45:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -27,7 +27,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Spadek do 26 386, plan o 14:50 PL."
+        "powod": "Po Fed zmienność 26 310–27 058. Plan o 14:50 PL."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -37,7 +37,7 @@
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 9.12",
+        "status": "brak setupu 10.12",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -74,18 +74,18 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Przedział 3 743–3 792 spot. OCO: long stop 3 797 / short stop 3 740."
+        "powod": "Po Fed przedział 3 746–3 795 spot. OCO: long stop 3 800 / short stop 3 742."
       },
       "setup": {
         "kierunek": "NEUTRAL",
         "typ": "OCO stop/stop",
-        "wejscie": 3797,
-        "sl": 3767,
-        "tp1": 3842,
-        "tp2": 3872,
+        "wejscie": 3800,
+        "sl": 3761,
+        "tp1": 3858.5,
+        "tp2": 3897.5,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje (#259/#260)",
+        "status": "oczekuje (#261/#262)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -122,7 +122,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Przedział 44,4–45,6, bez setupu."
+        "powod": "Po Fed 47,4 → 45,0 → 45,5, bez setupu."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -132,7 +132,7 @@
         "tp1": 42.07,
         "tp2": 41.05,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 9.12",
+        "status": "brak setupu 10.12",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 43,85 (SL 45,11, TP 41,96 / 40,70). Spot = SI=F (marzec) − 0,17."
@@ -169,7 +169,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Przedział 81,9–82,6."
+        "powod": "Przedział 81,2–82,3."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -179,7 +179,7 @@
         "tp1": 84.94,
         "tp2": 85.53,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 9.12",
+        "status": "brak setupu 10.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
