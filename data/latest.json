@@ -3,196 +3,196 @@
   "nq": {
    "symbol": "NQ=F",
    "opis": "Nasdaq 100 E-mini futures (CME)",
-   "cena": 26517.75,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 26616.75,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 26713.0,
-   "zmiana_pct": -0.731,
+   "zmiana_pct": -0.36,
    "dzien": {
     "data": "2026-12-09",
-    "open": 26692.75,
-    "high": 26692.75,
-    "low": 26385.75
+    "open": 27014.5,
+    "high": 27058.0,
+    "low": 26332.0
    }
   },
   "ndx": {
    "symbol": "^NDX",
    "opis": "Nasdaq 100 indeks (kasowy, ~US100 CFD)",
-   "cena": 26691.376953,
-   "czas_notowania_utc": "2026-12-08T21:00:00Z",
-   "poprzednie_zamkniecie": 26454.179688,
-   "zmiana_pct": 0.897,
+   "cena": 26852.439453,
+   "czas_notowania_utc": "2026-12-09T21:00:00Z",
+   "poprzednie_zamkniecie": 26691.380859,
+   "zmiana_pct": 0.603,
    "dzien": {
-    "data": "2026-12-08",
-    "open": 26560.380859,
-    "high": 26785.720703,
-    "low": 26456.169922
+    "data": "2026-12-09",
+    "open": 26573.712891,
+    "high": 26914.263672,
+    "low": 26352.265625
    }
   },
   "gold": {
    "symbol": "GC=F",
    "opis": "Złoto futures (COMEX)",
-   "cena": 3799.300049,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 3808.899902,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 3797.100098,
-   "zmiana_pct": 0.058,
+   "zmiana_pct": 0.311,
    "dzien": {
     "data": "2026-12-09",
-    "open": 3784.100098,
-    "high": 3812.600098,
-    "low": 3760.5
+    "open": 3857.699951,
+    "high": 3867.100098,
+    "low": 3777.100098
    }
   },
   "silver": {
    "symbol": "SI=F",
    "opis": "Srebro futures (COMEX)",
-   "cena": 45.395,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 45.759998,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 44.924,
-   "zmiana_pct": 1.048,
+   "zmiana_pct": 1.861,
    "dzien": {
     "data": "2026-12-09",
-    "open": 45.259998,
-    "high": 45.634998,
-    "low": 44.389999
+    "open": 47.055,
+    "high": 47.264999,
+    "low": 44.974998
    }
   },
   "wti": {
    "symbol": "CL=F",
    "opis": "Ropa WTI futures (NYMEX)",
-   "cena": 82.349998,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 81.949997,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 82.290001,
-   "zmiana_pct": 0.073,
+   "zmiana_pct": -0.413,
    "dzien": {
     "data": "2026-12-09",
-    "open": 82.269997,
-    "high": 82.940002,
-    "low": 81.879997
+    "open": 82.360001,
+    "high": 82.379997,
+    "low": 81.209999
    }
   },
   "ng": {
    "symbol": "NG=F",
    "opis": "Gaz ziemny futures (NYMEX)",
-   "cena": 3.556,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 3.676,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 3.607,
-   "zmiana_pct": -1.414,
+   "zmiana_pct": 1.913,
    "dzien": {
     "data": "2026-12-09",
-    "open": 3.598,
-    "high": 3.612,
-    "low": 3.532
+    "open": 3.678,
+    "high": 3.7,
+    "low": 3.667
    }
   },
   "coffee": {
    "symbol": "KC=F",
    "opis": "Kawa Arabica futures (ICE US)",
-   "cena": 272.75,
-   "czas_notowania_utc": "2026-12-09T12:15:00Z",
+   "cena": 275.950012,
+   "czas_notowania_utc": "2026-12-09T18:15:00Z",
    "poprzednie_zamkniecie": 273.649994,
-   "zmiana_pct": -0.329,
+   "zmiana_pct": 0.84,
    "dzien": {
     "data": "2026-12-09",
     "open": 275.799988,
-    "high": 275.350006,
+    "high": 276.950012,
     "low": 269.350006
    }
   },
   "cocoa": {
    "symbol": "CC=F",
    "opis": "Kakao futures (ICE US)",
-   "cena": 5398.0,
-   "czas_notowania_utc": "2026-12-09T12:27:00Z",
+   "cena": 5403.0,
+   "czas_notowania_utc": "2026-12-09T18:15:00Z",
    "poprzednie_zamkniecie": 5387.0,
-   "zmiana_pct": 0.204,
+   "zmiana_pct": 0.297,
    "dzien": {
     "data": "2026-12-09",
     "open": 5164.0,
     "high": 5532.0,
-    "low": 5387.0
+    "low": 5351.0
    }
   },
   "dxy": {
    "symbol": "DX-Y.NYB",
    "opis": "Indeks dolara DXY",
-   "cena": 104.696999,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 104.653999,
+   "czas_notowania_utc": "2026-12-10T03:45:00Z",
    "poprzednie_zamkniecie": 104.739998,
-   "zmiana_pct": -0.041,
+   "zmiana_pct": -0.082,
    "dzien": {
     "data": "2026-12-09",
-    "open": 104.786003,
-    "high": 104.869003,
-    "low": 104.678001
+    "open": 104.700996,
+    "high": 104.718002,
+    "low": 104.563004
    }
   },
   "us10y": {
    "symbol": "^TNX",
    "opis": "Rentowność US 10Y (x10)",
-   "cena": 5.004,
-   "czas_notowania_utc": "2026-12-08T19:50:00Z",
+   "cena": 4.937,
+   "czas_notowania_utc": "2026-12-09T19:50:00Z",
    "poprzednie_zamkniecie": 5.004,
-   "zmiana_pct": 0.0,
+   "zmiana_pct": -1.339,
    "dzien": {
-    "data": "2026-12-08",
-    "open": 5.004,
-    "high": 5.012,
-    "low": 4.967
+    "data": "2026-12-09",
+    "open": 4.975,
+    "high": 5.0,
+    "low": 4.929
    }
   },
   "vix": {
    "symbol": "^VIX",
    "opis": "VIX",
-   "cena": 22.610001,
-   "czas_notowania_utc": "2026-12-09T12:30:00Z",
+   "cena": 20.73,
+   "czas_notowania_utc": "2026-12-09T21:15:00Z",
    "poprzednie_zamkniecie": 21.83,
-   "zmiana_pct": 3.573,
+   "zmiana_pct": -5.039,
    "dzien": {
     "data": "2026-12-09",
     "open": 22.709999,
-    "high": 23.1,
-    "low": 22.549999
+    "high": 23.33,
+    "low": 20.469999
    }
   },
   "xauusd": {
    "symbol": "XAU/USD spot",
    "opis": "Złoto spot XAU/USD (jak XAUUSD w TradingView)",
-   "cena": 3774.375,
-   "bid": 3774.123,
-   "ask": 3774.627,
-   "czas_notowania_utc": "2026-12-09T12:47:33Z",
+   "cena": 3778.12,
+   "bid": 3777.868,
+   "ask": 3778.372,
+   "czas_notowania_utc": "2026-12-10T03:56:49Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -24.125,
+   "baza_vs_futures": -26.725,
    "futures": "GC=F",
    "dzien": {
     "data": "2026-12-09",
-    "open": 3759.9751,
-    "high": 3788.4751,
-    "low": 3736.3751
+    "open": 3830.975,
+    "high": 3840.3751,
+    "low": 3750.3751
    },
-   "poprzednie_zamkniecie": 3772.9751,
-   "zmiana_pct": 0.037
+   "poprzednie_zamkniecie": 3770.3751,
+   "zmiana_pct": 0.205
   },
   "xagusd": {
    "symbol": "XAG/USD spot",
    "opis": "Srebro spot XAG/USD (jak XAGUSD w TradingView)",
-   "cena": 45.3126,
-   "bid": 45.2961,
-   "ask": 45.329,
-   "czas_notowania_utc": "2026-12-09T12:47:34Z",
+   "cena": 45.513,
+   "bid": 45.4916,
+   "ask": 45.5345,
+   "czas_notowania_utc": "2026-12-10T03:56:49Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -0.081,
+   "baza_vs_futures": -0.131,
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-09",
-    "open": 45.1793,
-    "high": 45.5543,
-    "low": 44.3093
+    "open": 46.9236,
+    "high": 47.1336,
+    "low": 44.8436
    },
-   "poprzednie_zamkniecie": 44.8433,
-   "zmiana_pct": 1.047
+   "poprzednie_zamkniecie": 44.7926,
+   "zmiana_pct": 1.608
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-09T12:47:30Z"
+ "zaktualizowano_utc": "2026-12-10T03:56:44Z"
 }
