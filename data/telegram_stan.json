@@ -16,10 +16,10 @@
    "pewnosc": 1,
    "setup": [
     "NEUTRAL",
-    3797,
-    3767,
-    3842,
-    3872
+    3800,
+    3761,
+    3858.5,
+    3897.5
    ]
   },
   "silver": {
@@ -1370,7 +1370,7 @@
    "tp": "3 710 / 3 680"
   },
   "259": {
-   "status": "zamknięte (koniec dnia)",
+   "status": "zamknięte (SL)",
    "sl": "3 767",
    "tp": "3 842 / 3 872"
   },
@@ -1378,12 +1378,22 @@
    "status": "anulowane (OCO)",
    "sl": "3 770",
    "tp": "3 695 / 3 665"
+  },
+  "261": {
+   "status": "oczekuje (OCO z #262)",
+   "sl": "3 761",
+   "tp": "3 858,5 / 3 897,5"
+  },
+  "262": {
+   "status": "oczekuje (OCO z #261)",
+   "sl": "3 781",
+   "tp": "3 683,5 / 3 644,5"
   }
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-09",
+  "rano": "2026-12-10",
   "wieczor": "2026-12-09"
  },
- "zaktualizowano_utc": "2026-12-10T03:56:49Z"
+ "zaktualizowano_utc": "2026-12-10T07:41:28Z"
 }
