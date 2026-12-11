@@ -1400,7 +1400,7 @@
    "tp": "78,22 / 77,63"
   },
   "265": {
-   "status": "oczekuje",
+   "status": "anulowane",
    "sl": "78,54",
    "tp": "77,07 / 76,48"
   }
@@ -1410,5 +1410,5 @@
   "rano": "2026-12-11",
   "wieczor": "2026-12-10"
  },
- "zaktualizowano_utc": "2026-12-11T13:51:18Z"
+ "zaktualizowano_utc": "2026-12-11T21:25:58Z"
 }
