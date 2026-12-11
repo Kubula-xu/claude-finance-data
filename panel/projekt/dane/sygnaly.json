@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-11T07:45:00Z",
+  "aktualizacja": "2026-12-11T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -59,25 +59,25 @@
       "atr": 89.6,
       "agenci": {
         "technika": [
-          "SHORT",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Po CPI spadek do 3 639 spot. Limit 3 690."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Odbicie do 3 740 spot, bez setupu."
       },
       "setup": {
-        "kierunek": "SHORT",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 3690,
         "sl": 3717,
@@ -85,7 +85,7 @@
         "tp2": 3622.5,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje (#263)",
+        "status": "brak setupu USA 11.12",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
@@ -169,17 +169,17 @@
       "final": {
         "kierunek": "SHORT",
         "pewnosc": 2,
-        "powod": "Trend spadkowy do 78,6. Limit 79,10."
+        "powod": "Trend spadkowy do 76,95. Limit 77,95."
       },
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 79.1,
-        "sl": 79.69,
-        "tp1": 78.22,
-        "tp2": 77.63,
+        "wejscie": 77.95,
+        "sl": 78.54,
+        "tp1": 77.07,
+        "tp2": 76.48,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje (#264)",
+        "status": "oczekuje (#265)",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
