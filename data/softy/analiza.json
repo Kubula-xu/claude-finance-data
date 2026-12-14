@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-13T11:44:36Z",
- "wygenerowano_pl": "2026-12-13 12:44 PL",
+ "wygenerowano_utc": "2026-12-14T02:40:48Z",
+ "wygenerowano_pl": "2026-12-14 03:40 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -259,12 +259,12 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +4.0%, wzrost w 69% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.2%, wzrost w 73% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 3.62,
-      "mediana_proc": 4.0,
-      "proc_lat_wzrost": 69
+      "srednia_proc": 3.45,
+      "mediana_proc": 2.18,
+      "proc_lat_wzrost": 73
      }
     }
    ],
@@ -609,12 +609,12 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.8%, wzrost w 50% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana -0.4%, wzrost w 46% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 0.12,
-      "mediana_proc": 0.83,
-      "proc_lat_wzrost": 50
+      "srednia_proc": -0.11,
+      "mediana_proc": -0.35,
+      "proc_lat_wzrost": 46
      }
     }
    ],
@@ -752,6 +752,14 @@
    "rynek": "oba",
    "wydarzenie": "CFTC COT (stan na wtorek)",
    "waga": "średnia",
+   "uwagi": "cykliczne"
+  },
+  {
+   "data": "2026-12-28",
+   "godzina_pl": "rano",
+   "rynek": "kakao",
+   "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
+   "waga": "średnia-wysoka",
    "uwagi": "cykliczne"
   }
  ],
