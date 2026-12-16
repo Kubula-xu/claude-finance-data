@@ -1,15 +1,15 @@
-# Softy: kawa i kakao, analiza z 2026-12-16 03:28 PL
+# Softy: kawa i kakao, analiza z 2026-12-16 07:53 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 4/5 (suma +3.0)
+## Kawa (Arabica KC): LONG 5/5 (suma +4.5)
 
-- Cena 274,45 c/lb (2026-12-15T13:30:00Z UTC). ATR D1 3,94, ATR H1 (sesja) 2,67. 5 sesji +0.3%, 20 sesji -2.2%.
-- Reżim: **zakres** (ADX 11, cena w zakresie 10 sesji 267.25-279.70). Zakres 10 sesji 267,25–279,70 (20 sesji 265,00–288,30), EMA20 276,85, EMA50 284,15, SMA200 299,47.
+- Cena 270,80 c/lb (2026-12-15T18:15:00Z UTC). ATR D1 3,52, ATR H1 (sesja) 2,69. 5 sesji +2.6%, 20 sesji +0.0%.
+- Reżim: **wybicie gora** (zamknięcie/cena nad szczytem 10 sesji 279.70). Zakres 10 sesji 267,25–279,70 (20 sesji 265,00–288,30), EMA20 277,45, EMA50 284,39, SMA200 299,50.
 
 | Czynnik | Wynik | Opis |
 |---|---|---|
-| Technika (reżim) | +0.0 | ADX 11, cena w zakresie 10 sesji 267.25-279.70 |
+| Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 279.70 |
 | COT | +1.0 | fundusze net +3,239, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
 | Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 71% normy (średnia ważona regionów) |
 | Krzywa | +1.5 | KCZ26.NYB vs KCH27.NYB: +3.66%, 5 dni temu +1.49%, backwardation (ciasno w bieżącej dostawie) |
@@ -17,45 +17,45 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | BRL | +0.0 | USD/BRL 5.783, 5 sesji +1.3% |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.4%, wzrost w 69% lat |
 
-Opory: 276,98 (swing D1 ×2, ostatnio 2026-12-15, +0.64 ATR), 277,27 (R1, +0.72 ATR), 279,70 (szczyt 5 sesji, +1.33 ATR), 280,00 (okrągły poziom, +1.41 ATR)
+Opory: 275,75 (dołek 5 sesji, +1.41 ATR), 277,10 (swing D1 ×1, ostatnio 2026-12-03, +1.79 ATR), 280,00 (okrągły poziom, +2.61 ATR), 280,70 (P, +2.81 ATR)
 
-Wsparcia: 274,03 (P, -0.11 ATR), 271,22 (S1, -0.82 ATR), 270,80 (swing D1 ×1, ostatnio 2026-12-15, -0.93 ATR), 270,80 (dołek 5 sesji, -0.93 ATR)
+Wsparcia: 269,52 (swing D1 ×3, ostatnio 2026-12-07, -0.36 ATR), 266,98 (swing D1 ×2, ostatnio 2026-12-01, -1.08 ATR), 265,00 (swing D1 ×1, ostatnio 2026-11-25, -1.65 ATR), 260,00 (okrągły poziom, -3.07 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
-| LONG | limit: granica zakresu 267.25 (10 sesji), TP1 przed przeciwną granicą | 267,64 | 263,70 | 279,31 / 281,28 | 1.95 | -1.73 ATR | 26 | limit 1.73× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 276.98 przed TP1: rozważyć częściowe wyjście przed nim |
-| LONG | stop: wybicie zakresu za 279.70: zmiana reżimu, wejście z kontynuacji | 280,09 | 272,21 | 295,87 / 303,75 | 1.56 | +1.43 ATR | 15 | stop 1.43× ATR D1 od ceny: daleko, do przeliczenia po sesji |
-| SHORT | limit: granica zakresu 279.70 (10 sesji), TP1 przed przeciwną granicą | 279,31 | 283,25 | 267,64 / 265,67 | 1.95 | +1.23 ATR | 26 | limit 1.23× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 270.8 przed TP1: rozważyć częściowe wyjście przed nim |
-| SHORT | stop: wybicie zakresu za 267.25: zmiana reżimu, wejście z kontynuacji | 266,86 | 274,74 | 251,08 / 243,20 | 1.56 | -1.93 ATR | 15 | stop 1.93× ATR D1 od ceny: daleko, do przeliczenia po sesji |
+| LONG | limit: cofnięcie do 269.52 (swing D1 ×3, ostatnio 2026-12-07) | 269,87 | 262,83 | 283,96 / 291,00 | 1.52 | -0.26 ATR | 17 | silny poziom 275.75 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.52 < 2.0: według ryzyko.md 10a nie składać |
+| LONG | stop: kontynuacja: przebicie szczytu ostatniej sesji 280.70 | 281,05 | 274,01 | 295,14 / 302,18 | 1.52 | +2.91 ATR | 17 | stop 2.91× ATR D1 od ceny: daleko, do przeliczenia po sesji; R:R po kosztach 1.52 < 2.0: według ryzyko.md 10a nie składać |
+| SHORT (pod prąd) | limit: cofnięcie do 275.75 (dołek 5 sesji) | 275,40 | 282,44 | 261,31 / 254,27 | 1.52 | +1.31 ATR | 17 | limit 1.31× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 269.52 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.52 < 2.0: według ryzyko.md 10a nie składać |
+| SHORT (pod prąd) | stop: kontynuacja: przebicie dołka ostatniej sesji 270.80 | 270,45 | 277,49 | 256,36 / 249,32 | 1.52 | -0.10 ATR | 17 | silny poziom 269.52 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.52 < 2.0: według ryzyko.md 10a nie składać |
 
 ## Kakao (NY CC): LONG 3/5 (suma +2.0)
 
-- Cena 5 186 USD/t (2026-12-15T13:30:00Z UTC). ATR D1 99, ATR H1 (sesja) 59. 5 sesji -3.7%, 20 sesji +2.9%.
-- Reżim: **zakres** (ADX 13, cena w zakresie 10 sesji 5097.00-5390.00). Zakres 10 sesji 5 097–5 390 (20 sesji 4 833–5 390), EMA20 5 232, EMA50 5 319, SMA200 4 787.
+- Cena 5 167 USD/t (2026-12-15T18:15:00Z UTC). ATR D1 100, ATR H1 (sesja) 58. 5 sesji -5.0%, 20 sesji +1.5%.
+- Reżim: **zakres** (ADX 14, cena w zakresie 10 sesji 5097.00-5390.00). Zakres 10 sesji 5 097–5 390 (20 sesji 4 833–5 390), EMA20 5 226, EMA50 5 316, SMA200 4 787.
 
 | Czynnik | Wynik | Opis |
 |---|---|---|
-| Technika (reżim) | +0.0 | ADX 13, cena w zakresie 10 sesji 5097.00-5390.00 |
+| Technika (reżim) | +0.0 | ADX 14, cena w zakresie 10 sesji 5097.00-5390.00 |
 | COT | +1.0 | fundusze net -15,365, 8. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
 | Pogoda | +0.5 | opad 30 dni 152% normy, prognoza 16 dni 200% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie) |
 | Krzywa | +0.5 | CCZ26.NYB vs CCH27.NYB: -0.97%, 5 dni temu -2.78%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.1%, wzrost w 58% lat |
 
-Opory: 5 205 (swing D1 ×3, ostatnio 2026-12-15, +0.19 ATR), 5 233 (P, +0.47 ATR), 5 264 (R1, +0.79 ATR), 5 318 (swing D1 ×2, ostatnio 2026-12-15, +1.32 ATR)
+Opory: 5 206 (swing D1 ×2, ostatnio 2026-11-16, +0.40 ATR), 5 324 (swing D1 ×1, ostatnio 2026-12-02, +1.58 ATR), 5 349 (szczyt 5 sesji, +1.83 ATR), 5 388 (swing D1 ×2, ostatnio 2026-12-07, +2.21 ATR)
 
-Wsparcia: 5 154 (S1, -0.32 ATR), 5 123 (S2, -0.64 ATR), 5 109 (dołek 5 sesji, -0.78 ATR), 5 107 (swing D1 ×3, ostatnio 2026-12-11, -0.80 ATR)
+Wsparcia: 5 117 (P, -0.50 ATR), 5 117 (R1, -0.50 ATR), 5 117 (S1, -0.50 ATR), 5 117 (R2, -0.50 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
-| LONG | limit: granica zakresu 5097.00 (10 sesji), TP1 przed przeciwną granicą | 5 107 | 5 008 | 5 380 / 5 430 | 1.43 | -0.80 ATR | 17 | limit 0.80× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 5204.67 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.43 < 1.5: według ryzyko.md 10a nie składać |
-| LONG | stop: wybicie zakresu za 5390.00: zmiana reżimu, wejście z kontynuacji | 5 400 | 5 152 | 5 896 / 6 145 | 1.46 | +2.15 ATR | 9 | stop 2.15× ATR D1 od ceny: daleko, do przeliczenia po sesji |
-| SHORT | limit: granica zakresu 5390.00 (10 sesji), TP1 przed przeciwną granicą | 5 380 | 5 479 | 5 107 / 5 057 | 1.43 | +1.95 ATR | 17 | limit 1.95× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 5109.0 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.43 < 1.5: według ryzyko.md 10a nie składać |
-| SHORT | stop: wybicie zakresu za 5097.00: zmiana reżimu, wejście z kontynuacji | 5 087 | 5 335 | 4 591 / 4 342 | 1.46 | -1.00 ATR | 9 | silny poziom 5062.5 przed TP1: rozważyć częściowe wyjście przed nim |
+| LONG | limit: granica zakresu 5097.00 (10 sesji), TP1 przed przeciwną granicą | 5 107 | 5 007 | 5 380 / 5 430 | 1.43 | -0.60 ATR | 17 | silny poziom 5206.5 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.43 < 1.5: według ryzyko.md 10a nie składać |
+| LONG | stop: wybicie zakresu za 5390.00: zmiana reżimu, wejście z kontynuacji | 5 400 | 5 151 | 5 898 / 6 147 | 1.47 | +2.34 ATR | 9 | stop 2.34× ATR D1 od ceny: daleko, do przeliczenia po sesji; silny poziom 5428.0 przed TP1: rozważyć częściowe wyjście przed nim |
+| SHORT | limit: granica zakresu 5390.00 (10 sesji), TP1 przed przeciwną granicą | 5 380 | 5 480 | 5 107 / 5 057 | 1.43 | +2.14 ATR | 17 | limit 2.14× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 5110.8 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.43 < 1.5: według ryzyko.md 10a nie składać |
+| SHORT | stop: wybicie zakresu za 5097.00: zmiana reżimu, wejście z kontynuacji | 5 087 | 5 336 | 4 589 / 4 340 | 1.47 | -0.80 ATR | 9 | ok |
 
 ## Alerty
 
-- kawa: bias NEUTRAL → LONG (4/5)
+- kawa: reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia
 
 ## Kalendarz (14 dni)
 
