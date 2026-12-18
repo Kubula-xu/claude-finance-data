@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-18 22:50 PL
+# Softy: kawa i kakao, analiza z 2026-12-18 22:54 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): NEUTRAL 2/5 (suma +1.5)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
 
 - Cena 287,25 c/lb (2026-12-18T18:15:00Z UTC). ATR D1 3,59, ATR H1 (sesja) 2,92. 5 sesji +3.6%, 20 sesji +1.8%.
 - Reżim: **zakres** (ADX 11, cena w zakresie 10 sesji 269.00-289.10; nieudane wybicie górą (289.65 > 289.10, zamknięcie 287.25): uwaga na pułapkę albo drugie podejście). Zakres 10 sesji 269,00–289,10 (20 sesji 265,00–289,10), EMA20 279,66, EMA50 284,56, SMA200 299,43.
@@ -10,11 +10,11 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Czynnik | Wynik | Opis |
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 11, cena w zakresie 10 sesji 269.00-289.10; nieudane wybicie górą (289.65 > 289.10, zamknięcie 287.25): uwaga na pułapkę albo drugie podejście |
-| COT | +1.0 | fundusze net +3,142, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
+| COT | +1.0 | fundusze net +2,052, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
 | Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 24% normy (średnia ważona regionów) |
-| Krzywa | -0.5 | KCZ26.NYB vs KCH27.NYB: +0.24%, 5 dni temu +1.37%, backwardation (ciasno w bieżącej dostawie) |
+| Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +0.85%, 5 dni temu +1.37%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.5 | USD/BRL 5.683, 5 sesji -1.6%: real mocnieje, rolnicy mniej sprzedają |
+| BRL | +0.5 | USD/BRL 5.678, 5 sesji -1.7%: real mocnieje, rolnicy mniej sprzedają |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.8%, wzrost w 73% lat |
 
 Opory: 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.29 ATR), 289,65 (swing D1 ×1, ostatnio 2026-12-18, +0.67 ATR), 289,65 (szczyt 5 sesji, +0.67 ATR), 290,78 (R1, +0.98 ATR)
@@ -36,9 +36,9 @@ Wsparcia: 286,12 (P, -0.31 ATR), 283,68 (swing D1 ×2, ostatnio 2026-11-30, -0.9
 | Czynnik | Wynik | Opis |
 |---|---|---|
 | Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 5440.00 |
-| COT | +1.0 | fundusze net -15,980, 7. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.5 | opad 30 dni 154% normy, prognoza 16 dni 248% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie) |
-| Krzywa | -1.5 | CCZ26.NYB vs CCH27.NYB: -7.30%, 5 dni temu -0.99%, contango (zapasy wystarczają) |
+| COT | +1.0 | fundusze net -18,531, 3. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
+| Pogoda | +0.5 | opad 30 dni 154% normy, prognoza 16 dni 277% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie) |
+| Krzywa | -1.5 | CCZ26.NYB vs CCH27.NYB: -8.54%, 5 dni temu -0.99%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.8%, wzrost w 62% lat |
 
@@ -56,6 +56,7 @@ Wsparcia: 5 548 (swing D1 ×2, ostatnio 2026-08-06, -0.39 ATR), 5 540 (P, -0.46 
 ## Alerty
 
 - kawa: nieudane wybicie górą (289.65 > 289.10, zamknięcie 287.25): uwaga na pułapkę albo drugie podejście
+- kawa: bias NEUTRAL → LONG (3/5)
 
 ## Kalendarz (14 dni)
 
