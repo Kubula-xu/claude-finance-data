@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-18T12:56:11Z",
- "wygenerowano_pl": "2026-12-18 13:56 PL",
+ "wygenerowano_utc": "2026-12-18T13:01:29Z",
+ "wygenerowano_pl": "2026-12-18 14:01 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,30 +162,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 105% normy, prognoza 16 dni 56% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 106% normy, prognoza 16 dni 24% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 105,
-      "proc_normy_16d": 56,
-      "aktualizacja": "2026-12-17T21:59:06Z",
+      "proc_normy_30d": 106,
+      "proc_normy_16d": 24,
+      "aktualizacja": "2026-12-18T13:00:30Z",
       "regiony": {
        "sul_de_minas": [
-        124,
-        76
+        128,
+        26
        ],
        "cerrado": [
         99,
-        47
+        22
        ],
        "mogiana": [
         110,
-        54
+        37
        ],
        "espirito_santo": [
-        88,
-        29
+        83,
+        8
        ],
        "wietnam": [
-        90,
+        95,
         null
        ]
       }
@@ -194,38 +194,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": -0.5,
-     "opis": "KCZ26.NYB vs KCH27.NYB: -0.57%, 5 dni temu +1.37%, contango (zapasy wystarczają)",
+     "opis": "KCZ26.NYB vs KCH27.NYB: +0.24%, 5 dni temu +1.37%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": -0.57,
+      "spread_proc": 0.24,
       "spread_proc_5d": 1.37,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 281.0,
-        "data": "2026-12-16",
-        "cena_5d_temu": 273.1
+        "cena": 289.1,
+        "data": "2026-12-17",
+        "cena_5d_temu": 273.65
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 282.6,
-        "data": "2026-12-17",
-        "cena_5d_temu": 269.4
+        "cena": 288.4,
+        "data": "2026-12-18",
+        "cena_5d_temu": 269.95
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 273.45,
-        "data": "2026-12-17",
-        "cena_5d_temu": 263.2
+        "cena": 279.2,
+        "data": "2026-12-18",
+        "cena_5d_temu": 263.7
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 267.0,
-        "data": "2026-12-17",
-        "cena_5d_temu": 258.05
+        "cena": 272.9,
+        "data": "2026-12-18",
+        "cena_5d_temu": 258.95
        }
       ]
      }
@@ -249,11 +249,11 @@
     },
     {
      "czynnik": "BRL",
-     "wynik": 0.0,
-     "opis": "USD/BRL 5.670, 5 sesji -0.1%",
+     "wynik": 0.5,
+     "opis": "USD/BRL 5.683, 5 sesji -1.6%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.6699,
-      "zmiana_5d_proc": -0.12
+      "usdbrl": 5.683,
+      "zmiana_5d_proc": -1.6
      }
     },
     {
@@ -268,9 +268,9 @@
      }
     }
    ],
-   "suma": 2.5,
+   "suma": 3.0,
    "bias": "LONG",
-   "pewnosc": 3,
+   "pewnosc": 4,
    "brak_danych": [],
    "plan": [
     {
@@ -521,35 +521,35 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.5,
-     "opis": "opad 30 dni 153% normy, prognoza 16 dni 257% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie)",
+     "opis": "opad 30 dni 154% normy, prognoza 16 dni 248% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie)",
      "dane": {
-      "proc_normy_30d": 153,
-      "proc_normy_16d": 257,
-      "aktualizacja": "2026-12-17T21:59:06Z",
+      "proc_normy_30d": 154,
+      "proc_normy_16d": 248,
+      "aktualizacja": "2026-12-18T13:00:30Z",
       "regiony": {
        "soubre": [
-        93,
+        91,
         null
        ],
        "daloa": [
-        55,
+        52,
         null
        ],
        "san_pedro": [
-        95,
-        94
+        98,
+        121
        ],
        "ashanti": [
-        48,
+        50,
         null
        ],
        "western_north": [
-        83,
+        86,
         null
        ],
        "los_rios": [
-        592,
-        365
+        604,
+        333
        ]
       }
      }
@@ -557,38 +557,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": -1.5,
-     "opis": "CCZ26.NYB vs CCH27.NYB: -5.59%, 5 dni temu -2.60%, contango (zapasy wystarczają)",
+     "opis": "CCZ26.NYB vs CCH27.NYB: -7.30%, 5 dni temu -0.99%, contango (zapasy wystarczają)",
      "dane": {
-      "spread_proc": -5.59,
-      "spread_proc_5d": -2.6,
+      "spread_proc": -7.3,
+      "spread_proc_5d": -0.99,
       "kontrakty": [
        {
         "symbol": "CCZ26.NYB",
         "miesiac": "2026-12",
         "cena": 5117.0,
         "data": "2026-12-15",
-        "cena_5d_temu": 5390.0
+        "cena_5d_temu": 5387.0
        },
        {
         "symbol": "CCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 5420.0,
-        "data": "2026-12-17",
-        "cena_5d_temu": 5534.0
+        "cena": 5520.0,
+        "data": "2026-12-18",
+        "cena_5d_temu": 5441.0
        },
        {
         "symbol": "CCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 5476.0,
-        "data": "2026-12-17",
-        "cena_5d_temu": 5591.0
+        "cena": 5578.0,
+        "data": "2026-12-18",
+        "cena_5d_temu": 5496.0
        },
        {
         "symbol": "CCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 5508.0,
-        "data": "2026-12-17",
-        "cena_5d_temu": 5630.0
+        "cena": 5606.0,
+        "data": "2026-12-18",
+        "cena_5d_temu": 5540.0
        }
       ]
      }
@@ -772,7 +772,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-17T21:59:06Z",
+  "uruchomiono_utc": "2026-12-18T13:00:30Z",
   "bledy": {
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
@@ -786,11 +786,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-17T21:59:06Z",
-   "pogoda": "2026-12-17T21:59:06Z",
-   "krzywa": "2026-12-17T21:59:06Z",
-   "fx": "2026-12-17T21:59:06Z",
-   "dlugie": "2026-12-17T21:59:06Z",
+   "cot": "2026-12-18T13:00:30Z",
+   "pogoda": "2026-12-18T13:00:30Z",
+   "krzywa": "2026-12-18T13:00:30Z",
+   "fx": "2026-12-18T13:00:30Z",
+   "dlugie": "2026-12-18T13:00:30Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
