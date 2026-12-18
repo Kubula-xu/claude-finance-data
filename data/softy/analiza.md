@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-18 22:54 PL
+# Softy: kawa i kakao, analiza z 2026-12-19 00:18 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -14,7 +14,7 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 24% normy (średnia ważona regionów) |
 | Krzywa | +0.0 | KCZ26.NYB vs KCH27.NYB: +0.85%, 5 dni temu +1.37%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.5 | USD/BRL 5.678, 5 sesji -1.7%: real mocnieje, rolnicy mniej sprzedają |
+| BRL | +0.5 | USD/BRL 5.652, 5 sesji -2.1%: real mocnieje, rolnicy mniej sprzedają |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.8%, wzrost w 73% lat |
 
 Opory: 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.29 ATR), 289,65 (swing D1 ×1, ostatnio 2026-12-18, +0.67 ATR), 289,65 (szczyt 5 sesji, +0.67 ATR), 290,78 (R1, +0.98 ATR)
@@ -56,7 +56,6 @@ Wsparcia: 5 548 (swing D1 ×2, ostatnio 2026-08-06, -0.39 ATR), 5 540 (P, -0.46 
 ## Alerty
 
 - kawa: nieudane wybicie górą (289.65 > 289.10, zamknięcie 287.25): uwaga na pułapkę albo drugie podejście
-- kawa: bias NEUTRAL → LONG (3/5)
 
 ## Kalendarz (14 dni)
 
