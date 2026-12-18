@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-17 22:59 PL
+# Softy: kawa i kakao, analiza z 2026-12-18 01:53 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -15,7 +15,7 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Krzywa | -0.5 | KCZ26.NYB vs KCH27.NYB: -0.57%, 5 dni temu +1.37%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
 | BRL | +0.0 | USD/BRL 5.670, 5 sesji -0.1% |
-| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +3.2%, wzrost w 77% lat |
+| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.8%, wzrost w 73% lat |
 
 Opory: 283,72 (swing D1 ×3, ostatnio 2026-12-17, +0.30 ATR), 283,80 (szczyt 5 sesji, +0.33 ATR), 286,60 (R1, +1.08 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +1.55 ATR)
 
@@ -28,9 +28,9 @@ Wsparcia: 280,80 (swing D1 ×1, ostatnio 2026-10-29, -0.49 ATR), 279,80 (P, -0.7
 | SHORT (pod prąd) | limit: cofnięcie do 283.72 (swing D1 ×3, ostatnio 2026-12-17) | 283,35 | 290,73 | 268,59 / 261,22 | 1.54 | +0.20 ATR | 16 | R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać |
 | SHORT (pod prąd) | stop: kontynuacja: przebicie dołka ostatniej sesji 273.00 | 272,63 | 280,01 | 257,87 / 250,50 | 1.54 | -2.70 ATR | 16 | stop 2.70× ATR D1 od ceny: daleko, do przeliczenia po sesji; R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać |
 
-## Kakao (NY CC): LONG 3/5 (suma +2.0)
+## Kakao (NY CC): NEUTRAL 2/5 (suma +1.5)
 
-- Cena 5 420 USD/t (2026-12-17T18:15:00Z UTC). ATR D1 122, ATR H1 (sesja) 59. 5 sesji +5.3%, 20 sesji +11.8%.
+- Cena 5 420 USD/t (2026-12-17T18:15:00Z UTC). ATR D1 122, ATR H1 (sesja) 60. 5 sesji +5.3%, 20 sesji +11.8%.
 - Reżim: **wybicie gora** (zamknięcie/cena nad szczytem 10 sesji 5390.00). Zakres 10 sesji 5 043–5 390 (20 sesji 4 833–5 390), EMA20 5 241, EMA50 5 316, SMA200 4 811.
 
 | Czynnik | Wynik | Opis |
@@ -40,7 +40,7 @@ Wsparcia: 280,80 (swing D1 ×1, ostatnio 2026-10-29, -0.49 ATR), 279,80 (P, -0.7
 | Pogoda | +0.5 | opad 30 dni 153% normy, prognoza 16 dni 257% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie) |
 | Krzywa | -1.5 | CCZ26.NYB vs CCH27.NYB: -5.59%, 5 dni temu -2.60%, contango (zapasy wystarczają) |
 | Zapasy ICE | +0.0 | 3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6% |
-| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.6%, wzrost w 65% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +2.8%, wzrost w 62% lat |
 
 Opory: 5 436 (swing D1 ×2, ostatnio 2026-12-17, +0.13 ATR), 5 440 (szczyt 5 sesji, +0.16 ATR), 5 496 (R1, +0.62 ATR), 5 548 (swing D1 ×2, ostatnio 2026-08-06, +1.04 ATR)
 
@@ -53,13 +53,17 @@ Wsparcia: 5 400 (swing D1 ×3, ostatnio 2026-12-07, -0.16 ATR), 5 364 (P, -0.46 
 | SHORT (pod prąd) | limit: cofnięcie do 5547.50 (swing D1 ×2, ostatnio 2026-08-06) | 5 535 | 5 841 | 4 923 / 4 618 | 1.55 | +0.94 ATR | 7 | limit 0.94× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 5400.0 przed TP1: rozważyć częściowe wyjście przed nim; R:R po kosztach 1.55 < 2.0: według ryzyko.md 10a nie składać |
 | SHORT (pod prąd) | stop: kontynuacja: przebicie dołka ostatniej sesji 5232.00 | 5 220 | 5 526 | 4 608 / 4 302 | 1.55 | -1.64 ATR | 7 | stop 1.64× ATR D1 od ceny: daleko, do przeliczenia po sesji; R:R po kosztach 1.55 < 2.0: według ryzyko.md 10a nie składać |
 
+## Alerty
+
+- kakao: bias LONG → NEUTRAL (2/5)
+
 ## Kalendarz (14 dni)
 
 | Data | Godz. PL | Rynek | Wydarzenie | Waga |
 |---|---|---|---|---|
-| 2026-12-17 | 18:00 | kawa | USDA FAS: Coffee World Markets and Trade (bilans 2026/27) | wysoka |
 | 2026-12-18 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2026-12-21 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-25 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2026-12-28 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-30 |  | oba | Start stosowania EUDR (kakao i kawa wchodzące do UE) | średnia |
+| 2027-01-01 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |

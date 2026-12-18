@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-17T21:59:58Z",
- "wygenerowano_pl": "2026-12-17 22:59 PL",
+ "wygenerowano_utc": "2026-12-18T00:53:37Z",
+ "wygenerowano_pl": "2026-12-18 01:53 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -260,12 +260,12 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +3.2%, wzrost w 77% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.8%, wzrost w 73% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 3.2,
-      "mediana_proc": 3.22,
-      "proc_lat_wzrost": 77
+      "srednia_proc": 2.4,
+      "mediana_proc": 1.78,
+      "proc_lat_wzrost": 73
      }
     }
    ],
@@ -374,7 +374,7 @@
     "czas_notowania_utc": "2026-12-17T18:15:00Z",
     "sesja_w_trakcie": false,
     "atr_d1": 122.36,
-    "atr_h1_sesja": 59.28,
+    "atr_h1_sesja": 59.6,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
@@ -610,19 +610,19 @@
     },
     {
      "czynnik": "Sezonowość",
-     "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.6%, wzrost w 65% lat",
+     "wynik": 0.0,
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.8%, wzrost w 62% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.52,
-      "mediana_proc": 2.64,
-      "proc_lat_wzrost": 65
+      "srednia_proc": 1.66,
+      "mediana_proc": 2.84,
+      "proc_lat_wzrost": 62
      }
     }
    ],
-   "suma": 2.0,
-   "bias": "LONG",
-   "pewnosc": 3,
+   "suma": 1.5,
+   "bias": "NEUTRAL",
+   "pewnosc": 2,
    "brak_danych": [],
    "plan": [
     {
@@ -722,14 +722,6 @@
  },
  "kalendarz": [
   {
-   "data": "2026-12-17",
-   "godzina_pl": "18:00",
-   "rynek": "kawa",
-   "wydarzenie": "USDA FAS: Coffee World Markets and Trade (bilans 2026/27)",
-   "waga": "wysoka",
-   "uwagi": "data orientacyjna"
-  },
-  {
    "data": "2026-12-18",
    "godzina_pl": "21:30",
    "rynek": "oba",
@@ -768,6 +760,14 @@
    "wydarzenie": "Start stosowania EUDR (kakao i kawa wchodzące do UE)",
    "waga": "średnia",
    "uwagi": ""
+  },
+  {
+   "data": "2027-01-01",
+   "godzina_pl": "21:30",
+   "rynek": "oba",
+   "wydarzenie": "CFTC COT (stan na wtorek)",
+   "waga": "średnia",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {
@@ -793,5 +793,11 @@
    "ice": "2026-10-21T18:42:06Z"
   }
  },
- "alerty": []
+ "alerty": [
+  {
+   "rynek": "kakao",
+   "typ": "zmiana_biasu",
+   "opis": "bias LONG → NEUTRAL (2/5)"
+  }
+ ]
 }
