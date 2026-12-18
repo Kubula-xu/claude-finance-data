@@ -1733,3 +1733,5 @@ Datetime_UTC,klucz,spot,futures,futures_czas_utc,baza,zrodlo
 2026-12-18T12:56:06Z,xagusd,42.6341,42.810001,2026-12-18T12:45:00Z,-0.1759,Swissquote (bid/ask)
 2026-12-18T17:59:05Z,xauusd,3655.305,3672.600098,2026-12-18T17:45:00Z,-17.2951,Swissquote (bid/ask)
 2026-12-18T17:59:05Z,xagusd,42.8996,43.119999,2026-12-18T17:45:00Z,-0.2204,Swissquote (bid/ask)
+2026-12-18T21:50:09Z,xauusd,3657.315,3672.800049,2026-12-18T21:40:00Z,-15.485,Swissquote (bid/ask)
+2026-12-18T21:50:09Z,xagusd,42.8975,43.080002,2026-12-18T21:40:00Z,-0.1825,Swissquote (bid/ask)
