@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-18T23:18:48Z",
- "wygenerowano_pl": "2026-12-19 00:18 PL",
+ "wygenerowano_utc": "2026-12-19T01:00:36Z",
+ "wygenerowano_pl": "2026-12-19 02:00 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -258,19 +258,19 @@
     },
     {
      "czynnik": "Sezonowość",
-     "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +1.8%, wzrost w 73% lat",
+     "wynik": 0.0,
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.0%, wzrost w 58% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 2.4,
-      "mediana_proc": 1.78,
-      "proc_lat_wzrost": 73
+      "srednia_proc": 2.17,
+      "mediana_proc": 2.01,
+      "proc_lat_wzrost": 58
      }
     }
    ],
-   "suma": 2.0,
-   "bias": "LONG",
-   "pewnosc": 3,
+   "suma": 1.5,
+   "bias": "NEUTRAL",
+   "pewnosc": 2,
    "brak_danych": [],
    "plan": [
     {
@@ -361,368 +361,10 @@
    "zlecenia_w_dzienniku": []
   },
   "kakao": {
-   "jednostka": "USD/t",
-   "kontrakt": "CC (10 t)",
-   "sesja_ice_pl": "10:45-19:30",
-   "kontekst": {
-    "cena": 5595.0,
-    "czas_notowania_utc": "2026-12-18T18:15:00Z",
-    "sesja_w_trakcie": false,
-    "atr_d1": 120.5,
-    "atr_h1_sesja": 60.27,
-    "zakres_dzis_proc_atr": null,
-    "vwap_dzis": null,
-    "ostatnia_sesja": {
-     "data": "2026-12-18",
-     "o": 5472.0,
-     "h": 5655.0,
-     "l": 5370.0,
-     "c": 5595.0
-    },
-    "zmiana_5s_proc": 9.51,
-    "zmiana_20s_proc": 10.51
-   },
-   "rezim": {
-    "typ": "wybicie_gora",
-    "kierunek": "LONG",
-    "opis": "zamknięcie/cena nad szczytem 10 sesji 5440.00",
-    "adx": 14.1,
-    "di_plus": 42.3,
-    "di_minus": 26.7,
-    "ema20": 5273.26,
-    "ema50": 5326.03,
-    "sma100": 5572.53,
-    "sma200": 4823.66,
-    "zakres_gora": 5440.0,
-    "zakres_dol": 5043.0,
-    "zakres20_gora": 5440.0,
-    "zakres20_dol": 4890.0,
-    "pozycja_w_zakresie_proc": 139,
-    "zmiennosc_20d_roczna_proc": 39.7
-   },
-   "poziomy": {
-    "opory": [
-     {
-      "poziom": 5655.0,
-      "sila": 2,
-      "zrodlo": "szczyt 5 sesji",
-      "odleglosc_atr": 0.5
-     },
-     {
-      "sila": 2,
-      "ostatnio": "2026-12-18",
-      "poziom": 5672.0,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-12-18",
-      "odleglosc_atr": 0.64
-     },
-     {
-      "poziom": 5710.0,
-      "sila": 1,
-      "zrodlo": "R1",
-      "odleglosc_atr": 0.95
-     },
-     {
-      "poziom": 5750,
-      "sila": 1,
-      "zrodlo": "okrągły poziom",
-      "odleglosc_atr": 1.29
-     },
-     {
-      "sila": 2,
-      "ostatnio": "2026-09-28",
-      "poziom": 5754.0,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-09-28",
-      "odleglosc_atr": 1.32
-     },
-     {
-      "poziom": 5825.0,
-      "sila": 1,
-      "zrodlo": "R2",
-      "odleglosc_atr": 1.91
-     }
-    ],
-    "wsparcia": [
-     {
-      "sila": 2,
-      "ostatnio": "2026-08-06",
-      "poziom": 5547.5,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-08-06",
-      "odleglosc_atr": -0.39
-     },
-     {
-      "poziom": 5540.0,
-      "sila": 1,
-      "zrodlo": "P",
-      "odleglosc_atr": -0.46
-     },
-     {
-      "sila": 2,
-      "ostatnio": "2026-10-08",
-      "poziom": 5428.0,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-10-08",
-      "odleglosc_atr": -1.39
-     },
-     {
-      "poziom": 5425.0,
-      "sila": 1,
-      "zrodlo": "S1",
-      "odleglosc_atr": -1.41
-     },
-     {
-      "sila": 3,
-      "ostatnio": "2026-12-18",
-      "poziom": 5381.67,
-      "zrodlo": "swing D1 ×3, ostatnio 2026-12-18",
-      "odleglosc_atr": -1.77
-     },
-     {
-      "sila": 1,
-      "ostatnio": "2026-12-02",
-      "poziom": 5324.0,
-      "zrodlo": "swing D1 ×1, ostatnio 2026-12-02",
-      "odleglosc_atr": -2.25
-     }
-    ],
-    "pivoty": {
-     "P": 5540.0,
-     "R1": 5710.0,
-     "S1": 5425.0,
-     "R2": 5825.0,
-     "S2": 5255.0
-    },
-    "baza_pivotow": "2026-12-18"
-   },
-   "czynniki": [
-    {
-     "czynnik": "Technika (reżim)",
-     "wynik": 1.5,
-     "opis": "zamknięcie/cena nad szczytem 10 sesji 5440.00"
-    },
-    {
-     "czynnik": "COT",
-     "wynik": 1.0,
-     "opis": "fundusze net -18,531, 3. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze",
-     "dane": {
-      "raport": "2026-12-16",
-      "mm_net": -18531,
-      "zmiana_1t": -2551,
-      "zmiana_4t": -2557,
-      "percentyl_3l": 3,
-      "oi": 169496.0
-     }
-    },
-    {
-     "czynnik": "Pogoda",
-     "wynik": 0.5,
-     "opis": "opad 30 dni 154% normy, prognoza 16 dni 277% normy (średnia ważona regionów); Ekwador bardzo mokro (powodzie)",
-     "dane": {
-      "proc_normy_30d": 154,
-      "proc_normy_16d": 277,
-      "aktualizacja": "2026-12-18T23:17:54Z",
-      "regiony": {
-       "soubre": [
-        91,
-        null
-       ],
-       "daloa": [
-        52,
-        null
-       ],
-       "san_pedro": [
-        98,
-        106
-       ],
-       "ashanti": [
-        50,
-        null
-       ],
-       "western_north": [
-        86,
-        null
-       ],
-       "los_rios": [
-        604,
-        391
-       ]
-      }
-     }
-    },
-    {
-     "czynnik": "Krzywa",
-     "wynik": -1.5,
-     "opis": "CCZ26.NYB vs CCH27.NYB: -8.54%, 5 dni temu -0.99%, contango (zapasy wystarczają)",
-     "dane": {
-      "spread_proc": -8.54,
-      "spread_proc_5d": -0.99,
-      "kontrakty": [
-       {
-        "symbol": "CCZ26.NYB",
-        "miesiac": "2026-12",
-        "cena": 5117.0,
-        "data": "2026-12-15",
-        "cena_5d_temu": 5387.0
-       },
-       {
-        "symbol": "CCH27.NYB",
-        "miesiac": "2027-03",
-        "cena": 5595.0,
-        "data": "2026-12-18",
-        "cena_5d_temu": 5441.0
-       },
-       {
-        "symbol": "CCK27.NYB",
-        "miesiac": "2027-05",
-        "cena": 5658.0,
-        "data": "2026-12-18",
-        "cena_5d_temu": 5496.0
-       },
-       {
-        "symbol": "CCN27.NYB",
-        "miesiac": "2027-07",
-        "cena": 5697.0,
-        "data": "2026-12-18",
-        "cena_5d_temu": 5540.0
-       }
-      ]
-     }
-    },
-    {
-     "czynnik": "Zapasy ICE",
-     "wynik": 0.0,
-     "opis": "3,635,354 (2026-10-21), zmiana od 2026-10-13: +1.6%",
-     "dane": {
-      "ostatnie": {
-       "data": "2026-10-21",
-       "rynek": "kakao",
-       "zapasy": "3635354",
-       "jednostka": "worki/tony wg raportu ICE",
-       "zrodlo": "ICE xls (automat)",
-       "uwagi": "grand total: 3635354"
-      },
-      "zmiana_proc": 1.6,
-      "od": "2026-10-13"
-     }
-    },
-    {
-     "czynnik": "Sezonowość",
-     "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +2.8%, wzrost w 62% lat",
-     "dane": {
-      "lata": 26,
-      "srednia_proc": 1.66,
-      "mediana_proc": 2.84,
-      "proc_lat_wzrost": 62
-     }
-    }
-   ],
-   "suma": 1.5,
-   "bias": "NEUTRAL",
-   "pewnosc": 2,
-   "brak_danych": [],
-   "plan": [
-    {
-     "kierunek": "LONG",
-     "zgodny_z_rezimem": true,
-     "nogi": [
-      {
-       "kierunek": "LONG",
-       "typ": "limit",
-       "wejscie": 5559.55,
-       "sl": 5258.3,
-       "tp1": 6162.05,
-       "tp2": 6463.3,
-       "r_pkt": 301.25,
-       "r_atr": 2.5,
-       "rr_tp1_netto": 1.54,
-       "odleglosc_atr": -0.29,
-       "kontrakty": 7.4,
-       "ryzyko_usd": 26132,
-       "uzasadnienie": "cofnięcie do 5547.50 (swing D1 ×2, ostatnio 2026-08-06)",
-       "uwagi": [
-        "silny poziom 5655.0 przed TP1: rozważyć częściowe wyjście przed nim",
-        "R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać"
-       ]
-      },
-      {
-       "kierunek": "LONG",
-       "typ": "stop",
-       "wejscie": 5667.05,
-       "sl": 5365.8,
-       "tp1": 6269.55,
-       "tp2": 6570.8,
-       "r_pkt": 301.25,
-       "r_atr": 2.5,
-       "rr_tp1_netto": 1.54,
-       "odleglosc_atr": 0.6,
-       "kontrakty": 7.4,
-       "ryzyko_usd": 26132,
-       "uzasadnienie": "kontynuacja: przebicie szczytu ostatniej sesji 5655.00",
-       "uwagi": [
-        "silny poziom 5754.0 przed TP1: rozważyć częściowe wyjście przed nim",
-        "R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać"
-       ]
-      }
-     ],
-     "zasada": "obie nogi jako OCO; anulować, gdy D1 zamknie się za SL nogi limit; przeliczyć codziennie przed otwarciem ICE"
-    },
-    {
-     "kierunek": "SHORT",
-     "zgodny_z_rezimem": false,
-     "nogi": [
-      {
-       "kierunek": "SHORT",
-       "typ": "limit",
-       "wejscie": 5642.95,
-       "sl": 5944.2,
-       "tp1": 5040.45,
-       "tp2": 4739.2,
-       "r_pkt": 301.25,
-       "r_atr": 2.5,
-       "rr_tp1_netto": 1.54,
-       "odleglosc_atr": 0.4,
-       "kontrakty": 7.4,
-       "ryzyko_usd": 26132,
-       "uzasadnienie": "cofnięcie do 5655.00 (szczyt 5 sesji)",
-       "uwagi": [
-        "silny poziom 5547.5 przed TP1: rozważyć częściowe wyjście przed nim",
-        "R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać"
-       ]
-      },
-      {
-       "kierunek": "SHORT",
-       "typ": "stop",
-       "wejscie": 5357.95,
-       "sl": 5659.2,
-       "tp1": 4755.45,
-       "tp2": 4454.2,
-       "r_pkt": 301.25,
-       "r_atr": 2.5,
-       "rr_tp1_netto": 1.54,
-       "odleglosc_atr": -1.97,
-       "kontrakty": 7.4,
-       "ryzyko_usd": 26132,
-       "uzasadnienie": "kontynuacja: przebicie dołka ostatniej sesji 5370.00",
-       "uwagi": [
-        "stop 1.97× ATR D1 od ceny: daleko, do przeliczenia po sesji",
-        "R:R po kosztach 1.54 < 2.0: według ryzyko.md 10a nie składać"
-       ]
-      }
-     ],
-     "zasada": "obie nogi jako OCO; anulować, gdy D1 zamknie się za SL nogi limit; przeliczyć codziennie przed otwarciem ICE"
-    }
-   ],
-   "zlecenia_w_dzienniku": []
+   "blad": "za mało świec D1"
   }
  },
  "kalendarz": [
-  {
-   "data": "2026-12-18",
-   "godzina_pl": "21:30",
-   "rynek": "oba",
-   "wydarzenie": "CFTC COT (stan na wtorek)",
-   "waga": "średnia",
-   "uwagi": "cykliczne"
-  },
   {
    "data": "2026-12-21",
    "godzina_pl": "rano",
@@ -792,6 +434,11 @@
    "rynek": "kawa",
    "typ": "nieudane_wybicie",
    "opis": "nieudane wybicie górą (289.65 > 289.10, zamknięcie 287.25): uwaga na pułapkę albo drugie podejście"
+  },
+  {
+   "rynek": "kawa",
+   "typ": "zmiana_biasu",
+   "opis": "bias LONG → NEUTRAL (2/5)"
   }
  ]
 }
