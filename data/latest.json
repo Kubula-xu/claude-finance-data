@@ -9,9 +9,9 @@
    "zmiana_pct": 2.675,
    "dzien": {
     "data": "2026-12-18",
-    "open": 27255.0,
-    "high": 27375.0,
-    "low": 27092.75
+    "open": 27539.5,
+    "high": 28153.25,
+    "low": 27371.0
    }
   },
   "ndx": {
@@ -51,9 +51,9 @@
    "zmiana_pct": -0.422,
    "dzien": {
     "data": "2026-12-18",
-    "open": 42.110001,
-    "high": 42.745998,
-    "low": 42.110001
+    "open": 43.584999,
+    "high": 43.654999,
+    "low": 42.325001
    }
   },
   "wti": {
@@ -65,9 +65,9 @@
    "zmiana_pct": -1.006,
    "dzien": {
     "data": "2026-12-18",
-    "open": 81.150002,
-    "high": 82.150002,
-    "low": 80.360001
+    "open": 80.650002,
+    "high": 81.529999,
+    "low": 79.849998
    }
   },
   "ng": {
@@ -87,21 +87,21 @@
   "coffee": {
    "symbol": "KC=F",
    "opis": "Kawa Arabica futures (ICE US)",
-   "cena": 287.25,
+   "cena": 279.299988,
    "czas_notowania_utc": "2026-12-18T18:15:00Z",
    "poprzednie_zamkniecie": 289.100006,
-   "zmiana_pct": -0.64,
+   "zmiana_pct": -3.39,
    "dzien": {
     "data": "2026-12-18",
-    "open": 289.700012,
-    "high": 289.700012,
-    "low": 289.700012
+    "open": 272.100006,
+    "high": 289.649994,
+    "low": 281.450012
    }
   },
   "cocoa": {
    "symbol": "CC=F",
    "opis": "Kakao futures (ICE US)",
-   "cena": 5595.0,
+   "cena": 5658.0,
    "czas_notowania_utc": "2026-12-18T18:15:00Z"
   },
   "dxy": {
@@ -177,14 +177,14 @@
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-18",
-    "open": 41.9281,
-    "high": 42.9236,
-    "low": 41.9281
+    "open": 43.403,
+    "high": 43.473,
+    "low": 42.1431
    },
    "poprzednie_zamkniecie": 43.14,
    "zmiana_pct": -0.502
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-20T03:43:09Z"
+ "zaktualizowano_utc": "2026-12-20T09:46:01Z"
 }
