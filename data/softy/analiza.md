@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-21 01:00 PL
+# Softy: kawa i kakao, analiza z 2026-12-21 02:49 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -35,7 +35,6 @@ Błąd: za mało świec D1
 ## Alerty
 
 - kawa: nieudane wybicie górą (289.65 > 289.10, zamknięcie 279.30): uwaga na pułapkę albo drugie podejście
-- kawa: bias NEUTRAL → LONG (4/5)
 
 ## Kalendarz (14 dni)
 

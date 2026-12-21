@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-21T00:00:39Z",
- "wygenerowano_pl": "2026-12-21 01:00 PL",
+ "wygenerowano_utc": "2026-12-21T01:49:04Z",
+ "wygenerowano_pl": "2026-12-21 02:49 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -448,11 +448,6 @@
    "rynek": "kawa",
    "typ": "nieudane_wybicie",
    "opis": "nieudane wybicie górą (289.65 > 289.10, zamknięcie 279.30): uwaga na pułapkę albo drugie podejście"
-  },
-  {
-   "rynek": "kawa",
-   "typ": "zmiana_biasu",
-   "opis": "bias NEUTRAL → LONG (4/5)"
   }
  ]
 }
