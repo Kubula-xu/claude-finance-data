@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-21 09:24 PL
+# Softy: kawa i kakao, analiza z 2026-12-21 16:48 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 5/5 (suma +4.5)
+## Kawa (Arabica KC): LONG 5/5 (suma +4.0)
 
 - Cena 279,30 c/lb (2026-12-18T18:15:00Z UTC). ATR D1 3,05, ATR H1 (sesja) 2,92. 5 sesji +6.2%, 20 sesji +4.3%.
 - Reżim: **wybicie gora** (zamknięcie/cena nad szczytem 10 sesji 289.10). Zakres 10 sesji 269,00–289,10 (20 sesji 265,00–289,10), EMA20 280,33, EMA50 284,84, SMA200 299,47.
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +1.5 | zamknięcie/cena nad szczytem 10 sesji 289.10 |
 | COT | +1.0 | fundusze net +2,052, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 10% normy (średnia ważona regionów) |
-| Krzywa | +1.5 | KCZ26.NYB vs KCH27.NYB: +2.45%, 5 dni temu +1.36%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 21% normy (średnia ważona regionów) |
+| Krzywa | +1.5 | KCZ26.NYB vs KCH27.NYB: +3.25%, 5 dni temu +1.45%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.5 | USD/BRL 5.652, 5 sesji -1.6%: real mocnieje, rolnicy mniej sprzedają |
+| BRL | +0.0 | USD/BRL 5.688, 5 sesji -1.0% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +0.1%, wzrost w 50% lat |
 
 Opory: 280,80 (swing D1 ×1, ostatnio 2026-10-29, +0.49 ATR), 283,68 (swing D1 ×2, ostatnio 2026-11-30, +1.44 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +2.95 ATR), 289,70 (swing D1 ×2, ostatnio 2026-12-18, +3.41 ATR)
@@ -31,10 +31,6 @@ Wsparcia: 277,10 (swing D1 ×1, ostatnio 2026-12-03, -0.72 ATR), 275,75 (swing D
 ## Kakao (NY CC)
 
 Błąd: za mało świec D1
-
-## Alerty
-
-- kawa: reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia
 
 ## Kalendarz (14 dni)
 

@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-21T08:24:25Z",
- "wygenerowano_pl": "2026-12-21 09:24 PL",
+ "wygenerowano_utc": "2026-12-21T15:48:59Z",
+ "wygenerowano_pl": "2026-12-21 16:48 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -165,27 +165,27 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 106% normy, prognoza 16 dni 10% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 106% normy, prognoza 16 dni 21% normy (średnia ważona regionów)",
      "dane": {
       "proc_normy_30d": 106,
-      "proc_normy_16d": 10,
-      "aktualizacja": "2026-12-21T00:00:16Z",
+      "proc_normy_16d": 21,
+      "aktualizacja": "2026-12-21T15:47:53Z",
       "regiony": {
        "sul_de_minas": [
-        129,
-        10
+        128,
+        21
        ],
        "cerrado": [
         96,
-        6
+        12
        ],
        "mogiana": [
         108,
-        16
+        19
        ],
        "espirito_santo": [
         59,
-        9
+        37
        ],
        "wietnam": [
         115,
@@ -197,38 +197,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.5,
-     "opis": "KCZ26.NYB vs KCH27.NYB: +2.45%, 5 dni temu +1.36%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCZ26.NYB vs KCH27.NYB: +3.25%, 5 dni temu +1.45%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.45,
-      "spread_proc_5d": 1.36,
+      "spread_proc": 3.25,
+      "spread_proc_5d": 1.45,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
         "cena": 294.3,
         "data": "2026-12-18",
-        "cena_5d_temu": 278.75
+        "cena_5d_temu": 279.55
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 287.25,
-        "data": "2026-12-18",
-        "cena_5d_temu": 275.0
+        "cena": 285.05,
+        "data": "2026-12-21",
+        "cena_5d_temu": 275.55
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 279.3,
-        "data": "2026-12-18",
-        "cena_5d_temu": 268.7
+        "cena": 277.0,
+        "data": "2026-12-21",
+        "cena_5d_temu": 267.3
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 273.15,
-        "data": "2026-12-18",
-        "cena_5d_temu": 263.8
+        "cena": 271.25,
+        "data": "2026-12-21",
+        "cena_5d_temu": 261.5
        }
       ]
      }
@@ -252,11 +252,11 @@
     },
     {
      "czynnik": "BRL",
-     "wynik": 0.5,
-     "opis": "USD/BRL 5.652, 5 sesji -1.6%: real mocnieje, rolnicy mniej sprzedają",
+     "wynik": 0.0,
+     "opis": "USD/BRL 5.688, 5 sesji -1.0%",
      "dane": {
-      "usdbrl": 5.6522,
-      "zmiana_5d_proc": -1.6
+      "usdbrl": 5.6875,
+      "zmiana_5d_proc": -0.98
      }
     },
     {
@@ -271,7 +271,7 @@
      }
     }
    ],
-   "suma": 4.5,
+   "suma": 4.0,
    "bias": "LONG",
    "pewnosc": 5,
    "brak_danych": [],
@@ -426,7 +426,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-21T00:00:16Z",
+  "uruchomiono_utc": "2026-12-21T15:47:53Z",
   "bledy": {
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
@@ -441,19 +441,13 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-21T00:00:16Z",
-   "pogoda": "2026-12-21T00:00:16Z",
-   "krzywa": "2026-12-21T00:00:16Z",
-   "fx": "2026-12-21T00:00:16Z",
-   "dlugie": "2026-12-21T00:00:16Z",
+   "cot": "2026-12-21T15:47:53Z",
+   "pogoda": "2026-12-21T15:47:53Z",
+   "krzywa": "2026-12-21T15:47:53Z",
+   "fx": "2026-12-21T15:47:53Z",
+   "dlugie": "2026-12-21T15:47:53Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
- "alerty": [
-  {
-   "rynek": "kawa",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia"
-  }
- ]
+ "alerty": []
 }
