@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-20T22:51:39Z",
- "wygenerowano_pl": "2026-12-20 23:51 PL",
+ "wygenerowano_utc": "2026-12-21T00:00:39Z",
+ "wygenerowano_pl": "2026-12-21 01:00 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -163,30 +163,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 106% normy, prognoza 16 dni 24% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 106% normy, prognoza 16 dni 10% normy (średnia ważona regionów)",
      "dane": {
       "proc_normy_30d": 106,
-      "proc_normy_16d": 24,
-      "aktualizacja": "2026-12-18T23:17:54Z",
+      "proc_normy_16d": 10,
+      "aktualizacja": "2026-12-21T00:00:16Z",
       "regiony": {
        "sul_de_minas": [
-        128,
-        25
+        129,
+        10
        ],
        "cerrado": [
-        99,
-        19
+        96,
+        6
        ],
        "mogiana": [
-        110,
-        38
+        108,
+        16
        ],
        "espirito_santo": [
-        83,
-        13
+        59,
+        9
        ],
        "wietnam": [
-        95,
+        115,
         null
        ]
       }
@@ -194,39 +194,39 @@
     },
     {
      "czynnik": "Krzywa",
-     "wynik": 0.0,
-     "opis": "KCZ26.NYB vs KCH27.NYB: +0.85%, 5 dni temu +1.37%, backwardation (ciasno w bieżącej dostawie)",
+     "wynik": 1.5,
+     "opis": "KCZ26.NYB vs KCH27.NYB: +2.45%, 5 dni temu +1.36%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 0.85,
-      "spread_proc_5d": 1.37,
+      "spread_proc": 2.45,
+      "spread_proc_5d": 1.36,
       "kontrakty": [
        {
         "symbol": "KCZ26.NYB",
         "miesiac": "2026-12",
-        "cena": 289.7,
+        "cena": 294.3,
         "data": "2026-12-18",
-        "cena_5d_temu": 273.65
+        "cena_5d_temu": 278.75
        },
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
         "cena": 287.25,
         "data": "2026-12-18",
-        "cena_5d_temu": 269.95
+        "cena_5d_temu": 275.0
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
         "cena": 279.3,
         "data": "2026-12-18",
-        "cena_5d_temu": 263.7
+        "cena_5d_temu": 268.7
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
         "cena": 273.15,
         "data": "2026-12-18",
-        "cena_5d_temu": 258.95
+        "cena_5d_temu": 263.8
        }
       ]
      }
@@ -251,27 +251,27 @@
     {
      "czynnik": "BRL",
      "wynik": 0.5,
-     "opis": "USD/BRL 5.652, 5 sesji -2.1%: real mocnieje, rolnicy mniej sprzedają",
+     "opis": "USD/BRL 5.652, 5 sesji -1.6%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
       "usdbrl": 5.6522,
-      "zmiana_5d_proc": -2.13
+      "zmiana_5d_proc": -1.6
      }
     },
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.9%, wzrost w 58% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.1%, wzrost w 50% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.17,
-      "mediana_proc": 0.87,
-      "proc_lat_wzrost": 58
+      "srednia_proc": 1.97,
+      "mediana_proc": 0.1,
+      "proc_lat_wzrost": 50
      }
     }
    ],
-   "suma": 1.5,
-   "bias": "NEUTRAL",
-   "pewnosc": 2,
+   "suma": 3.0,
+   "bias": "LONG",
+   "pewnosc": 4,
    "brak_danych": [],
    "plan": [
     {
@@ -409,11 +409,20 @@
    "wydarzenie": "CFTC COT (stan na wtorek)",
    "waga": "średnia",
    "uwagi": "cykliczne"
+  },
+  {
+   "data": "2027-01-04",
+   "godzina_pl": "rano",
+   "rynek": "kakao",
+   "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
+   "waga": "średnia-wysoka",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-18T23:17:54Z",
+  "uruchomiono_utc": "2026-12-21T00:00:16Z",
   "bledy": {
+   "krzywa_CCZ26.NYB": "pusta odpowiedź",
    "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
@@ -421,16 +430,16 @@
   "ok": {
    "cot": "420 wierszy, ostatni raport 2026-12-16, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
-   "krzywa": "kawa: 5 kontr., kakao: 5 kontr.",
+   "krzywa": "kawa: 5 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-18T23:17:54Z",
-   "pogoda": "2026-12-18T23:17:54Z",
-   "krzywa": "2026-12-18T23:17:54Z",
-   "fx": "2026-12-18T23:17:54Z",
-   "dlugie": "2026-12-18T23:17:54Z",
+   "cot": "2026-12-21T00:00:16Z",
+   "pogoda": "2026-12-21T00:00:16Z",
+   "krzywa": "2026-12-21T00:00:16Z",
+   "fx": "2026-12-21T00:00:16Z",
+   "dlugie": "2026-12-21T00:00:16Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
@@ -439,6 +448,11 @@
    "rynek": "kawa",
    "typ": "nieudane_wybicie",
    "opis": "nieudane wybicie górą (289.65 > 289.10, zamknięcie 279.30): uwaga na pułapkę albo drugie podejście"
+  },
+  {
+   "rynek": "kawa",
+   "typ": "zmiana_biasu",
+   "opis": "bias NEUTRAL → LONG (4/5)"
   }
  ]
 }
