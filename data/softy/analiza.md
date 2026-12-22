@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-21 19:05 PL
+# Softy: kawa i kakao, analiza z 2026-12-22 01:27 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
 
 - Cena 286,05 c/lb (2026-12-21T17:45:00Z UTC). ATR D1 3,58, ATR H1 (sesja) 3,34. 5 sesji +2.7%, 20 sesji +4.1%.
 - Reżim: **zakres** (ADX 11, cena w zakresie 10 sesji 269.00-289.70). Zakres 10 sesji 269,00–289,70 (20 sesji 265,00–289,70), EMA20 280,89, EMA50 284,89, SMA200 299,41.
@@ -11,11 +11,11 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 11, cena w zakresie 10 sesji 269.00-289.70 |
 | COT | +1.0 | fundusze net +2,052, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 106% normy, prognoza 16 dni 21% normy (średnia ważona regionów) |
-| Krzywa | +1.5 | KCZ26.NYB vs KCH27.NYB: +3.25%, 5 dni temu +1.45%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 104% normy, prognoza 16 dni 15% normy (średnia ważona regionów) |
+| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.90%, 5 dni temu +3.09%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.688, 5 sesji -1.0% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +0.1%, wzrost w 50% lat |
+| BRL | +0.0 | USD/BRL 5.676, 5 sesji -1.2% |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.7%, wzrost w 54% lat |
 
 Opory: 288,88 (swing D1 ×2, ostatnio 2026-12-21, +0.79 ATR), 289,70 (szczyt 5 sesji, +1.02 ATR), 289,98 (R1, +1.10 ATR), 293,77 (R2, +2.16 ATR)
 
@@ -32,15 +32,10 @@ Wsparcia: 285,67 (P, -0.11 ATR), 283,68 (swing D1 ×2, ostatnio 2026-11-30, -0.6
 
 Błąd: za mało świec D1
 
-## Alerty
-
-- kawa: reżim wybicie_gora → zakres: przeliczyć plan i wiszące zlecenia
-
 ## Kalendarz (14 dni)
 
 | Data | Godz. PL | Rynek | Wydarzenie | Waga |
 |---|---|---|---|---|
-| 2026-12-21 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-25 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2026-12-28 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-30 |  | oba | Start stosowania EUDR (kakao i kawa wchodzące do UE) | średnia |
