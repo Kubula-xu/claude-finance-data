@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-22T00:34:39Z",
- "wygenerowano_pl": "2026-12-22 01:34 PL",
+ "wygenerowano_utc": "2026-12-22T07:03:24Z",
+ "wygenerowano_pl": "2026-12-22 08:03 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -18,18 +18,18 @@
     "czas_notowania_utc": "2026-12-21T18:15:00Z",
     "sesja_w_trakcie": false,
     "atr_d1": 3.58,
-    "atr_h1_sesja": 3.43,
+    "atr_h1_sesja": 3.42,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-21",
-     "o": 278.049988,
-     "h": 289.450012,
+     "o": 286.149994,
+     "h": 289.5,
      "l": 281.350006,
-     "c": 287.799988
+     "c": 286.350006
     },
-    "zmiana_5s_proc": 3.27,
-    "zmiana_20s_proc": 4.71
+    "zmiana_5s_proc": 2.74,
+    "zmiana_20s_proc": 4.18
    },
    "rezim": {
     "typ": "zakres",
@@ -38,25 +38,25 @@
     "adx": 11.4,
     "di_plus": 40.6,
     "di_minus": 37.5,
-    "ema20": 281.05,
-    "ema50": 284.95,
-    "sma100": 301.73,
-    "sma200": 299.42,
+    "ema20": 280.91,
+    "ema50": 284.9,
+    "sma100": 301.71,
+    "sma200": 299.41,
     "zakres_gora": 289.7,
     "zakres_dol": 269.0,
     "zakres20_gora": 289.7,
     "zakres20_dol": 265.0,
     "pozycja_w_zakresie_proc": 91,
-    "zmiennosc_20d_roczna_proc": 26.4
+    "zmiennosc_20d_roczna_proc": 27.0
    },
    "poziomy": {
     "opory": [
      {
       "sila": 2,
       "ostatnio": "2026-12-21",
-      "poziom": 288.88,
+      "poziom": 288.9,
       "zrodlo": "swing D1 ×2, ostatnio 2026-12-21",
-      "odleglosc_atr": 0.3
+      "odleglosc_atr": 0.31
      },
      {
       "poziom": 289.7,
@@ -65,16 +65,16 @@
       "odleglosc_atr": 0.53
      },
      {
-      "poziom": 291.05,
+      "poziom": 290.12,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": 0.91
+      "odleglosc_atr": 0.65
      },
      {
-      "poziom": 294.3,
+      "poziom": 293.88,
       "sila": 1,
       "zrodlo": "R2",
-      "odleglosc_atr": 1.81
+      "odleglosc_atr": 1.7
      },
      {
       "sila": 1,
@@ -93,10 +93,10 @@
     ],
     "wsparcia": [
      {
-      "poziom": 286.2,
+      "poziom": 285.73,
       "sila": 1,
       "zrodlo": "P",
-      "odleglosc_atr": -0.45
+      "odleglosc_atr": -0.58
      },
      {
       "sila": 2,
@@ -106,10 +106,10 @@
       "odleglosc_atr": -1.15
      },
      {
-      "poziom": 282.95,
+      "poziom": 281.97,
       "sila": 1,
       "zrodlo": "S1",
-      "odleglosc_atr": -1.35
+      "odleglosc_atr": -1.63
      },
      {
       "sila": 2,
@@ -132,11 +132,11 @@
      }
     ],
     "pivoty": {
-     "P": 286.2,
-     "R1": 291.05,
-     "S1": 282.95,
-     "R2": 294.3,
-     "S2": 278.1
+     "P": 285.73,
+     "R1": 290.12,
+     "S1": 281.97,
+     "R2": 293.88,
+     "S2": 277.58
     },
     "baza_pivotow": "2026-12-21"
    },
@@ -293,7 +293,7 @@
        "uzasadnienie": "granica zakresu 269.00 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
         "limit 5.15× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop",
-        "silny poziom 288.88 przed TP1: rozważyć częściowe wyjście przed nim"
+        "silny poziom 288.9 przed TP1: rozważyć częściowe wyjście przed nim"
        ]
       },
       {
