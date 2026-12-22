@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-22 08:03 PL
+# Softy: kawa i kakao, analiza z 2026-12-22 15:22 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
 
 - Cena 287,80 c/lb (2026-12-21T18:15:00Z UTC). ATR D1 3,58, ATR H1 (sesja) 3,42. 5 sesji +2.7%, 20 sesji +4.2%.
 - Reżim: **zakres** (ADX 11, cena w zakresie 10 sesji 269.00-289.70). Zakres 10 sesji 269,00–289,70 (20 sesji 265,00–289,70), EMA20 280,91, EMA50 284,90, SMA200 299,41.
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 11, cena w zakresie 10 sesji 269.00-289.70 |
 | COT | +1.0 | fundusze net +2,052, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 104% normy, prognoza 16 dni 15% normy (średnia ważona regionów) |
-| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.90%, 5 dni temu +3.09%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 103% normy, prognoza 16 dni 33% normy (średnia ważona regionów) |
+| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.85%, 5 dni temu +3.35%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.676, 5 sesji -1.2% |
+| BRL | +0.5 | USD/BRL 5.659, 5 sesji -1.9%: real mocnieje, rolnicy mniej sprzedają |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.7%, wzrost w 54% lat |
 
 Opory: 288,90 (swing D1 ×2, ostatnio 2026-12-21, +0.31 ATR), 289,70 (szczyt 5 sesji, +0.53 ATR), 290,12 (R1, +0.65 ATR), 293,88 (R2, +1.70 ATR)

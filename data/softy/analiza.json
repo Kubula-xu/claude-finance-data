@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-22T07:03:24Z",
- "wygenerowano_pl": "2026-12-22 08:03 PL",
+ "wygenerowano_utc": "2026-12-22T14:22:53Z",
+ "wygenerowano_pl": "2026-12-22 15:22 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,27 +162,27 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 104% normy, prognoza 16 dni 15% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 103% normy, prognoza 16 dni 33% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 104,
-      "proc_normy_16d": 15,
-      "aktualizacja": "2026-12-22T00:27:08Z",
+      "proc_normy_30d": 103,
+      "proc_normy_16d": 33,
+      "aktualizacja": "2026-12-22T14:21:42Z",
       "regiony": {
        "sul_de_minas": [
-        126,
-        18
+        121,
+        43
        ],
        "cerrado": [
         93,
-        7
+        28
        ],
        "mogiana": [
         107,
-        24
+        36
        ],
        "espirito_santo": [
         52,
-        13
+        16
        ],
        "wietnam": [
         121,
@@ -194,38 +194,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +2.90%, 5 dni temu +3.09%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +2.85%, 5 dni temu +3.35%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.9,
-      "spread_proc_5d": 3.09,
+      "spread_proc": 2.85,
+      "spread_proc_5d": 3.35,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 287.8,
-        "data": "2026-12-21",
-        "cena_5d_temu": 275.55
+        "cena": 284.7,
+        "data": "2026-12-22",
+        "cena_5d_temu": 273.1
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 279.7,
-        "data": "2026-12-21",
-        "cena_5d_temu": 267.3
+        "cena": 276.8,
+        "data": "2026-12-22",
+        "cena_5d_temu": 264.25
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 273.9,
-        "data": "2026-12-21",
-        "cena_5d_temu": 261.5
+        "cena": 271.15,
+        "data": "2026-12-22",
+        "cena_5d_temu": 257.95
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 268.3,
-        "data": "2026-12-21",
-        "cena_5d_temu": 256.5
+        "cena": 266.2,
+        "data": "2026-12-22",
+        "cena_5d_temu": 252.7
        }
       ]
      }
@@ -249,11 +249,11 @@
     },
     {
      "czynnik": "BRL",
-     "wynik": 0.0,
-     "opis": "USD/BRL 5.676, 5 sesji -1.2%",
+     "wynik": 0.5,
+     "opis": "USD/BRL 5.659, 5 sesji -1.9%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.6761,
-      "zmiana_5d_proc": -1.18
+      "usdbrl": 5.659,
+      "zmiana_5d_proc": -1.91
      }
     },
     {
@@ -268,7 +268,7 @@
      }
     }
    ],
-   "suma": 2.0,
+   "suma": 2.5,
    "bias": "LONG",
    "pewnosc": 3,
    "brak_danych": [],
@@ -410,7 +410,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-22T00:27:08Z",
+  "uruchomiono_utc": "2026-12-22T14:21:42Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -426,11 +426,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-22T00:27:08Z",
-   "pogoda": "2026-12-22T00:27:08Z",
-   "krzywa": "2026-12-22T00:27:08Z",
-   "fx": "2026-12-22T00:27:08Z",
-   "dlugie": "2026-12-22T00:27:08Z",
+   "cot": "2026-12-22T14:21:42Z",
+   "pogoda": "2026-12-22T14:21:42Z",
+   "krzywa": "2026-12-22T14:21:42Z",
+   "fx": "2026-12-22T14:21:42Z",
+   "dlugie": "2026-12-22T14:21:42Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
