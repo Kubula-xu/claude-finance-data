@@ -1,5 +1,5 @@
 {
- "uruchomiono_utc": "2026-12-23T14:02:02Z",
+ "uruchomiono_utc": "2026-12-23T22:51:06Z",
  "bledy": {
   "krzywa_KCZ26.NYB": "pusta odpowiedź",
   "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -8,18 +8,18 @@
   "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
  },
  "ok": {
-  "cot": "420 wierszy, ostatni raport 2026-12-16, źródło publicreporting.cftc.gov (72hh-3qpy)",
+  "cot": "422 wierszy, ostatni raport 2026-12-21, źródło publicreporting.cftc.gov (72hh-3qpy)",
   "pogoda": "11 regionów",
   "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
   "fx": "brl, gbp, eur",
   "dlugie": "coffee (świeże), cocoa (świeże)"
  },
  "ostatni_sukces_utc": {
-  "cot": "2026-12-23T14:02:02Z",
-  "pogoda": "2026-12-23T14:02:02Z",
-  "krzywa": "2026-12-23T14:02:02Z",
-  "fx": "2026-12-23T14:02:02Z",
-  "dlugie": "2026-12-23T14:02:02Z",
+  "cot": "2026-12-23T22:51:06Z",
+  "pogoda": "2026-12-23T22:51:06Z",
+  "krzywa": "2026-12-23T22:51:06Z",
+  "fx": "2026-12-23T22:51:06Z",
+  "dlugie": "2026-12-23T22:51:06Z",
   "ice": "2026-10-21T18:42:06Z"
  }
 }

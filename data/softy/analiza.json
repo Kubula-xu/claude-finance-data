@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-23T20:28:41Z",
- "wygenerowano_pl": "2026-12-23 21:28 PL",
+ "wygenerowano_utc": "2026-12-23T22:51:30Z",
+ "wygenerowano_pl": "2026-12-23 23:51 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -149,40 +149,40 @@
     {
      "czynnik": "COT",
      "wynik": 1.0,
-     "opis": "fundusze net +2,052, 1. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze",
+     "opis": "fundusze net +7,187, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze",
      "dane": {
-      "raport": "2026-12-16",
-      "mm_net": 2052,
-      "zmiana_1t": -1090,
-      "zmiana_4t": -3638,
-      "percentyl_3l": 1,
-      "oi": 138416.0
+      "raport": "2026-12-21",
+      "mm_net": 7187,
+      "zmiana_1t": 5135,
+      "zmiana_4t": 2829,
+      "percentyl_3l": 4,
+      "oi": 137473.0
      }
     },
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 102% normy, prognoza 16 dni 22% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 102% normy, prognoza 16 dni 20% normy (średnia ważona regionów)",
      "dane": {
       "proc_normy_30d": 102,
-      "proc_normy_16d": 22,
-      "aktualizacja": "2026-12-23T14:02:02Z",
+      "proc_normy_16d": 20,
+      "aktualizacja": "2026-12-23T22:51:06Z",
       "regiony": {
        "sul_de_minas": [
         120,
-        22
+        21
        ],
        "cerrado": [
         89,
-        19
+        3
        ],
        "mogiana": [
         104,
-        42
+        19
        ],
        "espirito_santo": [
         47,
-        7
+        39
        ],
        "wietnam": [
         126,
@@ -194,36 +194,36 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +2.93%, 5 dni temu +3.24%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +3.49%, 5 dni temu +3.24%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.93,
+      "spread_proc": 3.49,
       "spread_proc_5d": 3.24,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 285.95,
+        "cena": 293.8,
         "data": "2026-12-23",
         "cena_5d_temu": 270.7
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 277.8,
+        "cena": 283.9,
         "data": "2026-12-23",
         "cena_5d_temu": 262.2
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 272.1,
+        "cena": 277.7,
         "data": "2026-12-23",
         "cena_5d_temu": 256.2
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 267.4,
+        "cena": 272.15,
         "data": "2026-12-23",
         "cena_5d_temu": 251.1
        }
@@ -250,10 +250,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.5,
-     "opis": "USD/BRL 5.667, 5 sesji -2.0%: real mocnieje, rolnicy mniej sprzedają",
+     "opis": "USD/BRL 5.646, 5 sesji -2.3%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.6674,
-      "zmiana_5d_proc": -1.97
+      "usdbrl": 5.6463,
+      "zmiana_5d_proc": -2.33
      }
     },
     {
@@ -413,7 +413,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-23T14:02:02Z",
+  "uruchomiono_utc": "2026-12-23T22:51:06Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -422,26 +422,20 @@
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "420 wierszy, ostatni raport 2026-12-16, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "422 wierszy, ostatni raport 2026-12-21, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-23T14:02:02Z",
-   "pogoda": "2026-12-23T14:02:02Z",
-   "krzywa": "2026-12-23T14:02:02Z",
-   "fx": "2026-12-23T14:02:02Z",
-   "dlugie": "2026-12-23T14:02:02Z",
+   "cot": "2026-12-23T22:51:06Z",
+   "pogoda": "2026-12-23T22:51:06Z",
+   "krzywa": "2026-12-23T22:51:06Z",
+   "fx": "2026-12-23T22:51:06Z",
+   "dlugie": "2026-12-23T22:51:06Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
- "alerty": [
-  {
-   "rynek": "kawa",
-   "typ": "zmiana_rezimu",
-   "opis": "reżim zakres → wybicie_gora: przeliczyć plan i wiszące zlecenia"
-  }
- ]
+ "alerty": []
 }
