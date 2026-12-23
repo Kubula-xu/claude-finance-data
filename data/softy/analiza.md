@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-22 23:59 PL
+# Softy: kawa i kakao, analiza z 2026-12-23 02:02 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -15,7 +15,7 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +3.13%, 5 dni temu +3.35%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
 | BRL | +0.5 | USD/BRL 5.642, 5 sesji -2.2%: real mocnieje, rolnicy mniej sprzedają |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +1.7%, wzrost w 54% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana -0.1%, wzrost w 46% lat |
 
 Opory: 283,68 (swing D1 ×2, ostatnio 2026-11-30, +0.39 ATR), 284,23 (P, +0.52 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +1.49 ATR), 288,82 (R1, +1.61 ATR)
 
