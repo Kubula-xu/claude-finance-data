@@ -34,10 +34,10 @@
    ]
   },
   "wti": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "SHORT",
+    "NEUTRAL",
     77.95,
     78.54,
     77.07,
@@ -1407,8 +1407,8 @@
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-23",
+  "rano": "2026-12-24",
   "wieczor": "2026-12-18"
  },
- "zaktualizowano_utc": "2026-12-24T06:45:58Z"
+ "zaktualizowano_utc": "2026-12-24T07:41:50Z"
 }
