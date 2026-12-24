@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-24T06:45:58Z",
- "wygenerowano_pl": "2026-12-24 07:45 PL",
+ "wygenerowano_utc": "2026-12-24T14:06:44Z",
+ "wygenerowano_pl": "2026-12-24 15:06 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,30 +162,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 102% normy, prognoza 16 dni 20% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 101% normy, prognoza 16 dni 16% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 102,
-      "proc_normy_16d": 20,
-      "aktualizacja": "2026-12-23T22:51:06Z",
+      "proc_normy_30d": 101,
+      "proc_normy_16d": 16,
+      "aktualizacja": "2026-12-24T14:05:31Z",
       "regiony": {
        "sul_de_minas": [
-        120,
-        21
+        117,
+        15
        ],
        "cerrado": [
-        89,
-        3
+        87,
+        13
        ],
        "mogiana": [
-        104,
-        19
+        102,
+        28
        ],
        "espirito_santo": [
-        47,
-        39
+        44,
+        12
        ],
        "wietnam": [
-        126,
+        134,
         null
        ]
       }
@@ -194,37 +194,37 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +3.49%, 5 dni temu +3.24%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +3.10%, 5 dni temu +3.24%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 3.49,
+      "spread_proc": 3.1,
       "spread_proc_5d": 3.24,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 293.8,
-        "data": "2026-12-23",
+        "cena": 294.7,
+        "data": "2026-12-24",
         "cena_5d_temu": 270.7
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 283.9,
-        "data": "2026-12-23",
+        "cena": 285.85,
+        "data": "2026-12-24",
         "cena_5d_temu": 262.2
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 277.7,
-        "data": "2026-12-23",
+        "cena": 279.8,
+        "data": "2026-12-24",
         "cena_5d_temu": 256.2
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 272.15,
-        "data": "2026-12-23",
+        "cena": 273.3,
+        "data": "2026-12-24",
         "cena_5d_temu": 251.1
        }
       ]
@@ -250,10 +250,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.5,
-     "opis": "USD/BRL 5.646, 5 sesji -2.3%: real mocnieje, rolnicy mniej sprzedają",
+     "opis": "USD/BRL 5.647, 5 sesji -2.0%: real mocnieje, rolnicy mniej sprzedają",
      "dane": {
-      "usdbrl": 5.6463,
-      "zmiana_5d_proc": -2.33
+      "usdbrl": 5.6474,
+      "zmiana_5d_proc": -1.96
      }
     },
     {
@@ -413,7 +413,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-23T22:51:06Z",
+  "uruchomiono_utc": "2026-12-24T14:05:31Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -422,18 +422,18 @@
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "422 wierszy, ostatni raport 2026-12-21, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "420 wierszy, ostatni raport 2026-12-21, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-23T22:51:06Z",
-   "pogoda": "2026-12-23T22:51:06Z",
-   "krzywa": "2026-12-23T22:51:06Z",
-   "fx": "2026-12-23T22:51:06Z",
-   "dlugie": "2026-12-23T22:51:06Z",
+   "cot": "2026-12-24T14:05:31Z",
+   "pogoda": "2026-12-24T14:05:31Z",
+   "krzywa": "2026-12-24T14:05:31Z",
+   "fx": "2026-12-24T14:05:31Z",
+   "dlugie": "2026-12-24T14:05:31Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },

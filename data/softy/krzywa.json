@@ -1,5 +1,5 @@
 {
- "zaktualizowano_utc": "2026-12-23T22:51:06Z",
+ "zaktualizowano_utc": "2026-12-24T14:05:31Z",
  "opis": "spread_1_2_proc = (pierwszy/drugi - 1)*100; dodatni = backwardation (ciasny rynek bieżący)",
  "towary": {
   "kawa": {
@@ -7,33 +7,33 @@
     {
      "symbol": "KCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 293.8,
-     "data": "2026-12-23",
+     "cena": 294.7,
+     "data": "2026-12-24",
      "cena_5d_temu": 270.7
     },
     {
      "symbol": "KCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 283.9,
-     "data": "2026-12-23",
+     "cena": 285.85,
+     "data": "2026-12-24",
      "cena_5d_temu": 262.2
     },
     {
      "symbol": "KCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 277.7,
-     "data": "2026-12-23",
+     "cena": 279.8,
+     "data": "2026-12-24",
      "cena_5d_temu": 256.2
     },
     {
      "symbol": "KCU27.NYB",
      "miesiac": "2027-09",
-     "cena": 272.15,
-     "data": "2026-12-23",
+     "cena": 273.3,
+     "data": "2026-12-24",
      "cena_5d_temu": 251.1
     }
    ],
-   "spread_1_2_proc": 3.49,
+   "spread_1_2_proc": 3.1,
    "spread_1_2_proc_5d_temu": 3.24
   },
   "kakao": {
@@ -41,33 +41,33 @@
     {
      "symbol": "CCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 5743.0,
-     "data": "2026-12-23",
+     "cena": 5727.0,
+     "data": "2026-12-24",
      "cena_5d_temu": 5288.0
     },
     {
      "symbol": "CCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 5812.0,
-     "data": "2026-12-23",
+     "cena": 5798.0,
+     "data": "2026-12-24",
      "cena_5d_temu": 5335.0
     },
     {
      "symbol": "CCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 5861.0,
-     "data": "2026-12-23",
+     "cena": 5844.0,
+     "data": "2026-12-24",
      "cena_5d_temu": 5364.0
     },
     {
      "symbol": "CCU27.NYB",
      "miesiac": "2027-09",
-     "cena": 5825.0,
-     "data": "2026-12-23",
+     "cena": 5814.0,
+     "data": "2026-12-24",
      "cena_5d_temu": 5349.0
     }
    ],
-   "spread_1_2_proc": -1.19,
+   "spread_1_2_proc": -1.22,
    "spread_1_2_proc_5d_temu": -0.88
   }
  }
