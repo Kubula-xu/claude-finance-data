@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-25T06:59:58Z",
- "wygenerowano_pl": "2026-12-25 07:59 PL",
+ "wygenerowano_utc": "2026-12-25T14:04:04Z",
+ "wygenerowano_pl": "2026-12-25 15:04 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,30 +162,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 101% normy, prognoza 16 dni 39% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 99% normy, prognoza 16 dni 58% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 101,
-      "proc_normy_16d": 39,
-      "aktualizacja": "2026-12-24T22:47:40Z",
+      "proc_normy_30d": 99,
+      "proc_normy_16d": 58,
+      "aktualizacja": "2026-12-25T14:02:47Z",
       "regiony": {
        "sul_de_minas": [
-        117,
-        43
+        110,
+        54
        ],
        "cerrado": [
-        87,
-        34
+        80,
+        68
        ],
        "mogiana": [
-        102,
-        50
+        101,
+        49
        ],
        "espirito_santo": [
         44,
-        25
+        59
        ],
        "wietnam": [
-        134,
+        140,
         null
        ]
       }
@@ -249,11 +249,11 @@
     },
     {
      "czynnik": "BRL",
-     "wynik": 0.5,
-     "opis": "USD/BRL 5.642, 5 sesji -2.1%: real mocnieje, rolnicy mniej sprzedają",
+     "wynik": 0.0,
+     "opis": "USD/BRL 5.647, 5 sesji -0.3%",
      "dane": {
-      "usdbrl": 5.642,
-      "zmiana_5d_proc": -2.06
+      "usdbrl": 5.6474,
+      "zmiana_5d_proc": -0.29
      }
     },
     {
@@ -268,7 +268,7 @@
      }
     }
    ],
-   "suma": 2.5,
+   "suma": 2.0,
    "bias": "LONG",
    "pewnosc": 3,
    "brak_danych": [],
@@ -417,7 +417,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-24T22:47:40Z",
+  "uruchomiono_utc": "2026-12-25T14:02:47Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -433,11 +433,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-24T22:47:40Z",
-   "pogoda": "2026-12-24T22:47:40Z",
-   "krzywa": "2026-12-24T22:47:40Z",
-   "fx": "2026-12-24T22:47:40Z",
-   "dlugie": "2026-12-24T22:47:40Z",
+   "cot": "2026-12-25T14:02:47Z",
+   "pogoda": "2026-12-25T14:02:47Z",
+   "krzywa": "2026-12-25T14:02:47Z",
+   "fx": "2026-12-25T14:02:47Z",
+   "dlugie": "2026-12-25T14:02:47Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
