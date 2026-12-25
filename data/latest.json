@@ -23,9 +23,9 @@
    "zmiana_pct": 0.497,
    "dzien": {
     "data": "2026-12-24",
-    "open": 27945.748047,
-    "high": 28118.453125,
-    "low": 27938.337891
+    "open": 27945.75,
+    "high": 28118.449219,
+    "low": 27938.339844
    }
   },
   "gold": {
@@ -51,9 +51,9 @@
    "zmiana_pct": 3.085,
    "dzien": {
     "data": "2026-12-24",
-    "open": 42.305,
-    "high": 43.064999,
-    "low": 41.849998
+    "open": 42.355,
+    "high": 42.435001,
+    "low": 42.285
    }
   },
   "wti": {
@@ -79,9 +79,9 @@
    "zmiana_pct": -12.165,
    "dzien": {
     "data": "2026-12-24",
-    "open": 3.181,
-    "high": 3.192,
-    "low": 3.056
+    "open": 3.536,
+    "high": 3.556,
+    "low": 3.385
    }
   },
   "coffee": {
@@ -93,9 +93,9 @@
    "zmiana_pct": -0.778,
    "dzien": {
     "data": "2026-12-24",
-    "open": 274.200012,
-    "high": 285.899994,
-    "low": 282.399994
+    "open": 294.049988,
+    "high": 297.5,
+    "low": 291.25
    }
   },
   "cocoa": {
@@ -113,9 +113,9 @@
    "zmiana_pct": -0.304,
    "dzien": {
     "data": "2026-12-24",
-    "open": 106.325996,
-    "high": 106.356003,
-    "low": 105.973999
+    "open": 106.330002,
+    "high": 106.360001,
+    "low": 105.970001
    }
   },
   "us10y": {
@@ -154,16 +154,16 @@
    "ask": 3636.647,
    "czas_notowania_utc": "2026-12-24T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -14.04,
+   "baza_vs_futures": -12.4,
    "futures": "GC=F",
    "dzien": {
     "data": "2026-12-24",
-    "open": 3627.5601,
-    "high": 3663.5601,
-    "low": 3607.36
+    "open": 3629.2001,
+    "high": 3665.2001,
+    "low": 3608.9999
    },
-   "poprzednie_zamkniecie": 3604.5601,
-   "zmiana_pct": 0.883
+   "poprzednie_zamkniecie": 3606.2001,
+   "zmiana_pct": 0.837
   },
   "xagusd": {
    "symbol": "XAG/USD spot",
@@ -177,14 +177,14 @@
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-24",
-    "open": 42.1385,
-    "high": 42.8985,
-    "low": 41.6835
+    "open": 42.1885,
+    "high": 42.5735,
+    "low": 42.1185
    },
    "poprzednie_zamkniecie": 41.2945,
    "zmiana_pct": 3.097
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-25T00:32:12Z"
+ "zaktualizowano_utc": "2026-12-25T06:59:54Z"
 }
