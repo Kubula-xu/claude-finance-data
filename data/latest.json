@@ -94,7 +94,7 @@
    "dzien": {
     "data": "2026-12-24",
     "open": 274.200012,
-    "high": 287.0,
+    "high": 285.899994,
     "low": 282.399994
    }
   },
@@ -152,18 +152,18 @@
    "cena": 3636.395,
    "bid": 3636.143,
    "ask": 3636.647,
-   "czas_notowania_utc": "2026-12-24T18:26:39Z",
+   "czas_notowania_utc": "2026-12-24T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -15.172,
+   "baza_vs_futures": -14.04,
    "futures": "GC=F",
    "dzien": {
     "data": "2026-12-24",
-    "open": 3626.4276,
-    "high": 3662.4276,
-    "low": 3606.2275
+    "open": 3627.5601,
+    "high": 3663.5601,
+    "low": 3607.36
    },
-   "poprzednie_zamkniecie": 3603.4276,
-   "zmiana_pct": 0.915
+   "poprzednie_zamkniecie": 3604.5601,
+   "zmiana_pct": 0.883
   },
   "xagusd": {
    "symbol": "XAG/USD spot",
@@ -171,20 +171,20 @@
    "cena": 42.5735,
    "bid": 42.5506,
    "ask": 42.5965,
-   "czas_notowania_utc": "2026-12-24T18:26:39Z",
+   "czas_notowania_utc": "2026-12-24T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -0.169,
+   "baza_vs_futures": -0.167,
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-24",
-    "open": 42.1358,
-    "high": 42.8958,
-    "low": 41.6808
+    "open": 42.1385,
+    "high": 42.8985,
+    "low": 41.6835
    },
-   "poprzednie_zamkniecie": 41.2918,
-   "zmiana_pct": 3.104
+   "poprzednie_zamkniecie": 41.2945,
+   "zmiana_pct": 3.097
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-24T20:15:57Z"
+ "zaktualizowano_utc": "2026-12-25T00:32:12Z"
 }

@@ -1,10 +1,10 @@
-# Softy: kawa i kakao, analiza z 2026-12-24 23:48 PL
+# Softy: kawa i kakao, analiza z 2026-12-25 01:32 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
 ## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
 
-- Cena 293,15 c/lb (2026-12-24T18:00:00Z UTC). ATR D1 5,72, ATR H1 (sesja) 4,14. 5 sesji +1.4%, 20 sesji +6.3%.
+- Cena 293,15 c/lb (2026-12-24T18:00:00Z UTC). ATR D1 5,72, ATR H1 (sesja) 4,13. 5 sesji +1.4%, 20 sesji +6.3%.
 - Reżim: **zakres** (ADX 11, cena w zakresie 10 sesji 275.75-296.00). Zakres 10 sesji 275,75–296,00 (20 sesji 265,00–296,00), EMA20 283,29, EMA50 285,45, SMA200 299,29.
 
 | Czynnik | Wynik | Opis |
@@ -19,13 +19,13 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 
 Opory: 296,00 (szczyt 5 sesji, +0.50 ATR), 298,07 (swing D1 ×2, ostatnio 2026-11-03, +0.86 ATR), 300,00 (okrągły poziom, +1.20 ATR), 307,38 (swing D1 ×2, ostatnio 2026-10-07, +2.49 ATR)
 
-Wsparcia: 292,63 (R1, -0.09 ATR), 292,12 (R2, -0.18 ATR), 288,03 (S1, -0.89 ATR), 287,65 (swing D1 ×2, ostatnio 2026-12-24, -0.96 ATR)
+Wsparcia: 291,90 (R1, -0.22 ATR), 290,65 (R2, -0.44 ATR), 288,40 (S1, -0.83 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, -0.85 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
 | LONG | limit: granica zakresu 275.75 (10 sesji), TP1 przed przeciwną granicą | 276,32 | 270,60 | 295,43 / 298,29 | 2.51 | -2.94 ATR | 20 | limit 2.94× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop |
 | LONG | stop: wybicie zakresu za 296.00: zmiana reżimu, wejście z kontynuacji | 296,57 | 285,13 | 319,46 / 330,90 | 1.68 | +0.60 ATR | 11 | silny poziom 298.07 przed TP1: rozważyć częściowe wyjście przed nim |
-| SHORT | limit: granica zakresu 296.00 (10 sesji), TP1 przed przeciwną granicą | 295,43 | 301,15 | 276,32 / 273,46 | 2.51 | +0.40 ATR | 20 | silny poziom 287.65 przed TP1: rozważyć częściowe wyjście przed nim |
+| SHORT | limit: granica zakresu 296.00 (10 sesji), TP1 przed przeciwną granicą | 295,43 | 301,15 | 276,32 / 273,46 | 2.51 | +0.40 ATR | 20 | ok |
 | SHORT | stop: wybicie zakresu za 275.75: zmiana reżimu, wejście z kontynuacji | 275,18 | 286,62 | 252,29 / 240,85 | 1.68 | -3.14 ATR | 11 | stop 3.14× ATR D1 od ceny: daleko, do przeliczenia po sesji |
 
 ## Kakao (NY CC)
@@ -41,3 +41,4 @@ Błąd: za mało świec D1
 | 2026-12-30 |  | oba | Start stosowania EUDR (kakao i kawa wchodzące do UE) | średnia |
 | 2027-01-01 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2027-01-04 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
+| 2027-01-08 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |

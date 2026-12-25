@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-24T22:48:49Z",
- "wygenerowano_pl": "2026-12-24 23:48 PL",
+ "wygenerowano_utc": "2026-12-25T00:32:16Z",
+ "wygenerowano_pl": "2026-12-25 01:32 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -18,13 +18,13 @@
     "czas_notowania_utc": "2026-12-24T18:00:00Z",
     "sesja_w_trakcie": false,
     "atr_d1": 5.72,
-    "atr_h1_sesja": 4.14,
+    "atr_h1_sesja": 4.13,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-24",
      "o": 274.200012,
-     "h": 287.0,
+     "h": 285.899994,
      "l": 282.399994,
      "c": 293.149994
     },
@@ -93,50 +93,50 @@
     ],
     "wsparcia": [
      {
-      "poziom": 292.63,
+      "poziom": 291.9,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": -0.09
+      "odleglosc_atr": -0.22
      },
      {
-      "poziom": 292.12,
+      "poziom": 290.65,
       "sila": 1,
       "zrodlo": "R2",
-      "odleglosc_atr": -0.18
+      "odleglosc_atr": -0.44
      },
      {
-      "poziom": 288.03,
+      "poziom": 288.4,
       "sila": 1,
       "zrodlo": "S1",
-      "odleglosc_atr": -0.89
+      "odleglosc_atr": -0.83
      },
      {
-      "sila": 2,
-      "ostatnio": "2026-12-24",
-      "poziom": 287.65,
-      "zrodlo": "swing D1 ×2, ostatnio 2026-12-24",
-      "odleglosc_atr": -0.96
+      "sila": 1,
+      "ostatnio": "2026-11-17",
+      "poziom": 288.3,
+      "zrodlo": "swing D1 ×1, ostatnio 2026-11-17",
+      "odleglosc_atr": -0.85
      },
      {
-      "poziom": 287.52,
+      "poziom": 287.15,
       "sila": 1,
       "zrodlo": "P",
-      "odleglosc_atr": -0.98
+      "odleglosc_atr": -1.05
      },
      {
-      "sila": 3,
+      "sila": 1,
       "ostatnio": "2026-12-24",
-      "poziom": 283.25,
-      "zrodlo": "swing D1 ×3, ostatnio 2026-12-24",
-      "odleglosc_atr": -1.73
+      "poziom": 285.9,
+      "zrodlo": "swing D1 ×1, ostatnio 2026-12-24",
+      "odleglosc_atr": -1.27
      }
     ],
     "pivoty": {
-     "P": 287.52,
-     "R1": 292.63,
-     "S1": 288.03,
-     "R2": 292.12,
-     "S2": 282.92
+     "P": 287.15,
+     "R1": 291.9,
+     "S1": 288.4,
+     "R2": 290.65,
+     "S2": 283.65
     },
     "baza_pivotow": "2026-12-24"
    },
@@ -262,7 +262,7 @@
      "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.1%, wzrost w 54% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.64,
+      "srednia_proc": 1.69,
       "mediana_proc": 0.12,
       "proc_lat_wzrost": 54
      }
@@ -334,9 +334,7 @@
        "kontrakty": 19.7,
        "ryzyko_usd": 52264,
        "uzasadnienie": "granica zakresu 296.00 (10 sesji), TP1 przed przeciwną granicą",
-       "uwagi": [
-        "silny poziom 287.65 przed TP1: rozważyć częściowe wyjście przed nim"
-       ]
+       "uwagi": []
       },
       {
        "kierunek": "SHORT",
@@ -405,6 +403,14 @@
    "rynek": "kakao",
    "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
    "waga": "średnia-wysoka",
+   "uwagi": "cykliczne"
+  },
+  {
+   "data": "2027-01-08",
+   "godzina_pl": "21:30",
+   "rynek": "oba",
+   "wydarzenie": "CFTC COT (stan na wtorek)",
+   "waga": "średnia",
    "uwagi": "cykliczne"
   }
  ],
