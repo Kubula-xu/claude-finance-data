@@ -152,7 +152,7 @@
    "cena": 3636.395,
    "bid": 3636.143,
    "ask": 3636.647,
-   "czas_notowania_utc": "2026-12-24T22:00:00Z",
+   "czas_notowania_utc": "2026-12-25T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
    "baza_vs_futures": -11.205,
    "futures": "GC=F",
@@ -171,7 +171,7 @@
    "cena": 42.5735,
    "bid": 42.5506,
    "ask": 42.5965,
-   "czas_notowania_utc": "2026-12-24T22:00:00Z",
+   "czas_notowania_utc": "2026-12-25T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
    "baza_vs_futures": -0.167,
    "futures": "SI=F",
@@ -186,5 +186,5 @@
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2026-12-25T20:10:10Z"
+ "zaktualizowano_utc": "2026-12-25T23:59:09Z"
 }
