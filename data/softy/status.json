@@ -1,5 +1,5 @@
 {
- "uruchomiono_utc": "2026-12-25T22:47:40Z",
+ "uruchomiono_utc": "2026-12-25T23:39:29Z",
  "bledy": {
   "krzywa_KCZ26.NYB": "pusta odpowiedź",
   "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -15,11 +15,11 @@
   "dlugie": "coffee (świeże), cocoa (świeże)"
  },
  "ostatni_sukces_utc": {
-  "cot": "2026-12-25T22:47:40Z",
-  "pogoda": "2026-12-25T22:47:40Z",
-  "krzywa": "2026-12-25T22:47:40Z",
-  "fx": "2026-12-25T22:47:40Z",
-  "dlugie": "2026-12-25T22:47:40Z",
+  "cot": "2026-12-25T23:39:29Z",
+  "pogoda": "2026-12-25T23:39:29Z",
+  "krzywa": "2026-12-25T23:39:29Z",
+  "fx": "2026-12-25T23:39:29Z",
+  "dlugie": "2026-12-25T23:39:29Z",
   "ice": "2026-10-21T18:42:06Z"
  }
 }
