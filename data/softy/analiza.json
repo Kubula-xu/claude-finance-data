@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-25T14:39:18Z",
- "wygenerowano_pl": "2026-12-25 15:39 PL",
+ "wygenerowano_utc": "2026-12-25T20:10:14Z",
+ "wygenerowano_pl": "2026-12-25 21:10 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -18,7 +18,7 @@
     "czas_notowania_utc": "2026-12-24T18:00:00Z",
     "sesja_w_trakcie": false,
     "atr_d1": 5.24,
-    "atr_h1_sesja": 4.16,
+    "atr_h1_sesja": 4.17,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
