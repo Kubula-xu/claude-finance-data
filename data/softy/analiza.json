@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-25T23:59:13Z",
- "wygenerowano_pl": "2026-12-26 00:59 PL",
+ "wygenerowano_utc": "2026-12-27T04:24:06Z",
+ "wygenerowano_pl": "2026-12-27 05:24 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -18,7 +18,7 @@
     "czas_notowania_utc": "2026-12-24T18:00:00Z",
     "sesja_w_trakcie": false,
     "atr_d1": 5.24,
-    "atr_h1_sesja": 4.17,
+    "atr_h1_sesja": 4.16,
     "zakres_dzis_proc_atr": null,
     "vwap_dzis": null,
     "ostatnia_sesja": {
@@ -259,12 +259,12 @@
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.1%, wzrost w 54% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.5%, wzrost w 62% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.69,
-      "mediana_proc": 0.12,
-      "proc_lat_wzrost": 54
+      "srednia_proc": 1.63,
+      "mediana_proc": 0.52,
+      "proc_lat_wzrost": 62
      }
     }
    ],
@@ -367,14 +367,6 @@
   }
  },
  "kalendarz": [
-  {
-   "data": "2026-12-25",
-   "godzina_pl": "21:30",
-   "rynek": "oba",
-   "wydarzenie": "CFTC COT (stan na wtorek)",
-   "waga": "średnia",
-   "uwagi": "cykliczne"
-  },
   {
    "data": "2026-12-28",
    "godzina_pl": "rano",
