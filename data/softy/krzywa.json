@@ -1,5 +1,5 @@
 {
- "zaktualizowano_utc": "2026-12-28T00:24:08Z",
+ "zaktualizowano_utc": "2026-12-28T16:57:28Z",
  "opis": "spread_1_2_proc = (pierwszy/drugi - 1)*100; dodatni = backwardation (ciasny rynek bieżący)",
  "towary": {
   "kawa": {
@@ -7,67 +7,67 @@
     {
      "symbol": "KCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 293.4,
-     "data": "2026-12-24",
-     "cena_5d_temu": 272.7
+     "cena": 286.9,
+     "data": "2026-12-28",
+     "cena_5d_temu": 272.5
     },
     {
      "symbol": "KCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 285.0,
-     "data": "2026-12-24",
-     "cena_5d_temu": 263.9
+     "cena": 278.9,
+     "data": "2026-12-28",
+     "cena_5d_temu": 263.85
     },
     {
      "symbol": "KCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 278.95,
-     "data": "2026-12-24",
-     "cena_5d_temu": 258.45
+     "cena": 273.25,
+     "data": "2026-12-28",
+     "cena_5d_temu": 258.6
     },
     {
      "symbol": "KCU27.NYB",
      "miesiac": "2027-09",
-     "cena": 273.2,
-     "data": "2026-12-24",
-     "cena_5d_temu": 253.35
+     "cena": 267.8,
+     "data": "2026-12-28",
+     "cena_5d_temu": 254.0
     }
    ],
-   "spread_1_2_proc": 2.95,
-   "spread_1_2_proc_5d_temu": 3.33
+   "spread_1_2_proc": 2.87,
+   "spread_1_2_proc_5d_temu": 3.28
   },
   "kakao": {
    "kontrakty": [
     {
      "symbol": "CCH27.NYB",
      "miesiac": "2027-03",
-     "cena": 5700.0,
-     "data": "2026-12-24",
-     "cena_5d_temu": 5174.0
+     "cena": 5664.0,
+     "data": "2026-12-28",
+     "cena_5d_temu": 5195.0
     },
     {
      "symbol": "CCK27.NYB",
      "miesiac": "2027-05",
-     "cena": 5776.0,
-     "data": "2026-12-24",
-     "cena_5d_temu": 5222.0
+     "cena": 5734.0,
+     "data": "2026-12-28",
+     "cena_5d_temu": 5243.0
     },
     {
      "symbol": "CCN27.NYB",
      "miesiac": "2027-07",
-     "cena": 5828.0,
-     "data": "2026-12-24",
-     "cena_5d_temu": 5257.0
+     "cena": 5781.0,
+     "data": "2026-12-28",
+     "cena_5d_temu": 5278.0
     },
     {
      "symbol": "CCU27.NYB",
      "miesiac": "2027-09",
-     "cena": 5796.0,
-     "data": "2026-12-24",
-     "cena_5d_temu": 5249.0
+     "cena": 5756.0,
+     "data": "2026-12-28",
+     "cena_5d_temu": 5269.0
     }
    ],
-   "spread_1_2_proc": -1.32,
+   "spread_1_2_proc": -1.22,
    "spread_1_2_proc_5d_temu": -0.92
   }
  }
