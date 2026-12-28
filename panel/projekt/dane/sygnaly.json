@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-28T07:50:00Z",
+  "aktualizacja": "2026-12-28T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -79,10 +79,10 @@
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 3612,
-        "sl": 3638,
-        "tp1": 3573,
-        "tp2": 3547,
+        "wejscie": 3605,
+        "sl": 3631,
+        "tp1": 3566,
+        "tp2": 3540,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
         "status": "oczekuje #266",
