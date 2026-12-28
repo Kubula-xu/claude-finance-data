@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-27T21:33:19Z",
- "wygenerowano_pl": "2026-12-27 22:33 PL",
+ "wygenerowano_utc": "2026-12-28T00:25:26Z",
+ "wygenerowano_pl": "2026-12-28 01:25 PL",
  "kapital_usd": 10452874.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -162,30 +162,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 0.0,
-     "opis": "opad 30 dni 99% normy, prognoza 16 dni 25% normy (średnia ważona regionów)",
+     "opis": "opad 30 dni 86% normy, prognoza 16 dni 107% normy (średnia ważona regionów)",
      "dane": {
-      "proc_normy_30d": 99,
-      "proc_normy_16d": 25,
-      "aktualizacja": "2026-12-25T23:39:29Z",
+      "proc_normy_30d": 86,
+      "proc_normy_16d": 107,
+      "aktualizacja": "2026-12-28T00:24:08Z",
       "regiony": {
        "sul_de_minas": [
-        110,
-        23
+        99,
+        119
        ],
        "cerrado": [
-        80,
-        20
+        67,
+        111
        ],
        "mogiana": [
-        101,
-        38
+        83,
+        109
        ],
        "espirito_santo": [
-        44,
-        24
+        35,
+        74
        ],
        "wietnam": [
-        140,
+        125,
         null
        ]
       }
@@ -194,38 +194,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +2.86%, 5 dni temu +3.24%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +2.95%, 5 dni temu +3.33%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.86,
-      "spread_proc_5d": 3.24,
+      "spread_proc": 2.95,
+      "spread_proc_5d": 3.33,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 293.15,
+        "cena": 293.4,
         "data": "2026-12-24",
-        "cena_5d_temu": 270.7
+        "cena_5d_temu": 272.7
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
         "cena": 285.0,
         "data": "2026-12-24",
-        "cena_5d_temu": 262.2
+        "cena_5d_temu": 263.9
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 279.2,
+        "cena": 278.95,
         "data": "2026-12-24",
-        "cena_5d_temu": 256.2
+        "cena_5d_temu": 258.45
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 273.65,
+        "cena": 273.2,
         "data": "2026-12-24",
-        "cena_5d_temu": 251.1
+        "cena_5d_temu": 253.35
        }
       ]
      }
@@ -250,20 +250,20 @@
     {
      "czynnik": "BRL",
      "wynik": 0.0,
-     "opis": "USD/BRL 5.644, 5 sesji -0.4%",
+     "opis": "USD/BRL 5.649, 5 sesji -0.3%",
      "dane": {
-      "usdbrl": 5.6436,
-      "zmiana_5d_proc": -0.36
+      "usdbrl": 5.6487,
+      "zmiana_5d_proc": -0.27
      }
     },
     {
      "czynnik": "Sezonowość",
      "wynik": 0.0,
-     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.5%, wzrost w 62% lat",
+     "opis": "kolejne 20 sesji od tej daty w 26 latach: mediana +0.7%, wzrost w 62% lat",
      "dane": {
       "lata": 26,
-      "srednia_proc": 1.63,
-      "mediana_proc": 0.52,
+      "srednia_proc": 1.72,
+      "mediana_proc": 0.74,
       "proc_lat_wzrost": 62
      }
     }
@@ -408,10 +408,18 @@
    "wydarzenie": "CFTC COT (stan na wtorek)",
    "waga": "średnia",
    "uwagi": "cykliczne"
+  },
+  {
+   "data": "2027-01-11",
+   "godzina_pl": "rano",
+   "rynek": "kakao",
+   "wydarzenie": "przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów)",
+   "waga": "średnia-wysoka",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-25T23:39:29Z",
+  "uruchomiono_utc": "2026-12-28T00:24:08Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -427,11 +435,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-25T23:39:29Z",
-   "pogoda": "2026-12-25T23:39:29Z",
-   "krzywa": "2026-12-25T23:39:29Z",
-   "fx": "2026-12-25T23:39:29Z",
-   "dlugie": "2026-12-25T23:39:29Z",
+   "cot": "2026-12-28T00:24:08Z",
+   "pogoda": "2026-12-28T00:24:08Z",
+   "krzywa": "2026-12-28T00:24:08Z",
+   "fx": "2026-12-28T00:24:08Z",
+   "dlugie": "2026-12-28T00:24:08Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
