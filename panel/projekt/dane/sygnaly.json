@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-25T07:42:00Z",
+  "aktualizacja": "2026-12-28T07:50:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -37,7 +37,7 @@
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 25.12 (rynki zamknięte)",
+        "status": "brak setupu 28.12",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -59,36 +59,36 @@
       "atr": 89.6,
       "agenci": {
         "technika": [
-          "NEUTRAL",
-          1
+          "SHORT",
+          2
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "NEUTRAL",
+          "SHORT",
           1
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Wigilia: cienki rynek, skrócona sesja USA. Bez setupu."
+        "kierunek": "SHORT",
+        "pewnosc": 2,
+        "powod": "Niższe szczyty od 18.12 (3 731 → 3 678), dziś zejście z 3 660 do 3 598. Cienki rynek między świętami."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
+        "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 3690,
-        "sl": 3717,
-        "tp1": 3649.5,
-        "tp2": 3622.5,
+        "wejscie": 3612,
+        "sl": 3638,
+        "tp1": 3573,
+        "tp2": 3547,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "brak setupu 25.12 (rynki zamknięte)",
+        "status": "oczekuje #266",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "OCO z sell stop 3 645 (SL 3 683,4, TP 3 587,4 / 3 549). Spot = GC=F (luty) − 24."
+        "uwagi": "Spot = GC=F (luty) − 13. Okna 09–12 i 14–20 PL."
       },
       "kontrakt": {
         "nazwa": "Gold (GC), 100 oz",
@@ -107,35 +107,35 @@
       "atr": 2.06,
       "agenci": {
         "technika": [
-          "NEUTRAL",
-          1
+          "SHORT",
+          2
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "NEUTRAL",
+          "SHORT",
           1
         ]
       },
       "final": {
-        "kierunek": "NEUTRAL",
-        "pewnosc": 1,
-        "powod": "Wigilia: cienki rynek, skrócona sesja USA. Bez setupu."
+        "kierunek": "SHORT",
+        "pewnosc": 2,
+        "powod": "Odrzucenie 43,24 i powrót do 41,8 w nocy."
       },
       "setup": {
-        "kierunek": "NEUTRAL",
+        "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 43.6,
-        "sl": 44.62,
-        "tp1": 42.07,
-        "tp2": 41.05,
+        "wejscie": 41.95,
+        "sl": 42.75,
+        "tp1": 40.75,
+        "tp2": 39.95,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 25.12 (rynki zamknięte)",
+        "status": "oczekuje #267",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "OCO z sell stop 43,85 (SL 45,11, TP 41,96 / 40,70). Spot = SI=F (marzec) − 0,17."
+        "uwagi": "Spot = SI=F (marzec) − 0,2. SL 2× ATR H1."
       },
       "kontrakt": {
         "nazwa": "Silver (SI), 5 000 oz",
@@ -179,7 +179,7 @@
         "tp1": 77.07,
         "tp2": 76.48,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 25.12 (rynki zamknięte)",
+        "status": "brak setupu 28.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
