@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-29T07:50:00Z",
+  "aktualizacja": "2026-12-29T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -60,7 +60,7 @@
       "agenci": {
         "technika": [
           "SHORT",
-          1
+          2
         ],
         "makro": [
           "NEUTRAL",
@@ -73,22 +73,22 @@
       },
       "final": {
         "kierunek": "SHORT",
-        "pewnosc": 1,
-        "powod": "Nocne odbicie do 3 634 GC pod oporem 3 640–3 660; niższe szczyty D1 nadal w grze."
+        "pewnosc": 2,
+        "powod": "Odrzucenie 3 637 GC i zejście do 3 595; niższe szczyty D1."
       },
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 3632,
-        "sl": 3648,
-        "tp1": 3608,
-        "tp2": 3592,
+        "wejscie": 3598,
+        "sl": 3614,
+        "tp1": 3574,
+        "tp2": 3558,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje #268",
+        "status": "oczekuje #269",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "Spot = GC=F (luty) − 10,7. Okna 09–12 i 14–20 PL."
+        "uwagi": "Spot = GC=F − 15 (baza 10,7–19,1, niepewna). Okno 14–20 PL."
       },
       "kontrakt": {
         "nazwa": "Gold (GC), 100 oz",
