@@ -1,11 +1,11 @@
-# Softy: kawa i kakao, analiza z 2026-12-29 16:15 PL
+# Softy: kawa i kakao, analiza z 2026-12-29 19:13 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
 ## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
 
-- Cena 278,60 c/lb (2026-12-29T10:00:00Z UTC), sesja w trakcie. ATR D1 5,57, ATR H1 (sesja) 3,86. 5 sesji -2.2%, 20 sesji +2.5%.
-- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 275.75-297.50). Zakres 10 sesji 275,75–297,50 (20 sesji 267,25–297,50), EMA20 283,72, EMA50 285,55, SMA200 299,24.
+- Cena 282,05 c/lb (2026-12-29T17:45:00Z UTC). ATR D1 6,12, ATR H1 (sesja) 3,79. 5 sesji -1.5%, 20 sesji +3.4%.
+- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 275.75-297.50). Zakres 10 sesji 275,75–297,50 (20 sesji 267,25–297,50), EMA20 283,56, EMA50 285,41, SMA200 299,20.
 
 | Czynnik | Wynik | Opis |
 |---|---|---|
@@ -17,16 +17,16 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | BRL | +0.0 | USD/BRL 5.679, 5 sesji +0.0% |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 25 latach: mediana +1.4%, wzrost w 64% lat |
 
-Opory: 279,65 (dołek 5 sesji, +0.19 ATR), 280,22 (swing D1 ×2, ostatnio 2026-12-22, +0.29 ATR), 282,00 (S2, +0.61 ATR), 283,68 (swing D1 ×2, ostatnio 2026-11-30, +0.91 ATR)
+Opory: 283,12 (swing D1 ×3, ostatnio 2026-12-29, +0.17 ATR), 284,78 (P, +0.45 ATR), 287,57 (R1, +0.90 ATR), 289,30 (swing D1 ×2, ostatnio 2026-12-29, +1.18 ATR)
 
-Wsparcia: 276,43 (swing D1 ×2, ostatnio 2026-12-14, -0.39 ATR), 270,00 (okrągły poziom, -1.54 ATR), 269,75 (swing D1 ×1, ostatnio 2026-09-23, -1.59 ATR), 268,12 (swing D1 ×2, ostatnio 2026-12-07, -1.88 ATR)
+Wsparcia: 280,22 (swing D1 ×2, ostatnio 2026-12-22, -0.30 ATR), 279,65 (dołek 5 sesji, -0.39 ATR), 279,27 (S1, -0.45 ATR), 276,48 (S2, -0.91 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
-| LONG | limit: granica zakresu 275.75 (10 sesji), TP1 przed przeciwną granicą | 276,31 | 270,74 | 296,94 / 299,73 | 2.79 | -0.41 ATR | 20 | silny poziom 279.65 przed TP1: rozważyć częściowe wyjście przed nim |
-| LONG | stop: wybicie zakresu za 297.50: zmiana reżimu, wejście z kontynuacji | 298,06 | 286,92 | 320,33 / 331,46 | 1.68 | +3.49 ATR | 11 | stop 3.49× ATR D1 od ceny: daleko, do przeliczenia po sesji |
-| SHORT | limit: granica zakresu 297.50 (10 sesji), TP1 przed przeciwną granicą | 296,94 | 302,51 | 276,31 / 273,52 | 2.79 | +3.29 ATR | 20 | limit 3.29× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 276.43 przed TP1: rozważyć częściowe wyjście przed nim |
-| SHORT | stop: wybicie zakresu za 275.75: zmiana reżimu, wejście z kontynuacji | 275,19 | 286,33 | 252,92 / 241,79 | 1.68 | -0.61 ATR | 11 | silny poziom 268.12 przed TP1: rozważyć częściowe wyjście przed nim |
+| LONG | limit: granica zakresu 275.75 (10 sesji), TP1 przed przeciwną granicą | 276,36 | 270,24 | 296,89 / 299,95 | 2.57 | -0.93 ATR | 19 | limit 0.93× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 283.12 przed TP1: rozważyć częściowe wyjście przed nim |
+| LONG | stop: wybicie zakresu za 297.50: zmiana reżimu, wejście z kontynuacji | 298,11 | 285,87 | 322,60 / 334,84 | 1.70 | +2.62 ATR | 10 | stop 2.62× ATR D1 od ceny: daleko, do przeliczenia po sesji |
+| SHORT | limit: granica zakresu 297.50 (10 sesji), TP1 przed przeciwną granicą | 296,89 | 303,01 | 276,36 / 273,30 | 2.57 | +2.42 ATR | 19 | limit 2.42× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop; silny poziom 280.22 przed TP1: rozważyć częściowe wyjście przed nim |
+| SHORT | stop: wybicie zakresu za 275.75: zmiana reżimu, wejście z kontynuacji | 275,14 | 287,38 | 250,65 / 238,41 | 1.70 | -1.13 ATR | 10 | stop 1.13× ATR D1 od ceny: daleko, do przeliczenia po sesji |
 
 ## Kakao (NY CC)
 
