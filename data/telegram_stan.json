@@ -13,20 +13,20 @@
   },
   "gold": {
    "kierunek": "SHORT",
-   "pewnosc": 2,
+   "pewnosc": 1,
    "setup": [
     "SHORT",
-    3605,
-    3631,
-    3566,
-    3540
+    3632,
+    3648,
+    3608,
+    3592
    ]
   },
   "silver": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "SHORT",
+    "NEUTRAL",
     41.95,
     42.75,
     40.75,
@@ -1413,12 +1413,17 @@
    "status": "zamknięte (time stop)",
    "sl": "42,75",
    "tp": "40,75 / 39,95"
+  },
+  "268": {
+   "status": "oczekuje",
+   "sl": "3 648",
+   "tp": "3 608 / 3 592"
   }
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-28",
+  "rano": "2026-12-29",
   "wieczor": "2026-12-28"
  },
- "zaktualizowano_utc": "2026-12-29T02:45:48Z"
+ "zaktualizowano_utc": "2026-12-29T07:41:20Z"
 }
