@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-28 20:45 PL
+# Softy: kawa i kakao, analiza z 2026-12-29 02:48 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
 
 - Cena 287,60 c/lb (2026-12-28T18:15:00Z UTC). ATR D1 5,57, ATR H1 (sesja) 4,15. 5 sesji -2.3%, 20 sesji +2.4%.
 - Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 275.75-297.50). Zakres 10 sesji 275,75–297,50 (20 sesji 267,25–297,50), EMA20 283,70, EMA50 285,54, SMA200 299,24.
@@ -11,11 +11,11 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 10, cena w zakresie 10 sesji 275.75-297.50 |
 | COT | +1.0 | fundusze net +7,187, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +0.0 | opad 30 dni 86% normy, prognoza 16 dni 141% normy (średnia ważona regionów) |
-| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.87%, 5 dni temu +3.28%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +0.0 | opad 30 dni 60% normy, prognoza 16 dni 103% normy (średnia ważona regionów) |
+| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.97%, 5 dni temu +3.28%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.669, 5 sesji +0.1% |
-| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 26 latach: mediana +0.7%, wzrost w 62% lat |
+| BRL | +0.0 | USD/BRL 5.672, 5 sesji -0.1% |
+| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 25 latach: mediana +1.4%, wzrost w 64% lat |
 
 Opory: 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.13 ATR), 288,38 (P, +0.14 ATR), 291,22 (R1, +0.65 ATR), 292,00 (swing D1 ×1, ostatnio 2026-12-28, +0.79 ATR)
 
@@ -36,7 +36,6 @@ Błąd: za mało świec D1
 
 | Data | Godz. PL | Rynek | Wydarzenie | Waga |
 |---|---|---|---|---|
-| 2026-12-28 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2026-12-30 |  | oba | Start stosowania EUDR (kakao i kawa wchodzące do UE) | średnia |
 | 2027-01-01 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2027-01-04 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
