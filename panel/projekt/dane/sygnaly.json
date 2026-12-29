@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-28T13:55:00Z",
+  "aktualizacja": "2026-12-29T07:50:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -37,7 +37,7 @@
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 28.12",
+        "status": "brak setupu 29.12",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -60,35 +60,35 @@
       "agenci": {
         "technika": [
           "SHORT",
-          2
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
         "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Niższe szczyty od 18.12 (3 731 → 3 678), dziś zejście z 3 660 do 3 598. Cienki rynek między świętami."
+        "pewnosc": 1,
+        "powod": "Nocne odbicie do 3 634 GC pod oporem 3 640–3 660; niższe szczyty D1 nadal w grze."
       },
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 3605,
-        "sl": 3631,
-        "tp1": 3566,
-        "tp2": 3540,
+        "wejscie": 3632,
+        "sl": 3648,
+        "tp1": 3608,
+        "tp2": 3592,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje #266",
+        "status": "oczekuje #268",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "Spot = GC=F (luty) − 13. Okna 09–12 i 14–20 PL."
+        "uwagi": "Spot = GC=F (luty) − 10,7. Okna 09–12 i 14–20 PL."
       },
       "kontrakt": {
         "nazwa": "Gold (GC), 100 oz",
@@ -107,32 +107,32 @@
       "atr": 2.06,
       "agenci": {
         "technika": [
-          "SHORT",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "LONG",
           1
         ]
       },
       "final": {
-        "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Odrzucenie 43,24 i powrót do 41,8 w nocy."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Mocne odbicie do 42,9 unieważnia short z wczoraj, brak przewagi."
       },
       "setup": {
-        "kierunek": "SHORT",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 41.95,
         "sl": 42.75,
         "tp1": 40.75,
         "tp2": 39.95,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje #267",
+        "status": "brak setupu 29.12",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "Spot = SI=F (marzec) − 0,2. SL 2× ATR H1."
@@ -179,7 +179,7 @@
         "tp1": 77.07,
         "tp2": 76.48,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 28.12",
+        "status": "brak setupu 29.12",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
