@@ -16,21 +16,21 @@
    "pewnosc": 2,
    "setup": [
     "SHORT",
-    3598,
-    3614,
-    3574,
-    3558
+    3570,
+    3586,
+    3546,
+    3530
    ]
   },
   "silver": {
-   "kierunek": "NEUTRAL",
-   "pewnosc": 1,
+   "kierunek": "SHORT",
+   "pewnosc": 2,
    "setup": [
-    "NEUTRAL",
-    41.95,
-    42.75,
-    40.75,
-    39.95
+    "SHORT",
+    41.62,
+    42.12,
+    40.87,
+    40.37
    ]
   },
   "wti": {
@@ -1423,12 +1423,22 @@
    "status": "anulowane",
    "sl": "3 614",
    "tp": "3 574 / 3 558"
+  },
+  "270": {
+   "status": "oczekuje",
+   "sl": "3 586",
+   "tp": "3 546 / 3 530"
+  },
+  "271": {
+   "status": "oczekuje",
+   "sl": "42,12",
+   "tp": "40,87 / 40,37"
   }
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-29",
+  "rano": "2026-12-30",
   "wieczor": "2026-12-29"
  },
- "zaktualizowano_utc": "2026-12-30T03:46:11Z"
+ "zaktualizowano_utc": "2026-12-30T07:41:30Z"
 }
