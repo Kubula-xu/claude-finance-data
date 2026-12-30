@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-30T07:50:00Z",
+  "aktualizacja": "2026-12-30T13:55:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -79,16 +79,16 @@
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 3570,
-        "sl": 3586,
-        "tp1": 3546,
-        "tp2": 3530,
+        "wejscie": 3532,
+        "sl": 3548,
+        "tp1": 3508,
+        "tp2": 3492,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje #270",
+        "status": "oczekuje #272",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "Spot = GC=F − 8,7. Okna 09–12 i 14–20 PL."
+        "uwagi": "Spot = GC=F − 13,8. Okno 14–20 PL."
       },
       "kontrakt": {
         "nazwa": "Gold (GC), 100 oz",
@@ -127,15 +127,15 @@
       "setup": {
         "kierunek": "SHORT",
         "typ": "limit",
-        "wejscie": 41.62,
-        "sl": 42.12,
-        "tp1": 40.87,
-        "tp2": 40.37,
+        "wejscie": 40.95,
+        "sl": 41.45,
+        "tp1": 40.2,
+        "tp2": 39.7,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje #271",
+        "status": "oczekuje #273",
         "ksiega": "intraday",
         "ceny": "spot",
-        "uwagi": "Spot = SI=F − 0,11. SL 2× ATR H1."
+        "uwagi": "Spot = SI=F − 0,2."
       },
       "kontrakt": {
         "nazwa": "Silver (SI), 5 000 oz",
