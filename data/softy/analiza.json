@@ -1,7 +1,7 @@
 {
- "wygenerowano_utc": "2026-12-30T18:43:13Z",
- "wygenerowano_pl": "2026-12-30 19:43 PL",
- "kapital_usd": 10458754.0,
+ "wygenerowano_utc": "2026-12-30T23:34:07Z",
+ "wygenerowano_pl": "2026-12-31 00:34 PL",
+ "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
   "FRONTRUN_ATR": 0.1,
@@ -148,40 +148,40 @@
     {
      "czynnik": "COT",
      "wynik": 1.0,
-     "opis": "fundusze net +7,187, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze",
+     "opis": "fundusze net +6,610, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze",
      "dane": {
-      "raport": "2026-12-21",
-      "mm_net": 7187,
-      "zmiana_1t": 5135,
-      "zmiana_4t": 2829,
+      "raport": "2026-12-28",
+      "mm_net": 6610,
+      "zmiana_1t": -577,
+      "zmiana_4t": 3371,
       "percentyl_3l": 4,
-      "oi": 137473.0
+      "oi": 139288.0
      }
     },
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 57% normy, prognoza 16 dni 161% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
+     "opis": "opad 30 dni 57% normy, prognoza 16 dni 149% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
      "dane": {
       "proc_normy_30d": 57,
-      "proc_normy_16d": 161,
-      "aktualizacja": "2026-12-30T14:32:18Z",
+      "proc_normy_16d": 149,
+      "aktualizacja": "2026-12-30T23:32:09Z",
       "regiony": {
        "sul_de_minas": [
         79,
-        167
+        139
        ],
        "cerrado": [
         60,
-        108
+        183
        ],
        "mogiana": [
         72,
-        242
+        144
        ],
        "espirito_santo": [
         36,
-        139
+        129
        ],
        "wietnam": [
         24,
@@ -193,36 +193,36 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +2.94%, 5 dni temu +2.78%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +3.00%, 5 dni temu +2.78%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.94,
+      "spread_proc": 3.0,
       "spread_proc_5d": 2.78,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 282.0,
+        "cena": 283.6,
         "data": "2026-12-30",
         "cena_5d_temu": 286.3
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 273.95,
+        "cena": 275.35,
         "data": "2026-12-30",
         "cena_5d_temu": 278.55
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 268.6,
+        "cena": 268.65,
         "data": "2026-12-30",
         "cena_5d_temu": 272.75
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 263.05,
+        "cena": 262.0,
         "data": "2026-12-30",
         "cena_5d_temu": 267.4
        }
@@ -249,10 +249,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.0,
-     "opis": "USD/BRL 5.686, 5 sesji +0.8%",
+     "opis": "USD/BRL 5.705, 5 sesji +1.2%",
      "dane": {
-      "usdbrl": 5.6859,
-      "zmiana_5d_proc": 0.81
+      "usdbrl": 5.7054,
+      "zmiana_5d_proc": 1.15
      }
     },
     {
@@ -287,8 +287,8 @@
        "r_atr": 1.0,
        "rr_tp1_netto": 2.05,
        "odleglosc_atr": -0.47,
-       "kontrakty": 18.7,
-       "ryzyko_usd": 52294,
+       "kontrakty": 18.6,
+       "ryzyko_usd": 52032,
        "uzasadnienie": "granica zakresu 279.65 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
         "silny poziom 283.75 przed TP1: rozważyć częściowe wyjście przed nim"
@@ -305,8 +305,8 @@
        "r_atr": 2.0,
        "rr_tp1_netto": 1.7,
        "odleglosc_atr": 2.46,
-       "kontrakty": 10.3,
-       "ryzyko_usd": 52294,
+       "kontrakty": 10.2,
+       "ryzyko_usd": 52032,
        "uzasadnienie": "wybicie zakresu za 297.50: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
         "stop 2.46× ATR D1 od ceny: daleko, do przeliczenia po sesji"
@@ -330,8 +330,8 @@
        "r_atr": 1.0,
        "rr_tp1_netto": 2.05,
        "odleglosc_atr": 2.26,
-       "kontrakty": 18.7,
-       "ryzyko_usd": 52294,
+       "kontrakty": 18.6,
+       "ryzyko_usd": 52032,
        "uzasadnienie": "granica zakresu 297.50 (10 sesji), TP1 przed przeciwną granicą",
        "uwagi": [
         "limit 2.26× ATR D1 od ceny: w 1-2 sesje mało realny, liczy się noga stop"
@@ -348,8 +348,8 @@
        "r_atr": 2.0,
        "rr_tp1_netto": 1.7,
        "odleglosc_atr": -0.67,
-       "kontrakty": 10.3,
-       "ryzyko_usd": 52294,
+       "kontrakty": 10.2,
+       "ryzyko_usd": 52032,
        "uzasadnienie": "wybicie zakresu za 279.65: zmiana reżimu, wejście z kontynuacji",
        "uwagi": [
         "silny poziom 276.43 przed TP1: rozważyć częściowe wyjście przed nim"
@@ -408,25 +408,27 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-30T14:32:18Z",
+  "uruchomiono_utc": "2026-12-30T23:32:09Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
+   "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
+   "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "420 wierszy, ostatni raport 2026-12-21, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "422 wierszy, ostatni raport 2026-12-28, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-30T14:32:18Z",
-   "pogoda": "2026-12-30T14:32:18Z",
-   "krzywa": "2026-12-30T14:32:18Z",
-   "fx": "2026-12-30T14:32:18Z",
-   "dlugie": "2026-12-30T14:32:18Z",
+   "cot": "2026-12-30T23:32:09Z",
+   "pogoda": "2026-12-30T23:32:09Z",
+   "krzywa": "2026-12-30T23:32:09Z",
+   "fx": "2026-12-30T23:32:09Z",
+   "dlugie": "2026-12-30T23:32:09Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
