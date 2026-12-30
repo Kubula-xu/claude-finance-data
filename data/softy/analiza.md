@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2026-12-30 00:43 PL
+# Softy: kawa i kakao, analiza z 2026-12-30 04:46 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 3/5 (suma +2.5)
+## Kawa (Arabica KC): LONG 3/5 (suma +2.0)
 
 - Cena 282,05 c/lb (2026-12-29T18:15:00Z UTC). ATR D1 6,12, ATR H1 (sesja) 3,79. 5 sesji -1.5%, 20 sesji +3.4%.
 - Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 275.75-297.50). Zakres 10 sesji 275,75–297,50 (20 sesji 267,25–297,50), EMA20 283,56, EMA50 285,41, SMA200 299,20.
@@ -15,7 +15,7 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +3.03%, 5 dni temu +3.29%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
 | BRL | +0.0 | USD/BRL 5.674, 5 sesji -0.0% |
-| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 25 latach: mediana +1.4%, wzrost w 64% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 22 latach: mediana +2.1%, wzrost w 59% lat |
 
 Opory: 283,12 (swing D1 ×3, ostatnio 2026-12-29, +0.17 ATR), 284,78 (P, +0.45 ATR), 287,57 (R1, +0.90 ATR), 289,30 (swing D1 ×2, ostatnio 2026-12-29, +1.18 ATR)
 

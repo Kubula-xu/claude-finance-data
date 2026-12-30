@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-29T23:43:43Z",
- "wygenerowano_pl": "2026-12-30 00:43 PL",
+ "wygenerowano_utc": "2026-12-30T03:46:11Z",
+ "wygenerowano_pl": "2026-12-30 04:46 PL",
  "kapital_usd": 10458754.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -257,17 +257,17 @@
     },
     {
      "czynnik": "Sezonowość",
-     "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 25 latach: mediana +1.4%, wzrost w 64% lat",
+     "wynik": 0.0,
+     "opis": "kolejne 20 sesji od tej daty w 22 latach: mediana +2.1%, wzrost w 59% lat",
      "dane": {
-      "lata": 25,
-      "srednia_proc": 1.92,
-      "mediana_proc": 1.38,
-      "proc_lat_wzrost": 64
+      "lata": 22,
+      "srednia_proc": 2.13,
+      "mediana_proc": 2.09,
+      "proc_lat_wzrost": 59
      }
     }
    ],
-   "suma": 2.5,
+   "suma": 2.0,
    "bias": "LONG",
    "pewnosc": 3,
    "brak_danych": [],
