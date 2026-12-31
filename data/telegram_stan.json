@@ -12,10 +12,10 @@
    ]
   },
   "gold": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "SHORT",
+    "NEUTRAL",
     3532,
     3548,
     3508,
@@ -23,10 +23,10 @@
    ]
   },
   "silver": {
-   "kierunek": "SHORT",
-   "pewnosc": 2,
+   "kierunek": "NEUTRAL",
+   "pewnosc": 1,
    "setup": [
-    "SHORT",
+    "NEUTRAL",
     40.95,
     41.45,
     40.2,
@@ -1447,8 +1447,8 @@
  },
  "automat": {},
  "podsumowanie": {
-  "rano": "2026-12-30",
+  "rano": "2026-12-31",
   "wieczor": "2026-12-30"
  },
- "zaktualizowano_utc": "2026-12-31T06:19:25Z"
+ "zaktualizowano_utc": "2026-12-31T07:41:20Z"
 }
