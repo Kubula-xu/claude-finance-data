@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-31T06:19:25Z",
- "wygenerowano_pl": "2026-12-31 07:19 PL",
+ "wygenerowano_utc": "2026-12-31T14:44:26Z",
+ "wygenerowano_pl": "2026-12-31 15:44 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -161,30 +161,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 57% normy, prognoza 16 dni 149% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
+     "opis": "opad 30 dni 55% normy, prognoza 16 dni 151% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
      "dane": {
-      "proc_normy_30d": 57,
-      "proc_normy_16d": 149,
-      "aktualizacja": "2026-12-30T23:32:09Z",
+      "proc_normy_30d": 55,
+      "proc_normy_16d": 151,
+      "aktualizacja": "2026-12-31T14:43:57Z",
       "regiony": {
        "sul_de_minas": [
-        79,
-        139
+        75,
+        133
        ],
        "cerrado": [
-        60,
-        183
+        59,
+        156
        ],
        "mogiana": [
-        72,
-        144
+        68,
+        161
        ],
        "espirito_santo": [
-        36,
-        129
+        35,
+        172
        ],
        "wietnam": [
-        24,
+        25,
         null
        ]
       }
@@ -193,38 +193,38 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +3.00%, 5 dni temu +2.78%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +2.98%, 5 dni temu +2.84%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 3.0,
-      "spread_proc_5d": 2.78,
+      "spread_proc": 2.98,
+      "spread_proc_5d": 2.84,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 283.6,
-        "data": "2026-12-30",
-        "cena_5d_temu": 286.3
+        "cena": 283.65,
+        "data": "2026-12-31",
+        "cena_5d_temu": 286.35
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 275.35,
-        "data": "2026-12-30",
-        "cena_5d_temu": 278.55
+        "cena": 275.45,
+        "data": "2026-12-31",
+        "cena_5d_temu": 278.45
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 268.65,
-        "data": "2026-12-30",
+        "cena": 269.7,
+        "data": "2026-12-31",
         "cena_5d_temu": 272.75
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 262.0,
-        "data": "2026-12-30",
-        "cena_5d_temu": 267.4
+        "cena": 264.0,
+        "data": "2026-12-31",
+        "cena_5d_temu": 267.55
        }
       ]
      }
@@ -249,10 +249,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.0,
-     "opis": "USD/BRL 5.705, 5 sesji +1.2%",
+     "opis": "USD/BRL 5.705, 5 sesji +0.8%",
      "dane": {
       "usdbrl": 5.7054,
-      "zmiana_5d_proc": 1.15
+      "zmiana_5d_proc": 0.83
      }
     },
     {
@@ -406,7 +406,7 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-30T23:32:09Z",
+  "uruchomiono_utc": "2026-12-31T14:43:57Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
@@ -415,18 +415,18 @@
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
-   "cot": "422 wierszy, ostatni raport 2026-12-28, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "cot": "420 wierszy, ostatni raport 2026-12-28, źródło publicreporting.cftc.gov (72hh-3qpy)",
    "pogoda": "11 regionów",
    "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-30T23:32:09Z",
-   "pogoda": "2026-12-30T23:32:09Z",
-   "krzywa": "2026-12-30T23:32:09Z",
-   "fx": "2026-12-30T23:32:09Z",
-   "dlugie": "2026-12-30T23:32:09Z",
+   "cot": "2026-12-31T14:43:57Z",
+   "pogoda": "2026-12-31T14:43:57Z",
+   "krzywa": "2026-12-31T14:43:57Z",
+   "fx": "2026-12-31T14:43:57Z",
+   "dlugie": "2026-12-31T14:43:57Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },

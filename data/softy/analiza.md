@@ -1,4 +1,4 @@
-# Softy: kawa i kakao, analiza z 2026-12-31 07:19 PL
+# Softy: kawa i kakao, analiza z 2026-12-31 15:44 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
@@ -11,10 +11,10 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 |---|---|---|
 | Technika (reżim) | +0.0 | ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75) |
 | COT | +1.0 | fundusze net +6,610, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
-| Pogoda | +1.0 | opad 30 dni 57% normy, prognoza 16 dni 149% normy (średnia ważona regionów); sucho w czasie nalewania ziarna |
-| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +3.00%, 5 dni temu +2.78%, backwardation (ciasno w bieżącej dostawie) |
+| Pogoda | +1.0 | opad 30 dni 55% normy, prognoza 16 dni 151% normy (średnia ważona regionów); sucho w czasie nalewania ziarna |
+| Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.98%, 5 dni temu +2.84%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
-| BRL | +0.0 | USD/BRL 5.705, 5 sesji +1.2% |
+| BRL | +0.0 | USD/BRL 5.705, 5 sesji +0.8% |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 18 latach: mediana +2.7%, wzrost w 67% lat |
 
 Opory: 285,43 (R1, +0.30 ATR), 287,12 (R2, +0.58 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.77 ATR), 290,00 (okrągły poziom, +1.05 ATR)
