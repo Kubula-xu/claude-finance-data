@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-31T00:07:16Z",
- "wygenerowano_pl": "2026-12-31 01:07 PL",
+ "wygenerowano_utc": "2026-12-31T06:19:25Z",
+ "wygenerowano_pl": "2026-12-31 07:19 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -23,22 +23,22 @@
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-30",
-     "o": 275.299988,
+     "o": 283.399994,
      "h": 283.899994,
      "l": 279.0,
-     "c": 283.600006
+     "c": 283.75
     },
-    "zmiana_5s_proc": 1.14,
-    "zmiana_20s_proc": 6.12
+    "zmiana_5s_proc": 1.19,
+    "zmiana_20s_proc": 6.17
    },
    "rezim": {
     "typ": "zakres",
     "kierunek": "NEUTRAL",
-    "opis": "ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60)",
+    "opis": "ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)",
     "adx": 9.8,
     "di_plus": 26.4,
     "di_minus": 32.9,
-    "ema20": 283.63,
+    "ema20": 283.65,
     "ema50": 285.37,
     "sma100": 299.35,
     "sma200": 299.13,
@@ -52,16 +52,16 @@
    "poziomy": {
     "opory": [
      {
-      "poziom": 285.33,
+      "poziom": 285.43,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": 0.28
+      "odleglosc_atr": 0.3
      },
      {
-      "poziom": 287.07,
+      "poziom": 287.12,
       "sila": 1,
       "zrodlo": "R2",
-      "odleglosc_atr": 0.57
+      "odleglosc_atr": 0.58
      },
      {
       "sila": 1,
@@ -92,16 +92,16 @@
     ],
     "wsparcia": [
      {
-      "poziom": 282.17,
+      "poziom": 282.22,
       "sila": 1,
       "zrodlo": "P",
       "odleglosc_atr": -0.23
      },
      {
-      "poziom": 280.43,
+      "poziom": 280.53,
       "sila": 1,
       "zrodlo": "S1",
-      "odleglosc_atr": -0.52
+      "odleglosc_atr": -0.5
      },
      {
       "sila": 3,
@@ -117,10 +117,10 @@
       "odleglosc_atr": -0.75
      },
      {
-      "poziom": 277.27,
+      "poziom": 277.32,
       "sila": 1,
       "zrodlo": "S2",
-      "odleglosc_atr": -1.04
+      "odleglosc_atr": -1.03
      },
      {
       "sila": 2,
@@ -131,11 +131,11 @@
      }
     ],
     "pivoty": {
-     "P": 282.17,
-     "R1": 285.33,
-     "S1": 280.43,
-     "R2": 287.07,
-     "S2": 277.27
+     "P": 282.22,
+     "R1": 285.43,
+     "S1": 280.53,
+     "R2": 287.12,
+     "S2": 277.32
     },
     "baza_pivotow": "2026-12-30"
    },
@@ -143,7 +143,7 @@
     {
      "czynnik": "Technika (reżim)",
      "wynik": 0.0,
-     "opis": "ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60)"
+     "opis": "ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)"
     },
     {
      "czynnik": "COT",
@@ -434,7 +434,7 @@
   {
    "rynek": "kawa",
    "typ": "nieudane_wybicie",
-   "opis": "nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60)"
+   "opis": "nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)"
   }
  ]
 }

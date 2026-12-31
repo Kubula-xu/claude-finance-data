@@ -1,15 +1,15 @@
-# Softy: kawa i kakao, analiza z 2026-12-31 01:07 PL
+# Softy: kawa i kakao, analiza z 2026-12-31 07:19 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
 ## Kawa (Arabica KC): LONG 5/5 (suma +3.5)
 
-- Cena 283,60 c/lb (2026-12-30T18:15:00Z UTC). ATR D1 6,10, ATR H1 (sesja) 3,64. 5 sesji +1.1%, 20 sesji +6.1%.
-- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60)). Zakres 10 sesji 279,65–297,50 (20 sesji 267,25–297,50), EMA20 283,63, EMA50 285,37, SMA200 299,13.
+- Cena 283,60 c/lb (2026-12-30T18:15:00Z UTC). ATR D1 6,10, ATR H1 (sesja) 3,64. 5 sesji +1.2%, 20 sesji +6.2%.
+- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)). Zakres 10 sesji 279,65–297,50 (20 sesji 267,25–297,50), EMA20 283,65, EMA50 285,37, SMA200 299,13.
 
 | Czynnik | Wynik | Opis |
 |---|---|---|
-| Technika (reżim) | +0.0 | ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60) |
+| Technika (reżim) | +0.0 | ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75) |
 | COT | +1.0 | fundusze net +6,610, 4. percentyl 3 lat: pozycja funduszy najniższa od lat, mało do likwidacji, paliwo do odbicia/squeeze |
 | Pogoda | +1.0 | opad 30 dni 57% normy, prognoza 16 dni 149% normy (średnia ważona regionów); sucho w czasie nalewania ziarna |
 | Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +3.00%, 5 dni temu +2.78%, backwardation (ciasno w bieżącej dostawie) |
@@ -17,9 +17,9 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | BRL | +0.0 | USD/BRL 5.705, 5 sesji +1.2% |
 | Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 18 latach: mediana +2.7%, wzrost w 67% lat |
 
-Opory: 285,33 (R1, +0.28 ATR), 287,07 (R2, +0.57 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.77 ATR), 290,00 (okrągły poziom, +1.05 ATR)
+Opory: 285,43 (R1, +0.30 ATR), 287,12 (R2, +0.58 ATR), 288,30 (swing D1 ×1, ostatnio 2026-11-17, +0.77 ATR), 290,00 (okrągły poziom, +1.05 ATR)
 
-Wsparcia: 282,17 (P, -0.23 ATR), 280,43 (S1, -0.52 ATR), 279,82 (swing D1 ×3, ostatnio 2026-12-30, -0.62 ATR), 279,00 (dołek 5 sesji, -0.75 ATR)
+Wsparcia: 282,22 (P, -0.23 ATR), 280,53 (S1, -0.50 ATR), 279,82 (swing D1 ×3, ostatnio 2026-12-30, -0.62 ATR), 279,00 (dołek 5 sesji, -0.75 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Błąd: za mało świec D1
 
 ## Alerty
 
-- kawa: nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.60)
+- kawa: nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)
 
 ## Kalendarz (14 dni)
 
