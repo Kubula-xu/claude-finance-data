@@ -1,10 +1,10 @@
-# Softy: kawa i kakao, analiza z 2026-12-31 15:44 PL
+# Softy: kawa i kakao, analiza z 2026-12-31 15:48 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
 ## Kawa (Arabica KC): LONG 5/5 (suma +3.5)
 
-- Cena 283,60 c/lb (2026-12-30T18:15:00Z UTC). ATR D1 6,10, ATR H1 (sesja) 3,64. 5 sesji +1.2%, 20 sesji +6.2%.
+- Cena 283,60 c/lb (2026-12-31T14:15:00Z UTC), sesja w trakcie. ATR D1 6,10, ATR H1 (sesja) 3,35. 5 sesji +1.2%, 20 sesji +6.2%.
 - Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.65-297.50; nieudane wybicie dołem (279.00 < 279.65, zamknięcie 283.75)). Zakres 10 sesji 279,65–297,50 (20 sesji 267,25–297,50), EMA20 283,65, EMA50 285,37, SMA200 299,13.
 
 | Czynnik | Wynik | Opis |

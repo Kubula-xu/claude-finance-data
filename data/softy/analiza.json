@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-31T14:44:26Z",
- "wygenerowano_pl": "2026-12-31 15:44 PL",
+ "wygenerowano_utc": "2026-12-31T14:48:26Z",
+ "wygenerowano_pl": "2026-12-31 15:48 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -15,12 +15,12 @@
    "sesja_ice_pl": "10:15-19:30",
    "kontekst": {
     "cena": 283.600006,
-    "czas_notowania_utc": "2026-12-30T18:15:00Z",
-    "sesja_w_trakcie": false,
+    "czas_notowania_utc": "2026-12-31T14:15:00Z",
+    "sesja_w_trakcie": true,
     "atr_d1": 6.1,
-    "atr_h1_sesja": 3.64,
-    "zakres_dzis_proc_atr": null,
-    "vwap_dzis": null,
+    "atr_h1_sesja": 3.35,
+    "zakres_dzis_proc_atr": 63,
+    "vwap_dzis": 280.83,
     "ostatnia_sesja": {
      "data": "2026-12-30",
      "o": 283.399994,
