@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-31T21:12:17Z",
- "wygenerowano_pl": "2026-12-31 22:12 PL",
+ "wygenerowano_utc": "2026-12-31T23:30:02Z",
+ "wygenerowano_pl": "2027-01-01 00:30 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -161,27 +161,27 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 55% normy, prognoza 16 dni 151% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
+     "opis": "opad 30 dni 55% normy, prognoza 16 dni 159% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
      "dane": {
       "proc_normy_30d": 55,
-      "proc_normy_16d": 151,
-      "aktualizacja": "2026-12-31T14:43:57Z",
+      "proc_normy_16d": 159,
+      "aktualizacja": "2026-12-31T23:29:19Z",
       "regiony": {
        "sul_de_minas": [
         75,
-        133
+        129
        ],
        "cerrado": [
         59,
-        156
+        130
        ],
        "mogiana": [
         68,
-        161
+        122
        ],
        "espirito_santo": [
         35,
-        172
+        296
        ],
        "wietnam": [
         25,
@@ -193,36 +193,36 @@
     {
      "czynnik": "Krzywa",
      "wynik": 1.0,
-     "opis": "KCH27.NYB vs KCK27.NYB: +2.98%, 5 dni temu +2.84%, backwardation (ciasno w bieżącej dostawie)",
+     "opis": "KCH27.NYB vs KCK27.NYB: +2.89%, 5 dni temu +2.84%, backwardation (ciasno w bieżącej dostawie)",
      "dane": {
-      "spread_proc": 2.98,
+      "spread_proc": 2.89,
       "spread_proc_5d": 2.84,
       "kontrakty": [
        {
         "symbol": "KCH27.NYB",
         "miesiac": "2027-03",
-        "cena": 283.65,
+        "cena": 281.45,
         "data": "2026-12-31",
         "cena_5d_temu": 286.35
        },
        {
         "symbol": "KCK27.NYB",
         "miesiac": "2027-05",
-        "cena": 275.45,
+        "cena": 273.55,
         "data": "2026-12-31",
         "cena_5d_temu": 278.45
        },
        {
         "symbol": "KCN27.NYB",
         "miesiac": "2027-07",
-        "cena": 269.7,
+        "cena": 267.7,
         "data": "2026-12-31",
         "cena_5d_temu": 272.75
        },
        {
         "symbol": "KCU27.NYB",
         "miesiac": "2027-09",
-        "cena": 264.0,
+        "cena": 261.95,
         "data": "2026-12-31",
         "cena_5d_temu": 267.55
        }
@@ -249,10 +249,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.0,
-     "opis": "USD/BRL 5.705, 5 sesji +0.8%",
+     "opis": "USD/BRL 5.716, 5 sesji +1.0%",
      "dane": {
-      "usdbrl": 5.7054,
-      "zmiana_5d_proc": 0.83
+      "usdbrl": 5.7164,
+      "zmiana_5d_proc": 1.03
      }
     },
     {
@@ -409,12 +409,10 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2026-12-31T14:43:57Z",
+  "uruchomiono_utc": "2026-12-31T23:29:19Z",
   "bledy": {
    "krzywa_KCZ26.NYB": "pusta odpowiedź",
    "krzywa_CCZ26.NYB": "pusta odpowiedź",
-   "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
-   "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
@@ -425,11 +423,11 @@
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2026-12-31T14:43:57Z",
-   "pogoda": "2026-12-31T14:43:57Z",
-   "krzywa": "2026-12-31T14:43:57Z",
-   "fx": "2026-12-31T14:43:57Z",
-   "dlugie": "2026-12-31T14:43:57Z",
+   "cot": "2026-12-31T23:29:19Z",
+   "pogoda": "2026-12-31T23:29:19Z",
+   "krzywa": "2026-12-31T23:29:19Z",
+   "fx": "2026-12-31T23:29:19Z",
+   "dlugie": "2026-12-31T23:29:19Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
