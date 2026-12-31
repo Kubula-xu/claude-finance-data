@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-30T13:55:00Z",
+  "aktualizacja": "2026-12-31T07:45:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -27,7 +27,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Wigilia: cienki rynek, skrócona sesja USA. Bez setupu."
+        "powod": "Sylwester: cienki rynek przed świętem. Bez setupu."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -37,7 +37,7 @@
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 30.12",
+        "status": "brak setupu 31.12 (Sylwester)",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -59,25 +59,25 @@
       "atr": 89.6,
       "agenci": {
         "technika": [
-          "SHORT",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Trend spadkowy 3 637 → 3 541 GC, nocne odbicie do 3 583 do sprzedania."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Sylwester: cienki rynek przed świętem. Bez setupu."
       },
       "setup": {
-        "kierunek": "SHORT",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 3532,
         "sl": 3548,
@@ -85,7 +85,7 @@
         "tp2": 3492,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "oczekuje #272",
+        "status": "brak setupu 31.12 (Sylwester)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "Spot = GC=F − 13,8. Okno 14–20 PL."
@@ -107,32 +107,32 @@
       "atr": 2.06,
       "agenci": {
         "technika": [
-          "SHORT",
-          2
+          "NEUTRAL",
+          1
         ],
         "makro": [
           "NEUTRAL",
           1
         ],
         "sentyment": [
-          "SHORT",
+          "NEUTRAL",
           1
         ]
       },
       "final": {
-        "kierunek": "SHORT",
-        "pewnosc": 2,
-        "powod": "Spadek z 42,9 do 41,1, odbicie do 41,9 słabnie."
+        "kierunek": "NEUTRAL",
+        "pewnosc": 1,
+        "powod": "Sylwester: cienki rynek przed świętem. Bez setupu."
       },
       "setup": {
-        "kierunek": "SHORT",
+        "kierunek": "NEUTRAL",
         "typ": "limit",
         "wejscie": 40.95,
         "sl": 41.45,
         "tp1": 40.2,
         "tp2": 39.7,
         "ryzyko_pct": 0.25,
-        "status": "oczekuje #273",
+        "status": "brak setupu 31.12 (Sylwester)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "Spot = SI=F − 0,2."
@@ -169,7 +169,7 @@
       "final": {
         "kierunek": "NEUTRAL",
         "pewnosc": 1,
-        "powod": "Wigilia: cienki rynek, skrócona sesja USA. Bez setupu."
+        "powod": "Sylwester: cienki rynek przed świętem. Bez setupu."
       },
       "setup": {
         "kierunek": "NEUTRAL",
@@ -179,7 +179,7 @@
         "tp1": 77.07,
         "tp2": 76.48,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 30.12",
+        "status": "brak setupu 31.12 (Sylwester)",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
