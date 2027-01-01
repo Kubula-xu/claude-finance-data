@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2026-12-31T23:30:02Z",
- "wygenerowano_pl": "2027-01-01 00:30 PL",
+ "wygenerowano_utc": "2027-01-01T01:55:21Z",
+ "wygenerowano_pl": "2027-01-01 02:55 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -257,19 +257,19 @@
     },
     {
      "czynnik": "Sezonowość",
-     "wynik": 0.5,
-     "opis": "kolejne 20 sesji od tej daty w 18 latach: mediana +2.7%, wzrost w 67% lat",
+     "wynik": 0.0,
+     "opis": "kolejne 20 sesji od tej daty w 27 latach: mediana +2.1%, wzrost w 59% lat",
      "dane": {
-      "lata": 18,
-      "srednia_proc": 2.11,
-      "mediana_proc": 2.71,
-      "proc_lat_wzrost": 67
+      "lata": 27,
+      "srednia_proc": 1.45,
+      "mediana_proc": 2.05,
+      "proc_lat_wzrost": 59
      }
     }
    ],
-   "suma": 3.5,
+   "suma": 3.0,
    "bias": "LONG",
-   "pewnosc": 5,
+   "pewnosc": 4,
    "brak_danych": [],
    "plan": [
     {
@@ -406,6 +406,14 @@
    "wydarzenie": "Przemiał kakao Q4: Europa (ECA) 08:00, Azja (CAA) ok. 10:00, Ameryka Płn. (NCA) wieczorem",
    "waga": "wysoka",
    "uwagi": "data orientacyjna"
+  },
+  {
+   "data": "2027-01-15",
+   "godzina_pl": "21:30",
+   "rynek": "oba",
+   "wydarzenie": "CFTC COT (stan na wtorek)",
+   "waga": "średnia",
+   "uwagi": "cykliczne"
   }
  ],
  "status_danych": {

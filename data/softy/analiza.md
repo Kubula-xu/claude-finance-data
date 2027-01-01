@@ -1,8 +1,8 @@
-# Softy: kawa i kakao, analiza z 2027-01-01 00:30 PL
+# Softy: kawa i kakao, analiza z 2027-01-01 02:55 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
-## Kawa (Arabica KC): LONG 5/5 (suma +3.5)
+## Kawa (Arabica KC): LONG 4/5 (suma +3.0)
 
 - Cena 281,45 c/lb (2026-12-31T18:15:00Z UTC). ATR D1 6,39, ATR H1 (sesja) 3,27. 5 sesji -4.7%, 20 sesji +4.1%.
 - Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.00-297.50). Zakres 10 sesji 279,00–297,50 (20 sesji 269,00–297,50), EMA20 283,44, EMA50 285,22, SMA200 299,03.
@@ -15,7 +15,7 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | Krzywa | +1.0 | KCH27.NYB vs KCK27.NYB: +2.89%, 5 dni temu +2.84%, backwardation (ciasno w bieżącej dostawie) |
 | Zapasy ICE | +0.0 | 239,748 (2026-10-21), zmiana od 2026-10-13: -2.9% |
 | BRL | +0.0 | USD/BRL 5.716, 5 sesji +1.0% |
-| Sezonowość | +0.5 | kolejne 20 sesji od tej daty w 18 latach: mediana +2.7%, wzrost w 67% lat |
+| Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 27 latach: mediana +2.1%, wzrost w 59% lat |
 
 Opory: 282,13 (P, +0.11 ATR), 284,07 (swing D1 ×3, ostatnio 2026-12-31, +0.41 ATR), 284,17 (R1, +0.43 ATR), 286,88 (R2, +0.85 ATR)
 
@@ -41,3 +41,4 @@ Błąd: za mało świec D1
 | 2027-01-08 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
 | 2027-01-11 | rano | kakao | przybycia kakao do portów CIV (Reuters/Bloomberg, szacunki eksporterów) | średnia-wysoka |
 | 2027-01-14 | 08:00 | kakao | Przemiał kakao Q4: Europa (ECA) 08:00, Azja (CAA) ok. 10:00, Ameryka Płn. (NCA) wieczorem | wysoka |
+| 2027-01-15 | 21:30 | oba | CFTC COT (stan na wtorek) | średnia |
