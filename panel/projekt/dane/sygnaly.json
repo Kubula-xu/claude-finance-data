@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-31T07:45:00Z",
+  "aktualizacja": "2027-01-01T07:42:00Z",
   "uwaga": "Plik zbiorczy dla panelu. Agenci aktualizują swoje wiersze, koordynator pole 'final'. Po zmianie uruchom: python3 /mnt/project-files/dane/build_panel.py",
   "instrumenty": [
     {
@@ -37,7 +37,7 @@
         "tp1": 26409,
         "tp2": 26175,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 31.12 (Sylwester)",
+        "status": "brak setupu 1.01 (Nowy Rok, rynki zamknięte)",
         "ksiega": "intraday",
         "uwagi": ""
       },
@@ -85,7 +85,7 @@
         "tp2": 3492,
         "ryzyko_pct": 0.25,
         "koszt": 0.6,
-        "status": "brak setupu 31.12 (Sylwester)",
+        "status": "brak setupu 1.01 (Nowy Rok, rynki zamknięte)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "Spot = GC=F − 13,8. Okno 14–20 PL."
@@ -132,7 +132,7 @@
         "tp1": 40.2,
         "tp2": 39.7,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 31.12 (Sylwester)",
+        "status": "brak setupu 1.01 (Nowy Rok, rynki zamknięte)",
         "ksiega": "intraday",
         "ceny": "spot",
         "uwagi": "Spot = SI=F − 0,2."
@@ -179,7 +179,7 @@
         "tp1": 77.07,
         "tp2": 76.48,
         "ryzyko_pct": 0.25,
-        "status": "brak setupu 31.12 (Sylwester)",
+        "status": "brak setupu 1.01 (Nowy Rok, rynki zamknięte)",
         "ksiega": "intraday",
         "uwagi": "OCO z buy stop 84,65 (SL 83,81, TP 85,91 / 86,75)."
       },
