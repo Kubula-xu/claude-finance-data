@@ -9,9 +9,9 @@
    "zmiana_pct": -1.252,
    "dzien": {
     "data": "2026-12-31",
-    "open": 0.0,
-    "high": 0.0,
-    "low": 0.0
+    "open": 27810.5,
+    "high": 27884.0,
+    "low": 27267.0
    }
   },
   "ndx": {
@@ -23,9 +23,9 @@
    "zmiana_pct": -1.055,
    "dzien": {
     "data": "2026-12-31",
-    "open": 27521.291016,
-    "high": 27536.716797,
-    "low": 27027.9375
+    "open": 27521.289062,
+    "high": 27536.720703,
+    "low": 27027.939453
    }
   },
   "gold": {
@@ -37,9 +37,9 @@
    "zmiana_pct": 1.565,
    "dzien": {
     "data": "2026-12-31",
-    "open": 0.0,
-    "high": 0.0,
-    "low": 0.0
+    "open": 3537.399902,
+    "high": 3606.0,
+    "low": 3519.399902
    }
   },
   "silver": {
@@ -51,9 +51,9 @@
    "zmiana_pct": 5.626,
    "dzien": {
     "data": "2026-12-31",
-    "open": 0.0,
-    "high": 0.0,
-    "low": 0.0
+    "open": 42.220001,
+    "high": 42.610001,
+    "low": 41.919998
    }
   },
   "wti": {
@@ -65,9 +65,9 @@
    "zmiana_pct": 5.605,
    "dzien": {
     "data": "2026-12-31",
-    "open": 0.0,
-    "high": 0.0,
-    "low": 0.0
+    "open": 77.43,
+    "high": 81.639999,
+    "low": 77.190002
    }
   },
   "ng": {
@@ -79,9 +79,9 @@
    "zmiana_pct": -1.856,
    "dzien": {
     "data": "2026-12-31",
-    "open": 0.0,
-    "high": 0.0,
-    "low": 0.0
+    "open": 2.762,
+    "high": 2.786,
+    "low": 2.601
    }
   },
   "coffee": {
@@ -93,7 +93,7 @@
    "zmiana_pct": -0.811,
    "dzien": {
     "data": "2026-12-31",
-    "open": 275.649994,
+    "open": 284.299988,
     "high": 284.850006,
     "low": 280.100006
    }
@@ -113,8 +113,8 @@
    "zmiana_pct": 0.418,
    "dzien": {
     "data": "2026-12-31",
-    "open": 106.950996,
-    "high": 107.505997,
+    "open": 106.949997,
+    "high": 107.510002,
     "low": 106.709999
    }
   },
@@ -154,16 +154,16 @@
    "ask": 3575.962,
    "czas_notowania_utc": "2026-12-31T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -11.968,
+   "baza_vs_futures": -12.793,
    "futures": "GC=F",
    "dzien": {
     "data": "2026-12-31",
-    "open": -11.9675,
-    "high": 3575.71,
-    "low": -11.9675
+    "open": 3524.6074,
+    "high": 3593.2075,
+    "low": 3506.6074
    },
-   "poprzednie_zamkniecie": 3521.6325,
-   "zmiana_pct": 1.536
+   "poprzednie_zamkniecie": 3520.8076,
+   "zmiana_pct": 1.559
   },
   "xagusd": {
    "symbol": "XAG/USD spot",
@@ -173,18 +173,18 @@
    "ask": 42.2965,
    "czas_notowania_utc": "2026-12-31T22:00:00Z",
    "zrodlo": "Swissquote (bid/ask)",
-   "baza_vs_futures": -0.194,
+   "baza_vs_futures": -0.218,
    "futures": "SI=F",
    "dzien": {
     "data": "2026-12-31",
-    "open": -0.194,
-    "high": 42.2706,
-    "low": -0.194
+    "open": 42.0015,
+    "high": 42.3915,
+    "low": 41.7015
    },
-   "poprzednie_zamkniecie": 40.08,
-   "zmiana_pct": 5.465
+   "poprzednie_zamkniecie": 40.0555,
+   "zmiana_pct": 5.53
   }
  },
  "zrodlo": "Yahoo Finance przez yfinance; futures z opóźnieniem do ~10-15 min, ceny CFD u brokera mogą się różnić",
- "zaktualizowano_utc": "2027-01-01T01:55:16Z"
+ "zaktualizowano_utc": "2027-01-01T09:19:24Z"
 }

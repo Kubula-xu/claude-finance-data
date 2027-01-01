@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2027-01-01T01:55:21Z",
- "wygenerowano_pl": "2027-01-01 02:55 PL",
+ "wygenerowano_utc": "2027-01-01T09:19:29Z",
+ "wygenerowano_pl": "2027-01-01 10:19 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -23,13 +23,13 @@
     "vwap_dzis": null,
     "ostatnia_sesja": {
      "data": "2026-12-31",
-     "o": 275.649994,
+     "o": 284.299988,
      "h": 284.850006,
      "l": 280.100006,
-     "c": 281.450012
+     "c": 282.0
     },
-    "zmiana_5s_proc": -4.74,
-    "zmiana_20s_proc": 4.11
+    "zmiana_5s_proc": -4.55,
+    "zmiana_20s_proc": 4.31
    },
    "rezim": {
     "typ": "zakres",
@@ -38,8 +38,8 @@
     "adx": 9.8,
     "di_plus": 26.1,
     "di_minus": 31.2,
-    "ema20": 283.44,
-    "ema50": 285.22,
+    "ema20": 283.49,
+    "ema50": 285.24,
     "sma100": 298.84,
     "sma200": 299.03,
     "zakres_gora": 297.5,
@@ -47,15 +47,15 @@
     "zakres20_gora": 297.5,
     "zakres20_dol": 269.0,
     "pozycja_w_zakresie_proc": 13,
-    "zmiennosc_20d_roczna_proc": 29.4
+    "zmiennosc_20d_roczna_proc": 29.3
    },
    "poziomy": {
     "opory": [
      {
-      "poziom": 282.13,
+      "poziom": 282.32,
       "sila": 1,
       "zrodlo": "P",
-      "odleglosc_atr": 0.11
+      "odleglosc_atr": 0.14
      },
      {
       "sila": 3,
@@ -65,16 +65,16 @@
       "odleglosc_atr": 0.41
      },
      {
-      "poziom": 284.17,
+      "poziom": 284.53,
       "sila": 1,
       "zrodlo": "R1",
-      "odleglosc_atr": 0.43
+      "odleglosc_atr": 0.48
      },
      {
-      "poziom": 286.88,
+      "poziom": 287.07,
       "sila": 1,
       "zrodlo": "R2",
-      "odleglosc_atr": 0.85
+      "odleglosc_atr": 0.88
      },
      {
       "sila": 1,
@@ -99,10 +99,10 @@
       "odleglosc_atr": -0.2
      },
      {
-      "poziom": 279.42,
+      "poziom": 279.78,
       "sila": 1,
       "zrodlo": "S1",
-      "odleglosc_atr": -0.32
+      "odleglosc_atr": -0.26
      },
      {
       "poziom": 279.0,
@@ -111,10 +111,10 @@
       "odleglosc_atr": -0.38
      },
      {
-      "poziom": 277.38,
+      "poziom": 277.57,
       "sila": 1,
       "zrodlo": "S2",
-      "odleglosc_atr": -0.64
+      "odleglosc_atr": -0.61
      },
      {
       "sila": 2,
@@ -131,11 +131,11 @@
      }
     ],
     "pivoty": {
-     "P": 282.13,
-     "R1": 284.17,
-     "S1": 279.42,
-     "R2": 286.88,
-     "S2": 277.38
+     "P": 282.32,
+     "R1": 284.53,
+     "S1": 279.78,
+     "R2": 287.07,
+     "S2": 277.57
     },
     "baza_pivotow": "2026-12-31"
    },

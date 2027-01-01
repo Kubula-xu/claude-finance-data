@@ -1,11 +1,11 @@
-# Softy: kawa i kakao, analiza z 2027-01-01 02:55 PL
+# Softy: kawa i kakao, analiza z 2027-01-01 10:19 PL
 
 Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocznia: agent softów weryfikuje go newsami.
 
 ## Kawa (Arabica KC): LONG 4/5 (suma +3.0)
 
-- Cena 281,45 c/lb (2026-12-31T18:15:00Z UTC). ATR D1 6,39, ATR H1 (sesja) 3,27. 5 sesji -4.7%, 20 sesji +4.1%.
-- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.00-297.50). Zakres 10 sesji 279,00–297,50 (20 sesji 269,00–297,50), EMA20 283,44, EMA50 285,22, SMA200 299,03.
+- Cena 281,45 c/lb (2026-12-31T18:15:00Z UTC). ATR D1 6,39, ATR H1 (sesja) 3,27. 5 sesji -4.5%, 20 sesji +4.3%.
+- Reżim: **zakres** (ADX 10, cena w zakresie 10 sesji 279.00-297.50). Zakres 10 sesji 279,00–297,50 (20 sesji 269,00–297,50), EMA20 283,49, EMA50 285,24, SMA200 299,03.
 
 | Czynnik | Wynik | Opis |
 |---|---|---|
@@ -17,9 +17,9 @@ Automat (softy/analiza.py). Bias to suma czynników z jawnymi wagami, nie wyrocz
 | BRL | +0.0 | USD/BRL 5.716, 5 sesji +1.0% |
 | Sezonowość | +0.0 | kolejne 20 sesji od tej daty w 27 latach: mediana +2.1%, wzrost w 59% lat |
 
-Opory: 282,13 (P, +0.11 ATR), 284,07 (swing D1 ×3, ostatnio 2026-12-31, +0.41 ATR), 284,17 (R1, +0.43 ATR), 286,88 (R2, +0.85 ATR)
+Opory: 282,32 (P, +0.14 ATR), 284,07 (swing D1 ×3, ostatnio 2026-12-31, +0.41 ATR), 284,53 (R1, +0.48 ATR), 287,07 (R2, +0.88 ATR)
 
-Wsparcia: 280,18 (swing D1 ×3, ostatnio 2026-12-31, -0.20 ATR), 279,42 (S1, -0.32 ATR), 279,00 (dołek 5 sesji, -0.38 ATR), 277,38 (S2, -0.64 ATR)
+Wsparcia: 280,18 (swing D1 ×3, ostatnio 2026-12-31, -0.20 ATR), 279,78 (S1, -0.26 ATR), 279,00 (dołek 5 sesji, -0.38 ATR), 277,57 (S2, -0.61 ATR)
 
 | Kierunek | Noga | Wejście | SL | TP1 / TP2 | R:R netto | Od ceny | Kontrakty | Uwagi |
 |---|---|---|---|---|---|---|---|---|
