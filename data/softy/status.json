@@ -1,8 +1,8 @@
 {
- "uruchomiono_utc": "2026-12-31T23:29:19Z",
+ "uruchomiono_utc": "2027-01-01T15:09:27Z",
  "bledy": {
-  "krzywa_KCZ26.NYB": "pusta odpowiedź",
-  "krzywa_CCZ26.NYB": "pusta odpowiedź",
+  "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
+  "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
   "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
  },
  "ok": {
@@ -13,11 +13,11 @@
   "dlugie": "coffee (świeże), cocoa (świeże)"
  },
  "ostatni_sukces_utc": {
-  "cot": "2026-12-31T23:29:19Z",
-  "pogoda": "2026-12-31T23:29:19Z",
-  "krzywa": "2026-12-31T23:29:19Z",
-  "fx": "2026-12-31T23:29:19Z",
-  "dlugie": "2026-12-31T23:29:19Z",
+  "cot": "2027-01-01T15:09:27Z",
+  "pogoda": "2027-01-01T15:09:27Z",
+  "krzywa": "2027-01-01T15:09:27Z",
+  "fx": "2027-01-01T15:09:27Z",
+  "dlugie": "2027-01-01T15:09:27Z",
   "ice": "2026-10-21T18:42:06Z"
  }
 }
