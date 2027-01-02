@@ -1,6 +1,6 @@
 {
- "wygenerowano_utc": "2027-01-01T23:31:33Z",
- "wygenerowano_pl": "2027-01-02 00:31 PL",
+ "wygenerowano_utc": "2027-01-02T01:02:05Z",
+ "wygenerowano_pl": "2027-01-02 02:02 PL",
  "kapital_usd": 10406460.0,
  "parametry": {
   "MAX_LIMIT_ATR": 0.75,
@@ -161,30 +161,30 @@
     {
      "czynnik": "Pogoda",
      "wynik": 1.0,
-     "opis": "opad 30 dni 53% normy, prognoza 16 dni 168% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
+     "opis": "opad 30 dni 50% normy, prognoza 16 dni 170% normy (średnia ważona regionów); sucho w czasie nalewania ziarna",
      "dane": {
-      "proc_normy_30d": 53,
-      "proc_normy_16d": 168,
-      "aktualizacja": "2027-01-01T15:09:27Z",
+      "proc_normy_30d": 50,
+      "proc_normy_16d": 170,
+      "aktualizacja": "2027-01-02T01:01:45Z",
       "regiony": {
        "sul_de_minas": [
-        71,
-        144
+        65,
+        135
        ],
        "cerrado": [
-        59,
-        114
+        53,
+        123
        ],
        "mogiana": [
-        67,
-        115
+        64,
+        122
        ],
        "espirito_santo": [
-        34,
-        339
+        35,
+        352
        ],
        "wietnam": [
-        26,
+        25,
         null
        ]
       }
@@ -249,10 +249,10 @@
     {
      "czynnik": "BRL",
      "wynik": 0.0,
-     "opis": "USD/BRL 5.705, 5 sesji +1.1%",
+     "opis": "USD/BRL 5.717, 5 sesji +1.0%",
      "dane": {
-      "usdbrl": 5.7054,
-      "zmiana_5d_proc": 1.07
+      "usdbrl": 5.7166,
+      "zmiana_5d_proc": 1.03
      }
     },
     {
@@ -368,14 +368,6 @@
  },
  "kalendarz": [
   {
-   "data": "2027-01-01",
-   "godzina_pl": "21:30",
-   "rynek": "oba",
-   "wydarzenie": "CFTC COT (stan na wtorek)",
-   "waga": "średnia",
-   "uwagi": "cykliczne"
-  },
-  {
    "data": "2027-01-04",
    "godzina_pl": "rano",
    "rynek": "kakao",
@@ -417,23 +409,25 @@
   }
  ],
  "status_danych": {
-  "uruchomiono_utc": "2027-01-01T23:30:57Z",
+  "uruchomiono_utc": "2027-01-02T01:01:45Z",
   "bledy": {
-   "pogoda": "RuntimeError: HTTPError: HTTP Error 429: Too Many Requests",
+   "ice_parse_kawa": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
+   "ice_parse_kakao": "`Import python-calamine` failed.  Use pip, conda, or your preferred package management tool to install the python-calamine package.",
    "ice": "RuntimeError: nie pobrano nowego raportu ICE (adres mógł się zmienić albo raport jeszcze nie wyszedł)"
   },
   "ok": {
    "cot": "420 wierszy, ostatni raport 2026-12-28, źródło publicreporting.cftc.gov (72hh-3qpy)",
+   "pogoda": "11 regionów",
    "krzywa": "kawa: 4 kontr., kakao: 4 kontr.",
    "fx": "brl, gbp, eur",
    "dlugie": "coffee (świeże), cocoa (świeże)"
   },
   "ostatni_sukces_utc": {
-   "cot": "2027-01-01T23:30:57Z",
-   "pogoda": "2027-01-01T15:09:27Z",
-   "krzywa": "2027-01-01T23:30:57Z",
-   "fx": "2027-01-01T23:30:57Z",
-   "dlugie": "2027-01-01T23:30:57Z",
+   "cot": "2027-01-02T01:01:45Z",
+   "pogoda": "2027-01-02T01:01:45Z",
+   "krzywa": "2027-01-02T01:01:45Z",
+   "fx": "2027-01-02T01:01:45Z",
+   "dlugie": "2027-01-02T01:01:45Z",
    "ice": "2026-10-21T18:42:06Z"
   }
  },
